@@ -1,52 +1,237 @@
-{"day":24,"date":"2026-12-01 (Tue)","category":"FOOD · SEASON","level":"Intermediate",
-"title":"The Christmas Cake Wars","title_ko":"크리스마스 케이크 전쟁",
-"source":{"outlet":"The Korea Herald","title":"Christmas cake wars heat up","url":"https://www.koreaherald.com/article/10942858"},
-"background_ko":"한국에서는 크리스마스에 케이크를 먹는 것이 하나의 문화가 되었습니다. 해마다 11월이면 서울의 호텔들이 화려한 크리스마스 케이크를 선보이며 경쟁을 벌이지요. 코리아헤럴드가 올해의 '케이크 전쟁'을 소개했습니다.",
-"warmup_q":"크리스마스나 연말에 꼭 먹는 음식이 있나요?",
-"lines":[
-{"en":"In Korea, / Christmas is not complete / **without** a cake.","ko":"한국에서 크리스마스는 케이크 없이는 완성되지 않는다."},
-{"en":"Every year, / bakeries and hotels / **compete** to make the most special one.","ko":"해마다 빵집과 호텔들은 가장 특별한 케이크를 만들기 위해 경쟁한다."},
-{"en":"This year, / the \"cake wars\" / have started early.","ko":"올해는 '케이크 전쟁'이 일찍 시작되었다."},
-{"en":"Luxury hotels in Seoul / began **showing off** their holiday cakes / in November.","ko":"서울의 고급 호텔들은 11월에 크리스마스 케이크를 선보이기 시작했다."},
-{"en":"One hotel / made a cake / in the shape of a Christmas tree.","ko":"한 호텔은 크리스마스트리 모양의 케이크를 만들었다."},
-{"en":"It costs / 200,000 won, / about the price of a nice dinner for four.","ko":"그 케이크는 20만 원으로, 네 명이 근사한 저녁을 먹는 가격쯤 된다."},
-{"en":"Another hotel / offers gingerbread-themed cakes / from 89,000 to 120,000 won.","ko":"다른 호텔은 진저브레드를 주제로 한 케이크를 8만 9천 원에서 12만 원에 판다."},
-{"en":"Conrad Seoul / has eleven different cakes, / both big and mini.","ko":"콘래드 서울은 큰 것과 작은 것을 합쳐 열한 가지 케이크를 내놓았다."},
-{"en":"Their prices **range** / from 25,000 to 135,000 won.","ko":"가격은 2만 5천 원에서 13만 5천 원까지 다양하다."},
-{"en":"Many hotels / give **discounts** / to people who **book** early.","ko":"많은 호텔이 일찍 예약하는 사람들에게 할인을 해 준다."},
-{"en":"Why do people pay so much / for a cake / that **disappears** in one night?","ko":"왜 사람들은 하룻밤이면 사라질 케이크에 그렇게 많은 돈을 낼까?"},
-{"en":"For many, / it is not just dessert / — it is a way to **celebrate** the end of the year.","ko":"많은 이들에게 그것은 그냥 디저트가 아니라, 한 해의 끝을 축하하는 방법이다."},
-{"en":"A beautiful cake / also looks great / in photos on social media.","ko":"아름다운 케이크는 소셜 미디어 사진에서도 멋져 보인다."},
-{"en":"Of course, / you don't need / an expensive cake / to have a happy Christmas.","ko":"물론 행복한 크리스마스를 보내는 데 비싼 케이크가 필요한 것은 아니다."},
-{"en":"What **matters** most / is who you share it with.","ko":"가장 중요한 것은 누구와 함께 나누느냐다."}],
-"words":[
-{"word":"complete","ipa":"/kəmˈpliːt/","pos":"adj.","meaning":"완전한, 완성된","synonym":"whole","example":"The team is **complete** now."},
-{"word":"compete","ipa":"/kəmˈpiːt/","pos":"v.","meaning":"경쟁하다","synonym":"rival","example":"Two cafés **compete** for customers on this street."},
-{"word":"luxury","ipa":"/ˈlʌkʃəri/","pos":"n./adj.","meaning":"고급(의), 사치","synonym":"premium","example":"They stayed at a **luxury** hotel."},
-{"word":"range","ipa":"/reɪndʒ/","pos":"v.","meaning":"(범위가) ~에 이르다","synonym":"vary","example":"Prices **range** from $10 to $50."},
-{"word":"discount","ipa":"/ˈdɪskaʊnt/","pos":"n.","meaning":"할인","synonym":"sale","example":"Students get a 10% **discount**."},
-{"word":"book","ipa":"/bʊk/","pos":"v.","meaning":"예약하다","synonym":"reserve","example":"I **booked** a table for two."},
-{"word":"celebrate","ipa":"/ˈselɪbreɪt/","pos":"v.","meaning":"축하하다, 기념하다","synonym":"mark","example":"We **celebrated** her promotion."},
-{"word":"matter","ipa":"/ˈmætər/","pos":"v.","meaning":"중요하다","synonym":"count","example":"Your opinion **matters** to me."}],
-"idioms":[
-{"phrase":"not complete without","meaning":"~ 없이는 완성되지 않는","example":"Summer is **not complete without** watermelon."},
-{"phrase":"show off","meaning":"뽐내다, 자랑하다; 선보이다","example":"He loves to **show off** his new car."},
-{"phrase":"in the shape of","meaning":"~ 모양으로","example":"She made cookies **in the shape of** stars."},
-{"phrase":"range from A to B","meaning":"A에서 B까지 다양하다","example":"Ages **range from** 20 **to** 60."},
-{"phrase":"share ~ with","meaning":"~와 나누다","example":"I **shared** my lunch **with** a friend."}],
-"key_sentences":[
-{"en":"Christmas is **not complete without** a cake.","note":"not ~ without: '~ 없이는 …하지 않다' → '~이 꼭 있어야 한다'는 강조 표현(이중 부정)."},
-{"en":"Why do people pay so much for a cake **that disappears** in one night?","note":"주격 관계대명사 that + 현재시제: 일반적인 사실을 설명하는 수식."},
-{"en":"**What matters most** is **who** you share it **with**.","note":"What matters most(가장 중요한 것) = 주어, who you share it with = 보어(간접의문문). 전치사 with가 문장 끝에 남습니다."}],
-"questions":[
-{"q":"What is the passage mainly about?","options":["How to bake a cake at home","Seoul hotels competing with special Christmas cakes","Why sugar is bad","A new bakery chain"],"answer":"ⓑ 특별한 크리스마스 케이크로 경쟁하는 서울의 호텔들"},
-{"q":"How much is the tree-shaped cake?","options":["25,000 won","89,000 won","135,000 won","200,000 won"],"answer":"ⓓ 20만 원 (6번 문장)"},
-{"q":"Why do people pay a lot for Christmas cakes, according to the passage?","answer":"한 해의 끝을 축하하는 방법이고, SNS 사진에도 멋지게 나와서 (12~13번 문장)"},
-{"q":"T / F : Hotels give discounts to people who book late.","answer":"F — 일찍 예약하는 사람에게 할인 (10번 문장)"}],
-"blanks":[
-{"sentence":"A trip to Busan is not complete ________ fresh seafood.","answer":"without"},
-{"sentence":"He likes to show ________ his cooking skills.","answer":"off"},
-{"sentence":"I need to ________ a hotel for my trip.","answer":"book"},
-{"sentence":"Prices ________ from 5,000 to 30,000 won.","answer":"range"},
-{"sentence":"It doesn't ________ if we're a little late.","answer":"matter"}],
-"output_task":"🗣 Speak: 11~15번 문장 쉐도잉 3회.\n✍️ Write: How do you celebrate the end of the year? (2문장, share ~ with 사용)"}
+{
+ "day": 24,
+ "date": "2026-12-01 (Tue)",
+ "category": "FOOD · SEASON",
+ "level": "Intermediate",
+ "title": "The Christmas Cake Wars",
+ "title_ko": "크리스마스 케이크 전쟁",
+ "source": {
+  "outlet": "The Korea Herald",
+  "title": "Christmas cake wars heat up",
+  "url": "https://www.koreaherald.com/article/10942858"
+ },
+ "background_ko": "한국에서는 크리스마스에 케이크를 먹는 것이 하나의 문화가 되었습니다. 해마다 11월이면 서울의 호텔들이 화려한 크리스마스 케이크를 선보이며 경쟁을 벌이지요. 코리아헤럴드가 올해의 '케이크 전쟁'을 소개했습니다.",
+ "warmup_q": "크리스마스나 연말에 꼭 먹는 음식이 있나요?",
+ "lines": [
+  {
+   "en": "In Korea, / Christmas is not complete / **without** a cake.",
+   "ko": "한국에서 크리스마스는 케이크 없이는 완성되지 않는다."
+  },
+  {
+   "en": "Every year, / bakeries and hotels / **compete** to make the most special one.",
+   "ko": "해마다 빵집과 호텔들은 가장 특별한 케이크를 만들기 위해 경쟁한다."
+  },
+  {
+   "en": "This year, / the \"cake wars\" / have started early.",
+   "ko": "올해는 '케이크 전쟁'이 일찍 시작되었다."
+  },
+  {
+   "en": "Luxury hotels in Seoul / began **showing off** their holiday cakes / in November.",
+   "ko": "서울의 고급 호텔들은 11월에 크리스마스 케이크를 선보이기 시작했다."
+  },
+  {
+   "en": "One hotel / made a cake / in the shape of a Christmas tree.",
+   "ko": "한 호텔은 크리스마스트리 모양의 케이크를 만들었다."
+  },
+  {
+   "en": "It costs / 200,000 won / and is sold / until December 27.",
+   "ko": "그 케이크는 20만 원이며, 12월 27일까지 판매된다."
+  },
+  {
+   "en": "Another hotel / offers gingerbread-themed cakes / from 89,000 to 120,000 won.",
+   "ko": "다른 호텔은 진저브레드를 주제로 한 케이크를 8만 9천 원에서 12만 원에 판다."
+  },
+  {
+   "en": "Conrad Seoul / has eleven different cakes, / both big and mini.",
+   "ko": "콘래드 서울은 큰 것과 작은 것을 합쳐 열한 가지 케이크를 내놓았다."
+  },
+  {
+   "en": "Their prices **range** / from 25,000 to 135,000 won.",
+   "ko": "가격은 2만 5천 원에서 13만 5천 원까지 다양하다."
+  },
+  {
+   "en": "Many hotels / give **discounts** / to people who **book** early.",
+   "ko": "많은 호텔이 일찍 예약하는 사람들에게 할인을 해 준다."
+  },
+  {
+   "en": "Why do people pay so much / for a cake / that **disappears** in one night?",
+   "ko": "왜 사람들은 하룻밤이면 사라질 케이크에 그렇게 많은 돈을 낼까?"
+  },
+  {
+   "en": "For many, / it is not just dessert / — it is a way to **celebrate** the end of the year.",
+   "ko": "많은 이들에게 그것은 그냥 디저트가 아니라, 한 해의 끝을 축하하는 방법이다."
+  },
+  {
+   "en": "A beautiful cake / also looks great / in photos on social media.",
+   "ko": "아름다운 케이크는 소셜 미디어 사진에서도 멋져 보인다."
+  },
+  {
+   "en": "Of course, / you don't need / an expensive cake / to have a happy Christmas.",
+   "ko": "물론 행복한 크리스마스를 보내는 데 비싼 케이크가 필요한 것은 아니다."
+  },
+  {
+   "en": "What **matters** most / is who you share it with.",
+   "ko": "가장 중요한 것은 누구와 함께 나누느냐다."
+  }
+ ],
+ "words": [
+  {
+   "word": "complete",
+   "ipa": "/kəmˈpliːt/",
+   "pos": "adj.",
+   "meaning": "완전한, 완성된",
+   "synonym": "whole",
+   "example": "The team is **complete** now."
+  },
+  {
+   "word": "compete",
+   "ipa": "/kəmˈpiːt/",
+   "pos": "v.",
+   "meaning": "경쟁하다",
+   "synonym": "rival",
+   "example": "Two cafés **compete** for customers on this street."
+  },
+  {
+   "word": "luxury",
+   "ipa": "/ˈlʌkʃəri/",
+   "pos": "n./adj.",
+   "meaning": "고급(의), 사치",
+   "synonym": "premium",
+   "example": "They stayed at a **luxury** hotel."
+  },
+  {
+   "word": "range",
+   "ipa": "/reɪndʒ/",
+   "pos": "v.",
+   "meaning": "(범위가) ~에 이르다",
+   "synonym": "vary",
+   "example": "Prices **range** from $10 to $50."
+  },
+  {
+   "word": "discount",
+   "ipa": "/ˈdɪskaʊnt/",
+   "pos": "n.",
+   "meaning": "할인",
+   "synonym": "sale",
+   "example": "Students get a 10% **discount**."
+  },
+  {
+   "word": "book",
+   "ipa": "/bʊk/",
+   "pos": "v.",
+   "meaning": "예약하다",
+   "synonym": "reserve",
+   "example": "I **booked** a table for two."
+  },
+  {
+   "word": "celebrate",
+   "ipa": "/ˈselɪbreɪt/",
+   "pos": "v.",
+   "meaning": "축하하다, 기념하다",
+   "synonym": "mark",
+   "example": "We **celebrated** her promotion."
+  },
+  {
+   "word": "matter",
+   "ipa": "/ˈmætər/",
+   "pos": "v.",
+   "meaning": "중요하다",
+   "synonym": "count",
+   "example": "Your opinion **matters** to me."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "not complete without",
+   "meaning": "~ 없이는 완성되지 않는",
+   "example": "Summer is **not complete without** watermelon."
+  },
+  {
+   "phrase": "show off",
+   "meaning": "뽐내다, 자랑하다; 선보이다",
+   "example": "He loves to **show off** his new car."
+  },
+  {
+   "phrase": "in the shape of",
+   "meaning": "~ 모양으로",
+   "example": "She made cookies **in the shape of** stars."
+  },
+  {
+   "phrase": "range from A to B",
+   "meaning": "A에서 B까지 다양하다",
+   "example": "Ages **range from** 20 **to** 60."
+  },
+  {
+   "phrase": "share ~ with",
+   "meaning": "~와 나누다",
+   "example": "I **shared** my lunch **with** a friend."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "Christmas is **not complete without** a cake.",
+   "note": "not ~ without: '~ 없이는 …하지 않다' → '~이 꼭 있어야 한다'는 강조 표현(이중 부정)."
+  },
+  {
+   "en": "Why do people pay so much for a cake **that disappears** in one night?",
+   "note": "주격 관계대명사 that + 현재시제: 일반적인 사실을 설명하는 수식."
+  },
+  {
+   "en": "**What matters most** is **who** you share it **with**.",
+   "note": "What matters most(가장 중요한 것) = 주어, who you share it with = 보어(간접의문문). 전치사 with가 문장 끝에 남습니다."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the passage mainly about?",
+   "options": [
+    "How to bake a cake at home",
+    "Seoul hotels competing with special Christmas cakes",
+    "Why sugar is bad",
+    "A new bakery chain"
+   ],
+   "answer": "ⓑ 특별한 크리스마스 케이크로 경쟁하는 서울의 호텔들"
+  },
+  {
+   "q": "How much is the tree-shaped cake?",
+   "options": [
+    "25,000 won",
+    "89,000 won",
+    "135,000 won",
+    "200,000 won"
+   ],
+   "answer": "ⓓ 20만 원 (6번 문장)"
+  },
+  {
+   "q": "Why do people pay a lot for Christmas cakes, according to the passage?",
+   "answer": "한 해의 끝을 축하하는 방법이고, SNS 사진에도 멋지게 나와서 (12~13번 문장)"
+  },
+  {
+   "q": "T / F : Hotels give discounts to people who book late.",
+   "answer": "F — 일찍 예약하는 사람에게 할인 (10번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "A trip to Busan is not complete ________ fresh seafood.",
+   "answer": "without"
+  },
+  {
+   "sentence": "He likes to show ________ his cooking skills.",
+   "answer": "off"
+  },
+  {
+   "sentence": "I need to ________ a hotel for my trip.",
+   "answer": "book"
+  },
+  {
+   "sentence": "Prices ________ from 5,000 to 30,000 won.",
+   "answer": "range"
+  },
+  {
+   "sentence": "It doesn't ________ if we're a little late.",
+   "answer": "matter"
+  }
+ ],
+ "output_task": "🗣 Speak: 11~15번 문장 쉐도잉 3회.\n✍️ Write: How do you celebrate the end of the year? (2문장, share ~ with 사용)"
+}
