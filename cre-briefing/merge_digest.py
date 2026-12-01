@@ -77,7 +77,7 @@ def main():
         if not c:
             continue
         for it in s["items"]:
-            if c in ("Development", "Macro", "Global") and any(k in it["title"] for k in HOUSING + ("주택", "임대료 동결", "세대 조성", "월세")):
+            if c in ("Development", "Macro", "Global") and any(k in it["title"] for k in HOUSING + ("주택", "임대료 동결", "세대 조성", "월세", "신도시")):
                 continue
             if c in ("Development", "Global") and "데이터센터" in it["title"] and "위험" not in it["title"]:
                 c2 = "Data Center" if c == "Development" else c

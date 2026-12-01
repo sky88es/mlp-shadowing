@@ -1,0 +1,300 @@
+{
+ "date": "2026.12.01",
+ "sections": [
+  {
+   "section": "Office오피스",
+   "items": [
+    {
+     "title": "잠실 월드타워 오피스 임대율 100% … 롯데물산, 부동산 투자·개발로 보폭 넓힌다",
+     "media": "뉴데일리경제",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050102.html"
+    },
+    {
+     "title": "디타워 효제, 임대자문사 선정 착수…선매각·임대 병행",
+     "media": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2654233"
+    },
+    {
+     "title": "미스토홀딩스, 강남 신사옥으로 본사 이전…해외성장 기반 강화",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130124400030"
+    },
+    {
+     "title": "패스트파이브, 연내 공유오피스 70호점 가시화…에셋라이트 전략으로 확장 속도",
+     "media": "전자신문",
+     "url": "https://www.etnews.com/20261130000360"
+    }
+   ]
+  },
+  {
+   "section": "Housing주택",
+   "items": [
+    {
+     "title": "1주택 종부세, 공시가 14억까진 안 낸다…넘으면 거주 따라 차등(종합)",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130153251002"
+    },
+    {
+     "title": "[단독] 올해 집 사는 데 쓴 사내대출 8천억 돌파…작년 대비 40% 급증",
+     "media": "매일경제",
+     "url": "https://www.mk.co.kr/news/realestate/12221938"
+    },
+    {
+     "title": "서울 1∼10월 주택 인허가 44% 증가…아파트 거래 17% 감소(종합)",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261129043651003"
+    },
+    {
+     "title": "서울시, 정비사업 이주 시기 조정 대상 ‘1000가구 초과’로 확대",
+     "media": "서울경제",
+     "url": "https://www.sedaily.com/article/20120909"
+    },
+    {
+     "title": "외국인 국내 보유 주택 11만호…수도권이 72%",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130035000003"
+    }
+   ]
+  },
+  {
+   "section": "Retail리테일",
+   "items": [
+    {
+     "title": "점포 혁신·온라인 강화 돌파구 찾는다…체질 개선 한창[대형마트 재편③]",
+     "media": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261129_0003887613"
+    },
+    {
+     "title": "홈플러스, 낮은 입찰가에 매각 대상 점포 확대 검토…간극 좁힐까",
+     "media": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2654871"
+    },
+    {
+     "title": "[단독] 스타벅스, ‘24년 역사’ 광화문점 폐점…분기 연속 적자에 ‘양보다 질’",
+     "media": "비즈한국",
+     "url": "https://bizhankook.com/articles/gwanghwamun-store-closes-after-losses.html"
+    },
+    {
+     "title": "집값은 뛰는데 상가는 ‘임대 문의’…고덕 단지 상가의 역설",
+     "media": "중부일보",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363744038"
+    },
+    {
+     "title": "골목형상점가 지정기준 바뀐다…지방 취약상권 우대",
+     "media": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10953159"
+    }
+   ]
+  },
+  {
+   "section": "Development, Reits, Fund부동산개발 및 리츠,펀드",
+   "items": [
+    {
+     "title": "산본 11구역도 시공사 찾는다…LH 시행 1기 신도시 3곳 입찰공고",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01669526645650968&mediaCodeNo=257"
+    },
+    {
+     "title": "서울시, 용산 등 글로벌 투자유치…4천800억원 호텔 투자협약",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261129030600004"
+    },
+    {
+     "title": "20여년 방치된 부천 상동 옛 길병원 부지…2천800억원 본PF 조달",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130140900008"
+    },
+    {
+     "title": "영천 고경산단 공사 중단…PF 690억원 시공사가 대신 갚았다",
+     "media": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/General-News/2026/11/202611300916206008f7ba87f45b_1"
+    },
+    {
+     "title": "롯데건설, 1조1천억원 자금조달…내년 준공 현장에 투입",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130031100003"
+    },
+    {
+     "title": "DL이앤씨, 9천309억원 규모 광명 하안주공9단지 재건축 수주",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130072200003"
+    },
+    {
+     "title": "이도테라원 8700억 인천 AI데이터센터 본PF 완료",
+     "media": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202611301815280711"
+    },
+    {
+     "title": "\"차입금리 5%면 배당 깎인다\"…미래에셋 리츠, 금리 인상 '직격탄'",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03772006645650968&mediaCodeNo=257"
+    }
+   ]
+  },
+  {
+   "section": "Real Estate Trend부동산트랜드: 아파트 리모델링",
+   "items": [
+    {
+     "title": "재초환 부담·기부채납 의무 없어… 다시 주목받는 아파트 리모델링",
+     "media": "조선일보",
+     "url": "https://www.chosun.com/economy/real_estate/2026/11/30/VFDW457XV5D6BDC2MWACXZ7Y5U/"
+    },
+    {
+     "title": "리모델링·재건축 사이서 고심…재초환 부담금도 변수",
+     "media": "서울경제",
+     "url": "https://www.sedaily.com/article/20120859"
+    },
+    {
+     "title": "서초구 첫 수직증축형 아파트 리모델링 착공",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130018000004"
+    },
+    {
+     "title": "중구, 남산타운 리모델링조합 인가로 '적극행정' 행안부장관상",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130076900004"
+    }
+   ]
+  },
+  {
+   "section": "Start-up스타트업",
+   "items": [
+    {
+     "title": "\"옆 가게는 장사 얼마나 잘될까?\"… 토스, AI 상권분석 무료 제공",
+     "media": "머니투데이",
+     "url": "https://www.mt.co.kr/finance/2026/11/30/2026113009410229259"
+    },
+    {
+     "title": "K프롭테크 ‘日 임대주택·빌딩 관리’ 도전장",
+     "media": "서울경제",
+     "url": "https://www.sedaily.com/article/20120852"
+    },
+    {
+     "title": "루센트블록, 조각투자 장외거래소 '2곳 제한' 문제 제기⋯“법적 근거 없어”",
+     "media": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2654767"
+    },
+    {
+     "title": "야놀자파트너스, 호스텔 브랜드 ‘스테이 아리재’ 전국 확대",
+     "media": "와우테일",
+     "url": "https://wowtale.net/2026/11/30/268805/"
+    },
+    {
+     "title": "건축과 폐기물 플랫폼이 만났다…중소규모 건축·자원순환 활성화 업무협약 체결",
+     "media": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10953241"
+    }
+   ]
+  },
+  {
+   "section": "Global News해외뉴스",
+   "items": [
+    {
+     "title": "롯데는 南으로, 이마트는 北으로…K유통, 베트남 교차 공략",
+     "media": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Distribution/2026/11/202611301538372297056c162803_1"
+    },
+    {
+     "title": "유럽서 폐업 상가의 주택 전환 확산…주택난 대안으론 '글쎄'",
+     "media": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261130_0003888870"
+    },
+    {
+     "title": "집값 12% 뛴 스페인…'100만가구 공급 공약' 우파로 정권교체",
+     "media": "한국경제",
+     "url": "https://www.hankyung.com/article/2026113098461"
+    },
+    {
+     "title": "앤스로픽 호주 첫 데이터센터 '제동'…주민 반발에 심사 보류",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03880246645650968&mediaCodeNo=257"
+    },
+    {
+     "title": "구글, 벨기에 데이터센터 건설 중단…물 부족 우려에 허가 취소",
+     "media": "뉴스1",
+     "url": "https://www.news1.kr/world/international-economy/6370229"
+    },
+    {
+     "title": "“넓은 부촌 놔두고 숲을 미나”… 싱가포르 개발 계획에 시민들 반발",
+     "media": "조선비즈",
+     "url": "https://biz.chosun.com/international/international_general/2026/11/30/UHF7YH4LOZBY3FARCNH6TGLYOI/"
+    },
+    {
+     "title": "영국 집값 부담 25년 만에 최저…2029년에는 '소득 5.3년치'면 내 집 마련 가능",
+     "media": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261130001385"
+    }
+   ]
+  },
+  {
+   "section": "Economic Trend & etc경제동향 및 기타",
+   "items": [
+    {
+     "title": "주담대 2%대서 6%대로 뛰나…금리 재산정 앞둔 영끌족 '한숨'",
+     "media": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202611301841194576"
+    },
+    {
+     "title": "주식 양도·부동산 증여 활발…국세 101조 더 걷혀",
+     "media": "한국경제",
+     "url": "https://www.hankyung.com/article/2026113098431"
+    },
+    {
+     "title": "기준금리 인상에 은행 예금금리 줄인상…연 4%대 속속 등장",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261128052700002"
+    },
+    {
+     "title": "증시 강세에 환율 1,320원대 하락…원/엔 19년만 최저 경신",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130136900002"
+    },
+    {
+     "title": "10월 생산 1년만에 최대 폭 감소…정부 \"경기 개선 흐름은 견조\"(종합2보)",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261129058853002"
+    },
+    {
+     "title": "한은 \"반도체 호황 국내파급 제한적…미국 수요 꺾이면 큰 충격\"",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130080800002"
+    },
+    {
+     "title": "만기 3개월 어음금리 2년4개월만에 최고…회사채로 갈아타는 기업들",
+     "media": "머니투데이",
+     "url": "https://www.mt.co.kr/stock/2026/11/30/2026113014095961703"
+    }
+   ]
+  },
+  {
+   "section": "Today’s Local Issues오늘의 지역 이슈: 경상남도",
+   "items": [
+    {
+     "title": "창원 제2국가산단 3년째 답보…사업 예정지 추가 축소 가능성도",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130109300052"
+    },
+    {
+     "title": "경남도, 창원 ‘SMR 로봇활용 제작지원센터’ 착공… 사업비 323억 투입",
+     "media": "문화일보",
+     "url": "https://www.munhwa.com/article/11635071"
+    },
+    {
+     "title": "준공 5년 넘도록 미개관 창원문화복합타운, e스포츠 공간 추진",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130140300052"
+    },
+    {
+     "title": "마산 회원2구역 재개발 동·호수 배정 변경 의혹",
+     "media": "경남매일",
+     "url": "https://www.gnmaeil.com/news/articleView.html?idxno=599761"
+    },
+    {
+     "title": "진주시, 상평산단 재생사업 준공…노후 산단 체질 개선 기대",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261130143900052"
+    }
+   ]
+  }
+ ]
+}
