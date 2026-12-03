@@ -1,0 +1,237 @@
+{
+ "day": 27,
+ "date": "2026-12-04 (Fri)",
+ "category": "MONEY · CAREER",
+ "level": "Intermediate",
+ "title": "One Job Is Not Enough",
+ "title_ko": "직업 하나로는 부족해",
+ "source": {
+  "outlet": "The Korea Herald",
+  "title": "For many young Koreans, one job doesn't cut it",
+  "url": "https://m.koreaherald.com/article/10662196"
+ },
+ "background_ko": "요즘 한국에서는 회사에 다니면서 따로 부업을 하는 사람이 크게 늘었습니다. 특히 20~30대에서 그 비율이 높다고 합니다. 코리아헤럴드가 '본업 하나로는 부족하다'고 느끼는 젊은 직장인들의 이야기를 전했습니다. (약 1년 전 기사)",
+ "warmup_q": "회사 일 말고, 해 보고 싶은 부업이나 사이드 프로젝트가 있나요?",
+ "lines": [
+  {
+   "en": "For many young Koreans, / one job / is no longer **enough**.",
+   "ko": "많은 한국 젊은이들에게 직업 하나는 더 이상 충분하지 않다."
+  },
+  {
+   "en": "A job site called Incruit / asked workers / about their **side jobs**.",
+   "ko": "인크루트라는 채용 사이트가 직장인들에게 부업에 대해 물었다."
+  },
+  {
+   "en": "Nearly half of them / said / they had one.",
+   "ko": "그들 중 거의 절반이 부업이 있다고 답했다."
+  },
+  {
+   "en": "The numbers were highest / among people / in their 20s and 30s.",
+   "ko": "그 수치는 20대와 30대에서 가장 높았다."
+  },
+  {
+   "en": "About 55% of people in their 20s / and 57% of those in their 30s / had a side job.",
+   "ko": "20대의 약 55%, 30대의 57%가 부업을 하고 있었다."
+  },
+  {
+   "en": "Another survey / found **similar** results: / about 49.5% were doing some kind of side work.",
+   "ko": "또 다른 설문도 비슷한 결과를 보였다. 약 49.5%가 어떤 형태로든 부업을 하고 있었다."
+  },
+  {
+   "en": "Experts say / the real number / could be even higher.",
+   "ko": "전문가들은 실제 수치는 더 높을 수 있다고 말한다."
+  },
+  {
+   "en": "Many workers / don't want their companies / to know about their **extra** income.",
+   "ko": "많은 직장인들은 회사가 자신의 추가 수입에 대해 아는 것을 원하지 않는다."
+  },
+  {
+   "en": "Why are so many people / **taking on** a second job?",
+   "ko": "왜 그렇게 많은 사람들이 두 번째 일을 맡고 있을까?"
+  },
+  {
+   "en": "For some, / it's about money / — prices are high / and **salaries** grow slowly.",
+   "ko": "어떤 이들에게는 돈 문제다. 물가는 높고 월급은 천천히 오르니까."
+  },
+  {
+   "en": "For others, / it's about **security**.",
+   "ko": "다른 이들에게는 안정감의 문제다."
+  },
+  {
+   "en": "They don't believe / one company / can **take care of** them forever.",
+   "ko": "그들은 한 회사가 자신을 영원히 책임져 줄 거라고 믿지 않는다."
+  },
+  {
+   "en": "In fact, / many young workers / don't even want to become executives.",
+   "ko": "실제로 많은 젊은 직장인들은 임원이 되는 것조차 원하지 않는다."
+  },
+  {
+   "en": "Instead, / they are **building** skills and income / outside the office.",
+   "ko": "대신 그들은 사무실 밖에서 기술과 수입을 쌓고 있다."
+  },
+  {
+   "en": "Is it a smart plan / or just more stress? / The answer may depend on / how you **balance** it.",
+   "ko": "그것은 현명한 계획일까, 아니면 그저 더 많은 스트레스일까? 답은 그것을 어떻게 균형 잡느냐에 달려 있을지 모른다."
+  }
+ ],
+ "words": [
+  {
+   "word": "enough",
+   "ipa": "/ɪˈnʌf/",
+   "pos": "adj.",
+   "meaning": "충분한",
+   "synonym": "sufficient",
+   "example": "Do we have **enough** time?"
+  },
+  {
+   "word": "similar",
+   "ipa": "/ˈsɪmələr/",
+   "pos": "adj.",
+   "meaning": "비슷한",
+   "synonym": "alike",
+   "example": "We have **similar** tastes in music."
+  },
+  {
+   "word": "extra",
+   "ipa": "/ˈekstrə/",
+   "pos": "adj.",
+   "meaning": "추가의, 여분의",
+   "synonym": "additional",
+   "example": "I earn **extra** money by tutoring."
+  },
+  {
+   "word": "income",
+   "ipa": "/ˈɪnkʌm/",
+   "pos": "n.",
+   "meaning": "수입, 소득",
+   "synonym": "earnings",
+   "example": "Her **income** went up this year."
+  },
+  {
+   "word": "salary",
+   "ipa": "/ˈsæləri/",
+   "pos": "n.",
+   "meaning": "월급, 급여",
+   "synonym": "pay",
+   "example": "He asked for a higher **salary**."
+  },
+  {
+   "word": "security",
+   "ipa": "/sɪˈkjʊrəti/",
+   "pos": "n.",
+   "meaning": "안정, 안전",
+   "synonym": "safety",
+   "example": "A savings account gives me **security**."
+  },
+  {
+   "word": "build",
+   "ipa": "/bɪld/",
+   "pos": "v.",
+   "meaning": "쌓다, 만들다",
+   "synonym": "develop",
+   "example": "She is **building** her career step by step."
+  },
+  {
+   "word": "balance",
+   "ipa": "/ˈbæləns/",
+   "pos": "v.",
+   "meaning": "균형을 잡다",
+   "synonym": "manage",
+   "example": "It's hard to **balance** work and family."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "side job",
+   "meaning": "부업",
+   "example": "He drives a taxi as a **side job**."
+  },
+  {
+   "phrase": "take on",
+   "meaning": "(일·책임을) 맡다",
+   "example": "I can't **take on** another project."
+  },
+  {
+   "phrase": "take care of",
+   "meaning": "돌보다, 책임지다",
+   "example": "Who will **take care of** the dog?"
+  },
+  {
+   "phrase": "in fact",
+   "meaning": "사실은, 실제로",
+   "example": "**In fact**, I've never been to Jeju."
+  },
+  {
+   "phrase": "depend on",
+   "meaning": "~에 달려 있다",
+   "example": "It **depends on** the weather."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "Many workers don't want their companies **to know** about their extra income.",
+   "note": "want + 목적어 + to부정사: '~가 …하기를 원하다'. 부정 don't want로 '~가 …하는 것을 원하지 않다'."
+  },
+  {
+   "en": "They don't believe one company **can take care of** them forever.",
+   "note": "believe (that) + 주어 + 동사: 생각·믿음의 내용을 that절로. 조동사 can + 숙어 take care of."
+  },
+  {
+   "en": "The answer may **depend on how** you balance it.",
+   "note": "depend on + 간접의문문(how + 주어 + 동사): '어떻게 ~하느냐에 달려 있다'."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the passage mainly about?",
+   "options": [
+    "How to get promoted fast",
+    "Many young Korean workers having side jobs",
+    "Why Incruit is popular",
+    "A new tax law"
+   ],
+   "answer": "ⓑ 부업을 하는 한국의 젊은 직장인들"
+  },
+  {
+   "q": "Which age group had the highest rate of side jobs?",
+   "options": [
+    "20s",
+    "30s",
+    "40s",
+    "50s"
+   ],
+   "answer": "ⓑ 30대, 57% (5번 문장)"
+  },
+  {
+   "q": "Why might the real number be even higher?",
+   "answer": "많은 직장인이 회사에 추가 수입을 알리고 싶어 하지 않아서 (8번 문장)"
+  },
+  {
+   "q": "T / F : Most young workers in the passage want to become executives.",
+   "answer": "F — 임원이 되는 것조차 원하지 않는 사람이 많다 (13번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "I'm too busy to take ________ more work.",
+   "answer": "on"
+  },
+  {
+   "sentence": "Who will take care ________ your plants on vacation?",
+   "answer": "of"
+  },
+  {
+   "sentence": "________ fact, I've never been abroad.",
+   "answer": "In"
+  },
+  {
+   "sentence": "She has a ________ job selling photos online.",
+   "answer": "side"
+  },
+  {
+   "sentence": "It's not easy to ________ work and study.",
+   "answer": "balance"
+  }
+ ],
+ "output_task": "🗣 Speak: 9~15번 문장 쉐도잉 3회.\n✍️ Write: If you had a side job, what would it be? (2문장, take on 또는 depend on 사용)"
+}
