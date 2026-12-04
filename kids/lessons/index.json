@@ -868,5 +868,231 @@
    ]
   },
   "photo": "photos/2026-12-04-ko.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "day": 23,
+  "weekday": "월",
+  "en_title": "How Animals Stay Warm in Winter",
+  "ko_title": "동물들은 겨울을 어떻게 날까?",
+  "en_genre": "Nonfiction",
+  "ko_genre": "정보글",
+  "cover": {
+   "bg": "snow",
+   "items": [
+    [
+     "🦊",
+     40,
+     64,
+     30
+    ],
+    [
+     "🕊️",
+     72,
+     26,
+     14
+    ],
+    [
+     "🐿️",
+     18,
+     72,
+     16
+    ],
+    [
+     "❄️",
+     24,
+     20,
+     9
+    ],
+    [
+     "❄️",
+     82,
+     50,
+     8
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-07-en.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "day": 24,
+  "weekday": "화",
+  "en_title": "The Sleepy Bear",
+  "ko_title": "쿨쿨 겨울잠",
+  "en_genre": "Fiction",
+  "ko_genre": "동시",
+  "cover": {
+   "bg": "autumn",
+   "items": [
+    [
+     "🐻",
+     38,
+     62,
+     32
+    ],
+    [
+     "🫐",
+     72,
+     74,
+     14
+    ],
+    [
+     "🐟",
+     84,
+     54,
+     10
+    ],
+    [
+     "🍂",
+     20,
+     20,
+     10
+    ],
+    [
+     "🍁",
+     82,
+     20,
+     10
+    ]
+   ]
+  },
+  "photo": null
+ },
+ {
+  "date": "2026-12-09",
+  "day": 25,
+  "weekday": "수",
+  "en_title": "Where Does Snow Come From?",
+  "ko_title": "어린이 기자, 별빛 축제에 가다",
+  "en_genre": "Nonfiction",
+  "ko_genre": "기사문",
+  "cover": {
+   "bg": "snow",
+   "items": [
+    [
+     "☁️",
+     36,
+     28,
+     28
+    ],
+    [
+     "❄️",
+     24,
+     58,
+     12
+    ],
+    [
+     "❄️",
+     50,
+     66,
+     14
+    ],
+    [
+     "❄️",
+     74,
+     54,
+     12
+    ],
+    [
+     "⛄",
+     84,
+     82,
+     14
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-09-en.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "day": 26,
+  "weekday": "목",
+  "en_title": "Snowman Sam",
+  "ko_title": "개미와 베짱이",
+  "en_genre": "Fiction",
+  "ko_genre": "이야기",
+  "cover": {
+   "bg": "snow",
+   "items": [
+    [
+     "⛄",
+     44,
+     60,
+     36
+    ],
+    [
+     "🧒",
+     18,
+     72,
+     20
+    ],
+    [
+     "👧",
+     82,
+     72,
+     20,
+     true
+    ],
+    [
+     "❄️",
+     26,
+     20,
+     9
+    ],
+    [
+     "❄️",
+     70,
+     14,
+     8
+    ]
+   ]
+  },
+  "photo": null
+ },
+ {
+  "date": "2026-12-11",
+  "day": 27,
+  "weekday": "금",
+  "en_title": "Mittens, Hats, and Scarves",
+  "ko_title": "티끌 모아 태산",
+  "en_genre": "Nonfiction",
+  "ko_genre": "속담",
+  "cover": {
+   "bg": "snow",
+   "items": [
+    [
+     "🧤",
+     36,
+     58,
+     26
+    ],
+    [
+     "🧣",
+     66,
+     62,
+     22
+    ],
+    [
+     "🧢",
+     52,
+     30,
+     18
+    ],
+    [
+     "❄️",
+     20,
+     20,
+     9
+    ],
+    [
+     "❄️",
+     84,
+     22,
+     9
+    ]
+   ]
+  },
+  "photo": null
  }
 ]

@@ -1,0 +1,576 @@
+{
+ "version": 2,
+ "date": "2026-12-07",
+ "day": 23,
+ "weekday": "월",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Animals",
+  "title": "How Animals Stay Warm in Winter",
+  "title_ko": "동물들은 겨울을 어떻게 날까?",
+  "lets_start": {
+   "q": "Where do you think animals go in winter?",
+   "q_ko": "겨울에 동물들은 어디로 갈까요?",
+   "options": [
+    "They go to warm places.",
+    "They sleep."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "winter",
+    "meaning": "겨울",
+    "emoji": "❄️"
+   },
+   {
+    "word": "migrate",
+    "meaning": "먼 곳으로 옮겨 가다",
+    "emoji": "🕊️"
+   },
+   {
+    "word": "store",
+    "meaning": "모아 두다, 저장하다",
+    "emoji": "🌰"
+   },
+   {
+    "word": "fur",
+    "meaning": "털",
+    "emoji": "🧸"
+   },
+   {
+    "word": "hibernate",
+    "meaning": "겨울잠을 자다",
+    "emoji": "😴"
+   },
+   {
+    "word": "fat",
+    "meaning": "지방",
+    "emoji": "🫧"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-07-en.jpg",
+    "caption": "An Arctic fox in its thick winter coat",
+    "caption_ko": "두꺼운 겨울털을 입은 북극여우"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🦊",
+      40,
+      64,
+      30
+     ],
+     [
+      "🕊️",
+      72,
+      26,
+      14
+     ],
+     [
+      "🐿️",
+      18,
+      72,
+      16
+     ],
+     [
+      "❄️",
+      24,
+      20,
+      9
+     ],
+     [
+      "❄️",
+      82,
+      50,
+      8
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "In **winter**, it is cold and food is hard to find. So animals have clever ways to get through it.",
+    "ko": "겨울에는 춥고 먹이를 찾기 어려워요. 그래서 동물들은 겨울을 나는 똑똑한 방법이 있어요."
+   },
+   {
+    "text": "Some birds **migrate**. They fly to warm places. Squirrels **store** nuts in the ground. Other animals grow thick **fur**.",
+    "ko": "어떤 새는 먼 곳으로 옮겨 가요. 따뜻한 곳으로 날아가요. 다람쥐는 땅에 견과를 모아 두어요. 어떤 동물은 두꺼운 털이 자라요.",
+    "scene": {
+     "bg": "snow",
+     "items": [
+      [
+       "🕊️",
+       22,
+       34,
+       14
+      ],
+      [
+       "➡️",
+       38,
+       36,
+       8
+      ],
+      [
+       "🌴",
+       58,
+       40,
+       14
+      ],
+      [
+       "🐿️",
+       26,
+       72,
+       18
+      ],
+      [
+       "🌰",
+       56,
+       84,
+       8
+      ],
+      [
+       "🦊",
+       82,
+       70,
+       18
+      ]
+     ]
+    }
+   },
+   {
+    "text": "Bats and chipmunks **hibernate**. That is a very deep sleep. Their hearts beat slowly, and they live on body **fat**.",
+    "ko": "박쥐와 줄무늬다람쥐는 겨울잠을 자요. 아주 깊은 잠이에요. 심장이 천천히 뛰고, 몸의 지방으로 살아요.",
+    "scene": {
+     "bg": "night",
+     "items": [
+      [
+       "🦇",
+       34,
+       44,
+       20
+      ],
+      [
+       "💤",
+       56,
+       30,
+       12
+      ],
+      [
+       "🐿️",
+       70,
+       70,
+       18
+      ],
+      [
+       "🕳️",
+       84,
+       84,
+       12
+      ]
+     ]
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "Squirrels ___ nuts in the ground.",
+   "answer": "store"
+  },
+  "you_know": {
+   "emoji": "🦊",
+   "text": "In winter, an Arctic fox's fur turns white. It helps the fox blend in with the snow!",
+   "text_ko": "겨울이 되면 북극여우의 털이 하얗게 변해요. 눈 속에 잘 숨을 수 있어요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "how animals get through the cold winter",
+    "how animals build snowmen"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What do some birds do in winter?",
+    "options": [
+     [
+      "🕊️",
+      "They fly to warm places."
+     ],
+     [
+      "🏊",
+      "They swim in the lake."
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What do squirrels do with nuts?",
+    "options": [
+     [
+      "🌰",
+      "They store them in the ground."
+     ],
+     [
+      "🔥",
+      "They cook them."
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "In winter, food is ___ to find.",
+    "choices": [
+     "hard",
+     "easy",
+     "loud"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Bats and chipmunks take a very deep ___.",
+    "choices": [
+     "sleep",
+     "walk",
+     "song"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Hibernating animals live on body ___.",
+    "choices": [
+     "fat",
+     "water",
+     "sand"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🕊️",
+    "sentence": "Many birds ___ to warm places.",
+    "options": [
+     "migrate",
+     "store"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🐸",
+    "sentence": "A frog can ___ under the leaves.",
+    "options": [
+     "hibernate",
+     "migrate"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🐻‍❄️",
+    "sentence": "A polar bear has thick white ___.",
+    "options": [
+     "fur",
+     "store"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Winter Survival",
+   "heads": [
+    "Migrate",
+    "Store",
+    "Hibernate"
+   ],
+   "choices": [
+    "Birds fly to warm places.",
+    "Squirrels hide nuts in the ground.",
+    "Bats sleep deeply and live on body fat."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "What do you do to stay warm in winter?",
+   "q_ko": "겨울에 따뜻하게 지내려고 무엇을 하나요?",
+   "frame": "To stay warm, I ___."
+  },
+  "sources": "Time for Kids, Discover Magazine, Michigan State University Extension (animal adaptations for winter)"
+ },
+ "ko": {
+  "genre": "정보글",
+  "level": "초1~2",
+  "theme": "동물의 겨울나기",
+  "title": "동물들은 겨울을 어떻게 날까?",
+  "lets_start": {
+   "q": "겨울에 곰은 무엇을 할까요?",
+   "options": [
+    "굴에서 오래 자요",
+    "눈사람을 만들어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "겨울잠",
+    "meaning": "겨울 동안 오래 자는 잠",
+    "emoji": "😴"
+   },
+   {
+    "word": "철새",
+    "meaning": "계절마다 사는 곳을 옮기는 새",
+    "emoji": "🕊️"
+   },
+   {
+    "word": "먹이",
+    "meaning": "동물이 먹는 음식",
+    "emoji": "🌰"
+   },
+   {
+    "word": "털",
+    "meaning": "동물의 몸에 난 가는 실 같은 것",
+    "emoji": "🧸"
+   },
+   {
+    "word": "굴",
+    "meaning": "땅이나 바위에 뚫린 구멍",
+    "emoji": "🕳️"
+   },
+   {
+    "word": "지방",
+    "meaning": "몸속에 쌓아 두는 기름기",
+    "emoji": "🫧"
+   }
+  ],
+  "hero": {
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🐻",
+      38,
+      62,
+      28
+     ],
+     [
+      "🐿️",
+      68,
+      70,
+      16
+     ],
+     [
+      "🕊️",
+      76,
+      28,
+      14
+     ],
+     [
+      "❄️",
+      22,
+      22,
+      9
+     ],
+     [
+      "🌰",
+      56,
+      84,
+      8
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "겨울에는 춥고 **먹이**가 적어요. 그래서 동물들은 저마다 겨울을 나는 방법이 있어요."
+   },
+   {
+    "text": "기러기 같은 **철새**는 따뜻한 곳으로 날아가요. 다람쥐는 가을에 모아 둔 도토리를 먹어요. 북극여우는 두꺼운 **털**로 추위를 막아요.",
+    "scene": {
+     "bg": "snow",
+     "items": [
+      [
+       "🕊️",
+       24,
+       34,
+       14
+      ],
+      [
+       "🌴",
+       60,
+       40,
+       14
+      ],
+      [
+       "🐿️",
+       26,
+       72,
+       18
+      ],
+      [
+       "🦊",
+       80,
+       70,
+       18
+      ]
+     ]
+    }
+   },
+   {
+    "text": "곰과 박쥐는 **굴**에서 **겨울잠**을 자요. 가을에 많이 먹어서 몸에 **지방**을 쌓아 두었다가, 겨울에는 그것으로 살아요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "철새는 겨울에 ___ 곳으로 날아가요.",
+   "answer": "따뜻한"
+  },
+  "you_know": {
+   "emoji": "🐻",
+   "text": "곰은 겨울잠을 자는 동안 심장이 아주 천천히 뛰어요."
+  },
+  "main_idea": {
+   "q": "이 글은 무엇을 알려 주나요?",
+   "options": [
+    "동물들이 겨울을 나는 여러 방법",
+    "눈사람을 만드는 방법"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "철새는 겨울에 어떻게 하나요?",
+    "options": [
+     [
+      "🕊️",
+      "따뜻한 곳으로 날아가요"
+     ],
+     [
+      "🏊",
+      "물속에서 살아요"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "곰은 겨울에 무엇으로 살아가나요?",
+    "options": [
+     [
+      "🫧",
+      "몸에 쌓아 둔 지방"
+     ],
+     [
+      "🍕",
+      "피자"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "다람쥐는 겨울에 무엇을 먹나요?",
+    "choices": [
+     "모아 둔 도토리",
+     "아이스크림",
+     "모래"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "북극여우는 무엇으로 추위를 막나요?",
+    "choices": [
+     "두꺼운 털",
+     "얇은 옷",
+     "우산"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "곰과 박쥐는 어디에서 겨울잠을 자나요?",
+    "choices": [
+     "굴",
+     "바다",
+     "나무 꼭대기"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🕊️",
+    "sentence": "___는 계절마다 사는 곳을 옮겨요.",
+    "options": [
+     "철새",
+     "겨울잠"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🐻",
+    "sentence": "곰은 겨울 동안 ___을 자요.",
+    "options": [
+     "겨울잠",
+     "먹이"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🐇",
+    "sentence": "토끼는 풀을 ___로 먹어요.",
+    "options": [
+     "먹이",
+     "굴"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "겨울나기 방법",
+   "heads": [
+    "철새",
+    "다람쥐",
+    "곰"
+   ],
+   "choices": [
+    "따뜻한 곳으로 날아가요",
+    "모아 둔 도토리를 먹어요",
+    "굴에서 겨울잠을 자요"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "내가 동물이라면 겨울을 어떻게 보내고 싶나요?",
+   "frame": "나는 겨울에 ___ 싶어요."
+  },
+  "dictation": [
+   "겨울잠",
+   "철새",
+   "먹이",
+   "다람쥐",
+   "도토리"
+  ],
+  "copy": "곰은 굴에서 겨울잠을 자요.",
+  "sources": "Time for Kids, Michigan State University Extension, PBS NOVA(곰의 겨울나기)를 확인해 새로 씀"
+ },
+ "write": {
+  "ref_ko": "마태복음 6장 26절",
+  "ref": "Matthew 6:26",
+  "ko": "하늘 아버지가 먹여요.",
+  "en": "Your heavenly Father feeds them.",
+  "words": [
+   "하늘",
+   "아버지"
+  ],
+  "prompt": "오늘 맛있게 먹은 것을 써 보세요."
+ }
+}

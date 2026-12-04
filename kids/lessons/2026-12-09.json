@@ -1,0 +1,577 @@
+{
+ "version": 2,
+ "date": "2026-12-09",
+ "day": 25,
+ "weekday": "수",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Weather",
+  "title": "Where Does Snow Come From?",
+  "title_ko": "눈은 어디에서 올까?",
+  "lets_start": {
+   "q": "Where does snow come from?",
+   "q_ko": "눈은 어디에서 올까요?",
+   "options": [
+    "from the clouds",
+    "from the ground"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "cloud",
+    "meaning": "구름",
+    "emoji": "☁️"
+   },
+   {
+    "word": "freeze",
+    "meaning": "얼다",
+    "emoji": "🧊"
+   },
+   {
+    "word": "dust",
+    "meaning": "먼지",
+    "emoji": "✨"
+   },
+   {
+    "word": "crystal",
+    "meaning": "결정(반짝이는 작은 조각)",
+    "emoji": "💎"
+   },
+   {
+    "word": "snowflake",
+    "meaning": "눈송이",
+    "emoji": "❄️"
+   },
+   {
+    "word": "heavy",
+    "meaning": "무거운",
+    "emoji": "⚖️"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-09-en.jpg",
+    "caption": "Snowflakes under a microscope (colors added)",
+    "caption_ko": "현미경으로 본 눈송이 (색을 입혔어요)"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "☁️",
+      36,
+      28,
+      28
+     ],
+     [
+      "❄️",
+      24,
+      58,
+      12
+     ],
+     [
+      "❄️",
+      50,
+      66,
+      14
+     ],
+     [
+      "❄️",
+      74,
+      54,
+      12
+     ],
+     [
+      "⛄",
+      84,
+      82,
+      14
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Snow begins high in the **clouds**. It is very cold up there. A tiny drop of water **freezes** onto a speck of **dust**.",
+    "ko": "눈은 높은 구름 속에서 시작돼요. 그곳은 아주 추워요. 작은 물방울이 먼지 알갱이 위에서 얼어요."
+   },
+   {
+    "text": "The drop becomes a little ice **crystal**. Water vapor freezes onto it, and it grows six arms. This is a **snowflake**!",
+    "ko": "물방울은 작은 얼음 결정이 돼요. 수증기가 그 위에 얼어붙어서 여섯 개의 팔이 자라요. 이것이 눈송이예요!",
+    "scene": {
+     "bg": "snow",
+     "items": [
+      [
+       "💧",
+       22,
+       52,
+       12
+      ],
+      [
+       "➡️",
+       40,
+       52,
+       8
+      ],
+      [
+       "💎",
+       58,
+       52,
+       14
+      ],
+      [
+       "➡️",
+       72,
+       52,
+       8
+      ],
+      [
+       "❄️",
+       86,
+       52,
+       14
+      ]
+     ]
+    }
+   },
+   {
+    "text": "When the snowflake gets **heavy**, it falls to the ground. Each snowflake takes its own path through the sky, so no two are exactly the same.",
+    "ko": "눈송이가 무거워지면 땅으로 떨어져요. 눈송이마다 하늘에서 지나온 길이 달라서 똑같은 눈송이는 없어요.",
+    "scene": {
+     "bg": "snow",
+     "items": [
+      [
+       "☁️",
+       50,
+       24,
+       26
+      ],
+      [
+       "❄️",
+       30,
+       52,
+       11
+      ],
+      [
+       "❄️",
+       52,
+       62,
+       11
+      ],
+      [
+       "❄️",
+       74,
+       54,
+       11
+      ],
+      [
+       "🏔️",
+       50,
+       84,
+       20
+      ]
+     ]
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "A snowflake has ___ arms.",
+   "answer": "six"
+  },
+  "you_know": {
+   "emoji": "🌈",
+   "text": "Snow looks white because many tiny ice crystals bounce all the colors of light back to your eyes.",
+   "text_ko": "눈이 하얗게 보이는 것은 수많은 작은 얼음 결정이 모든 색의 빛을 눈으로 되튕기기 때문이에요."
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "how a snowflake forms and falls",
+    "how clouds are painted"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "Where does snow begin?",
+    "options": [
+     [
+      "☁️",
+      "high in the clouds"
+     ],
+     [
+      "🏔️",
+      "on a mountain top"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "How many arms does a snowflake grow?",
+    "options": [
+     [
+      "6️⃣",
+      "six"
+     ],
+     [
+      "4️⃣",
+      "four"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "A tiny water drop freezes onto a speck of ___.",
+    "choices": [
+     "dust",
+     "sugar",
+     "paper"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The snowflake falls when it gets ___.",
+    "choices": [
+     "heavy",
+     "warm",
+     "loud"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "No two snowflakes are exactly ___.",
+    "choices": [
+     "the same",
+     "cold",
+     "big"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🌥️",
+    "sentence": "A gray ___ is in the sky.",
+    "options": [
+     "cloud",
+     "freeze"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🍦",
+    "sentence": "Water can ___ in the freezer.",
+    "options": [
+     "freeze",
+     "dust"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🌟",
+    "sentence": "Ice ___s shine in the sun.",
+    "options": [
+     "crystal",
+     "heavy"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Making Snow",
+   "heads": [
+    "Start",
+    "Grow",
+    "Fall"
+   ],
+   "choices": [
+    "A cold water drop freezes onto dust.",
+    "The ice crystal grows six arms.",
+    "The heavy snowflake falls down."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "What do you like about snow?",
+   "q_ko": "눈의 어떤 점이 좋은가요?",
+   "frame": "I like snow because ___."
+  },
+  "sources": "NOAA SciJinks (How do snowflakes form?), Met Office, Live Science (Why is snow white?)"
+ },
+ "ko": {
+  "genre": "기사문",
+  "level": "초1~2",
+  "theme": "어린이 기자",
+  "title": "어린이 기자, 별빛 축제에 가다",
+  "lets_start": {
+   "q": "과학관에 가 본 적이 있나요?",
+   "options": [
+    "가 봤어요",
+    "아직 안 가 봤어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "기사",
+    "meaning": "일어난 일을 알리는 글",
+    "emoji": "📰"
+   },
+   {
+    "word": "축제",
+    "meaning": "여러 사람이 모여 즐기는 큰 잔치",
+    "emoji": "🎉"
+   },
+   {
+    "word": "과학관",
+    "meaning": "과학을 보고 체험하는 곳",
+    "emoji": "🔭"
+   },
+   {
+    "word": "강정",
+    "meaning": "곡식에 조청을 묻혀 굳힌 우리나라 과자",
+    "emoji": "🍯"
+   },
+   {
+    "word": "한식",
+    "meaning": "우리나라 전통 음식",
+    "emoji": "🍚"
+   },
+   {
+    "word": "체험",
+    "meaning": "직접 해 보는 것",
+    "emoji": "🙌"
+   }
+  ],
+  "hero": {
+   "scene": {
+    "bg": "night",
+    "items": [
+     [
+      "🔭",
+      36,
+      56,
+      28
+     ],
+     [
+      "⭐",
+      20,
+      22,
+      10
+     ],
+     [
+      "🌙",
+      78,
+      24,
+      14
+     ],
+     [
+      "🍯",
+      70,
+      72,
+      14
+     ],
+     [
+      "🎉",
+      54,
+      30,
+      10
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "서울 노원에 있는 서울시립**과학관**에서 별빛 **축제**가 열렸어요. 한 어린이 기자가 가족과 함께 다녀와서 **기사**를 썼어요."
+   },
+   {
+    "text": "그날은 10월 24일, '한식의 날'이었어요. 그래서 우리나라 전통 과자인 **강정**을 만들어 보는 **체험**을 골랐어요. 별, 달, 하트 모양 틀에 넣어 굳히면 끝이에요!",
+    "scene": {
+     "bg": "night",
+     "items": [
+      [
+       "🍯",
+       26,
+       62,
+       16
+      ],
+      [
+       "⭐",
+       50,
+       58,
+       16
+      ],
+      [
+       "🌙",
+       66,
+       58,
+       14
+      ],
+      [
+       "💛",
+       84,
+       58,
+       12
+      ]
+     ]
+    }
+   },
+   {
+    "text": "선생님은 밥 한 공기에 쌀이 약 2,500알 들어 있다고 알려 주셨어요. 기자는 밥을 먹을 때 고마운 마음이 들었대요. 만든 강정은 친구들과 맛있게 나누어 먹었어요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "10월 24일은 ___의 날이에요.",
+   "answer": "한식"
+  },
+  "you_know": {
+   "emoji": "🍚",
+   "text": "밥 한 공기를 만들려면 벼를 키워서 쌀이 되기까지 여섯 달이 넘게 걸린다고 해요."
+  },
+  "main_idea": {
+   "q": "이 기사는 무엇을 알려 주나요?",
+   "options": [
+    "별빛 축제에서 강정을 만든 이야기",
+    "수영장에서 놀았던 이야기"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "별빛 축제는 어디에서 열렸나요?",
+    "options": [
+     [
+      "🔭",
+      "서울시립과학관"
+     ],
+     [
+      "🏫",
+      "학교 운동장"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "어린이 기자는 무엇을 만들었나요?",
+    "options": [
+     [
+      "🍯",
+      "강정"
+     ],
+     [
+      "🍰",
+      "케이크"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "10월 24일은 무슨 날인가요?",
+    "choices": [
+     "한식의 날",
+     "어린이날",
+     "한글날"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "강정은 어떤 모양 틀에 넣었나요?",
+    "choices": [
+     "별, 달, 하트",
+     "자동차",
+     "공룡"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "밥 한 공기에는 쌀이 약 몇 알 들어 있나요?",
+    "choices": [
+     "2,500알",
+     "25알",
+     "250,000알"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "📰",
+    "sentence": "어린이 기자가 ___를 썼어요.",
+    "options": [
+     "기사",
+     "강정"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🎉",
+    "sentence": "가을 ___에서 노래도 부르고 춤도 췄어요.",
+    "options": [
+     "축제",
+     "체험"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🙌",
+    "sentence": "직접 만들어 보는 ___을 했어요.",
+    "options": [
+     "체험",
+     "한식"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "기사 정리하기",
+   "heads": [
+    "어디에서?",
+    "무엇을?",
+    "알게 된 것"
+   ],
+   "choices": [
+    "서울시립과학관 별빛 축제",
+    "별·달·하트 모양 강정 만들기",
+    "밥 한 공기에 쌀 약 2,500알"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "내가 기자라면 어디에 가서 기사를 쓰고 싶나요?",
+   "frame": "나는 ___에 가서 기사를 쓰고 싶어요."
+  },
+  "dictation": [
+   "기사",
+   "축제",
+   "과학관",
+   "강정",
+   "한식"
+  ],
+  "copy": "별 모양 강정을 만들었어요.",
+  "parent_tip": "'언제, 어디서, 무엇을'을 찾으며 읽으면 기사문 읽기가 쉬워져요.",
+  "sources": "내친구서울(kids.seoul.go.kr) 어린이 기자 기사 '축제가 쏟아지는 서울시립과학관의 별빛 축제!'(2026.10.24)를 읽고 초1 눈높이로 새로 씀"
+ },
+ "write": {
+  "ref_ko": "시편 147편 16절",
+  "ref": "Psalms 147:16",
+  "ko": "눈을 솜처럼 주세요.",
+  "en": "He gives snow like wool",
+  "words": [
+   "눈",
+   "솜"
+  ],
+  "prompt": "눈을 보면 떠오르는 것은?"
+ }
+}
