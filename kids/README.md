@@ -49,4 +49,4 @@
    - 3.0MB를 넘으면: `build_week.py`의 인쇄용 사진 폭(600)을 500으로 낮춰 다시 빌드하거나, 쪽수가 많으면 사진을 줄인다.
    - 절대 PyMuPDF `rewrite_images()`를 쓰지 않는다(이모지 그림이 지워진다).
 5. 커밋 · push → **PDF를 첨부해서** 메일 발송: `node kids/make_email.js week-<월요일>.pdf <5일치 json> --attach` 출력을 htmlBody로, PDF는 Gmail `send_message`의 attachments(`content`: `sha256:<해시>:<절대경로>`, filename `week-<월요일>.pdf`, mimeType `application/pdf`)로 붙인다. 해시는 `sha256sum`으로. 첨부 용량 한도(약 3MB)를 넘겨 거절되면 메일 안 링크 버튼만 있는 판(`--attach` 없이)으로 보낸다.
-6. PR을 만들어 main에 squash 병합(사이트 갱신).
+6. `gh api`(REST)로 PR 생성 후 squash 병합(사이트 갱신): POST repos/{owner}/{repo}/pulls, PUT pulls/{n}/merge -f merge_method=squash.

@@ -1,0 +1,572 @@
+{
+ "version": 2,
+ "date": "2026-12-08",
+ "day": 24,
+ "weekday": "화",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "Animals",
+  "title": "The Sleepy Bear",
+  "title_ko": "졸린 곰",
+  "lets_start": {
+   "q": "Do you get sleepy in winter?",
+   "q_ko": "겨울에 졸릴 때가 있나요?",
+   "options": [
+    "Yes, I do!",
+    "No, I don't."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "sleepy",
+    "meaning": "졸린",
+    "emoji": "😴"
+   },
+   {
+    "word": "berries",
+    "meaning": "산딸기류 열매",
+    "emoji": "🫐"
+   },
+   {
+    "word": "fat",
+    "meaning": "통통한, 살찐",
+    "emoji": "🐻"
+   },
+   {
+    "word": "den",
+    "meaning": "굴, 보금자리",
+    "emoji": "🕳️"
+   },
+   {
+    "word": "yawn",
+    "meaning": "하품하다",
+    "emoji": "🥱"
+   },
+   {
+    "word": "spring",
+    "meaning": "봄",
+    "emoji": "🌸"
+   }
+  ],
+  "hero": {
+   "scene": {
+    "bg": "autumn",
+    "items": [
+     [
+      "🐻",
+      38,
+      62,
+      32
+     ],
+     [
+      "🫐",
+      72,
+      74,
+      14
+     ],
+     [
+      "🐟",
+      84,
+      54,
+      10
+     ],
+     [
+      "🍂",
+      20,
+      20,
+      10
+     ],
+     [
+      "🍁",
+      82,
+      20,
+      10
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Bruno the bear is very **sleepy**. It is fall, so he eats and eats. **Berries**, fish, and more berries! He gets big and **fat**.",
+    "ko": "곰 브루노는 아주 졸려요. 가을이라서 먹고 또 먹어요. 열매, 물고기, 또 열매! 브루노는 커지고 통통해져요."
+   },
+   {
+    "text": "Snow begins to fall. Bruno finds a warm **den**. He closes his eyes. \"Good night,\" he says with a big **yawn**.",
+    "ko": "눈이 내리기 시작해요. 브루노는 따뜻한 굴을 찾아요. 눈을 감아요. \"잘 자.\" 브루노가 커다란 하품과 함께 말해요.",
+    "scene": {
+     "bg": "snow",
+     "items": [
+      [
+       "🕳️",
+       50,
+       64,
+       30
+      ],
+      [
+       "🐻",
+       50,
+       66,
+       22
+      ],
+      [
+       "🥱",
+       66,
+       40,
+       10
+      ],
+      [
+       "❄️",
+       20,
+       20,
+       9
+      ],
+      [
+       "❄️",
+       80,
+       24,
+       9
+      ]
+     ]
+    }
+   },
+   {
+    "text": "Months go by. One day, the sun is bright. It is **spring**! Bruno wakes up and stretches. \"I'm hungry!\" he says.",
+    "ko": "몇 달이 지나요. 어느 날 해가 환하게 떠요. 봄이에요! 브루노가 깨어나 기지개를 켜요. \"배고파!\" 브루노가 말해요.",
+    "scene": {
+     "bg": "day",
+     "items": [
+      [
+       "🐻",
+       40,
+       62,
+       30
+      ],
+      [
+       "🌸",
+       16,
+       70,
+       14
+      ],
+      [
+       "🌷",
+       70,
+       74,
+       14
+      ],
+      [
+       "☀️",
+       84,
+       16,
+       12
+      ],
+      [
+       "🍽️",
+       82,
+       52,
+       9
+      ]
+     ]
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "Bruno finds a warm ___.",
+   "answer": "den"
+  },
+  "you_know": {
+   "emoji": "💓",
+   "text": "In winter, a bear's heart beats much more slowly. It lives on the fat stored in its body.",
+   "text_ko": "겨울에 곰의 심장은 훨씬 천천히 뛰어요. 몸에 쌓아 둔 지방으로 살아가요."
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "Bruno eating, sleeping in a den, and waking in spring",
+    "Bruno flying to a warm place"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What does Bruno eat in fall?",
+    "options": [
+     [
+      "🫐",
+      "berries and fish"
+     ],
+     [
+      "🍕",
+      "pizza"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where does Bruno sleep?",
+    "options": [
+     [
+      "🕳️",
+      "in a warm den"
+     ],
+     [
+      "🌳",
+      "on top of a tree"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "Bruno is very ___ in fall.",
+    "choices": [
+     "sleepy",
+     "tiny",
+     "angry"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Bruno wakes up in ___.",
+    "choices": [
+     "spring",
+     "fall",
+     "the night"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At the end, Bruno says, \"I'm ___!\"",
+    "choices": [
+     "hungry",
+     "cold",
+     "lost"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🥱",
+    "sentence": "I ___ when I am tired.",
+    "options": [
+     "yawn",
+     "den"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🌷",
+    "sentence": "Flowers bloom in ___.",
+    "options": [
+     "spring",
+     "berries"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🦊",
+    "sentence": "A fox sleeps in its ___.",
+    "options": [
+     "den",
+     "yawn"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "Bruno eats lots of berries and fish.",
+    "Bruno finds a den and sleeps.",
+    "Bruno wakes up in spring, hungry."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "What would you eat before a long sleep?",
+   "q_ko": "긴 잠을 자기 전에 무엇을 먹고 싶나요?",
+   "frame": "I would eat ___."
+  },
+  "sources": "창작 이야기 (곰의 겨울나기는 PBS NOVA, Sierra Club 자료 참고)"
+ },
+ "ko": {
+  "genre": "동시",
+  "level": "초1~2",
+  "theme": "겨울잠 동시",
+  "title": "쿨쿨 겨울잠",
+  "lets_start": {
+   "q": "겨울잠 자는 동물을 알고 있나요?",
+   "options": [
+    "곰, 개구리",
+    "참새"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "쿨쿨",
+    "meaning": "깊이 자는 소리를 흉내 낸 말",
+    "emoji": "💤"
+   },
+   {
+    "word": "포근포근",
+    "meaning": "부드럽고 따뜻한 모양",
+    "emoji": "🧸"
+   },
+   {
+    "word": "새근새근",
+    "meaning": "고르게 숨 쉬며 자는 소리",
+    "emoji": "😴"
+   },
+   {
+    "word": "기지개",
+    "meaning": "자고 일어나 팔다리를 쭉 펴는 것",
+    "emoji": "🙆"
+   },
+   {
+    "word": "봄",
+    "meaning": "겨울 다음 계절",
+    "emoji": "🌸"
+   },
+   {
+    "word": "깨다",
+    "meaning": "잠에서 벗어나다",
+    "emoji": "⏰"
+   }
+  ],
+  "hero": {
+   "scene": {
+    "bg": "night",
+    "items": [
+     [
+      "🐻",
+      40,
+      60,
+      30
+     ],
+     [
+      "💤",
+      62,
+      34,
+      14
+     ],
+     [
+      "🐸",
+      76,
+      76,
+      12
+     ],
+     [
+      "⭐",
+      20,
+      20,
+      9
+     ],
+     [
+      "❄️",
+      84,
+      24,
+      9
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "눈이 **포근포근** 내리는 밤\n곰 아저씨는 **쿨쿨**\n굴속에서 **새근새근**"
+   },
+   {
+    "text": "개구리도 쿨쿨\n다람쥐도 쿨쿨\n모두 모두 꿈나라",
+    "scene": {
+     "bg": "night",
+     "items": [
+      [
+       "🐸",
+       24,
+       70,
+       16
+      ],
+      [
+       "🐿️",
+       50,
+       70,
+       16
+      ],
+      [
+       "🦇",
+       76,
+       40,
+       16
+      ],
+      [
+       "💤",
+       50,
+       30,
+       12
+      ]
+     ]
+    }
+   },
+   {
+    "text": "**봄**이 오면 눈을 뜨고\n**기지개** 쭈욱 켜며\n\"안녕, 봄!\" 인사해요"
+   }
+  ],
+  "pop_quiz": {
+   "q": "곰 아저씨는 굴속에서 ___ 잠을 자요.",
+   "answer": "새근새근"
+  },
+  "you_know": {
+   "emoji": "🎵",
+   "text": "'쿨쿨', '새근새근'처럼 소리나 모양을 흉내 내는 말을 쓰면 시가 더 재미있어져요."
+  },
+  "main_idea": {
+   "q": "이 시는 무엇에 대한 시인가요?",
+   "options": [
+    "겨울잠을 자는 동물들",
+    "신나는 눈싸움"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "시에서 곰 아저씨는 무엇을 하나요?",
+    "options": [
+     [
+      "💤",
+      "쿨쿨 자요"
+     ],
+     [
+      "⚽",
+      "축구를 해요"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "봄이 오면 동물들은 어떻게 하나요?",
+    "options": [
+     [
+      "🙆",
+      "눈을 뜨고 기지개를 켜요"
+     ],
+     [
+      "😴",
+      "계속 자요"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "눈은 어떻게 내리나요?",
+    "choices": [
+     "포근포근",
+     "쾅쾅",
+     "뚝뚝"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "시에 나오지 않는 동물은?",
+    "choices": [
+     "사자",
+     "곰",
+     "개구리"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "동물들이 봄에 하는 인사는?",
+    "choices": [
+     "안녕, 봄!",
+     "잘 자!",
+     "고마워!"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🙆",
+    "sentence": "아침에 일어나 ___를 쭉 켰어요.",
+    "options": [
+     "기지개",
+     "봄"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🌸",
+    "sentence": "꽃이 피는 ___이 왔어요.",
+    "options": [
+     "봄",
+     "쿨쿨"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "😴",
+    "sentence": "아기가 ___ 잠을 자요.",
+    "options": [
+     "새근새근",
+     "포근포근"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "시 정리하기",
+   "heads": [
+    "첫째 연",
+    "둘째 연",
+    "셋째 연"
+   ],
+   "choices": [
+    "곰 아저씨가 굴속에서 자요",
+    "개구리와 다람쥐도 자요",
+    "봄이 오면 깨어나요"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "'쿨쿨' 같은 흉내 내는 말을 하나 더 만들어 보세요.",
+   "frame": "나는 ___ 하고 말해요."
+  },
+  "dictation": [
+   "겨울잠",
+   "쿨쿨",
+   "포근포근",
+   "기지개",
+   "봄"
+  ],
+  "copy": "곰 아저씨는 쿨쿨 자요.",
+  "parent_tip": "시를 소리 내어 읽으며 '쿨쿨', '새근새근'을 목소리를 바꿔 흉내 내 보세요.",
+  "sources": "창작 동시 (겨울잠 내용은 Time for Kids, PBS NOVA 확인)"
+ },
+ "write": {
+  "ref_ko": "시편 4편 8절",
+  "ref": "Psalms 4:8",
+  "ko": "편안히 누워 자요.",
+  "en": "In peace I will both lay myself down and sleep",
+  "words": [
+   "편안",
+   "잠"
+  ],
+  "prompt": "잠자기 전에 하고 싶은 말은?"
+ }
+}
