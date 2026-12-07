@@ -62,24 +62,24 @@ EN["2026-12-09"] = {
  "sources": "LEGO Group History (lego.com), Wikipedia (History of Lego)를 확인해 새로 씀"
 }
 EN["2026-12-10"] = {
- "genre": "Fiction", "level": "Bricks 100", "theme": "Adventure", "title": "Kai the Little Ninja", "title_ko": "꼬마 닌자 카이",
- "lets_start": {"q": "Can you walk without any sound?", "q_ko": "소리 없이 걸을 수 있나요?", "options": ["Yes, I can!", "I will try!"]},
- "new_words": [{"word": "ninja", "meaning": "닌자", "emoji": "🥷"}, {"word": "balance", "meaning": "균형을 잡다", "emoji": "⚖️"}, {"word": "quiet", "meaning": "조용한", "emoji": "🤫"}, {"word": "sneak", "meaning": "살금살금 가다", "emoji": "👣"}, {"word": "cookie", "meaning": "쿠키", "emoji": "🍪"}, {"word": "whisper", "meaning": "속삭이다", "emoji": "🗣️"}],
- "hero": {"photo": P("photos/2026-12-10-en.jpg", "Ninja clothes at a museum in Japan", "일본 박물관에 전시된 닌자 옷"), "scene": {"bg": "night", "items": [["🥷", 50, 60, 30]]}},
+ "genre": "Nonfiction", "level": "Bricks 120", "theme": "Toys & Shows", "title": "Meet the Ninja of Ninjago", "title_ko": "닌자고의 닌자들을 만나요",
+ "lets_start": {"q": "Do you know LEGO Ninjago?", "q_ko": "레고 닌자고를 알고 있나요?", "options": ["Yes, I love it!", "Not yet."]},
+ "new_words": [{"word": "ninja", "meaning": "닌자", "emoji": "🥷"}, {"word": "team", "meaning": "팀, 한편", "emoji": "🤝"}, {"word": "power", "meaning": "힘, 특별한 능력", "emoji": "💪"}, {"word": "fire", "meaning": "불", "emoji": "🔥"}, {"word": "lightning", "meaning": "번개", "emoji": "⚡"}, {"word": "spin", "meaning": "빙글빙글 돌다", "emoji": "🌀"}],
+ "hero": {"photo": P("photos/2026-12-10-en.jpg", "Opening day of Ninjago World at LEGOLAND Billund, Denmark", "덴마크 레고랜드 닌자고 월드가 문을 연 날"), "scene": {"bg": "night", "items": [["🥷", 50, 60, 30]]}},
  "passage": [
-  {"text": "Kai wants to be a **ninja**. Every day, he trains in the garden. First, he learns to **balance** on one foot.", "ko": "카이는 닌자가 되고 싶어요. 매일 마당에서 훈련해요. 먼저 한 발로 균형 잡는 법을 배워요."},
-  {"text": "Next, he learns to be **quiet**. Step, step, step. No sound! Kai **sneaks** past his sleeping dog.", "ko": "다음에는 조용히 하는 법을 배워요. 사뿐, 사뿐, 사뿐. 소리가 안 나요! 카이는 자는 강아지 옆을 살금살금 지나가요.", "photo": P("photos/2026-12-10-en2.jpg", "Ninja tools called shuriken", "닌자가 쓰던 도구, 수리검")},
-  {"text": "At night, Kai tiptoes to the kitchen. He finds one **cookie**. Crunch! \"Who is there?\" asks Mom. \"Just a ninja,\" Kai **whispers**.", "ko": "밤이 되자 카이는 까치발로 부엌에 가요. 쿠키 하나를 찾았어요. 오독! \"거기 누구니?\" 엄마가 물어요. \"그냥 닌자예요.\" 카이가 속삭여요."}
+  {"text": "Ninjago is a LEGO world full of **ninja**. It began as LEGO sets in 2011. Then it became a TV show, a movie, and video games."},
+  {"text": "The ninja are a **team**. Each ninja has a color and a **power**. Kai is red and uses **fire**. Jay is blue and uses **lightning**. Lloyd is the Green Ninja.", "photo": P("photos/2026-12-10-en2.jpg", "A big LEGO figure of Kai, the red ninja", "빨간 닌자 카이의 커다란 레고 인형")},
+  {"text": "Their teacher is Master Wu. He teaches them Spinjitzu. The ninja **spin** fast, like a tornado! They work together to keep Ninjago safe."}
  ],
- "pop_quiz": {"q": "Kai learns to ___ on one foot.", "answer": "balance"},
- "you_know": {"emoji": "🏯", "text": "Real ninjas lived in Japan long ago. Many were spies who moved quietly and watched carefully.", "text_ko": "진짜 닌자는 아주 오래전 일본에 살았어요. 조용히 움직이며 살펴보는 정탐꾼이 많았어요."},
- "main_idea": {"q": "This story is about ___.", "options": ["a boy who trains to be a ninja", "a boy who flies to the moon"], "answer": 0},
- "check": [{"q": "What does Kai learn first?", "options": [["⚖️", "to balance on one foot"], ["🏊", "to swim"]], "answer": 0}, {"q": "What does Kai find in the kitchen?", "options": [["🍪", "a cookie"], ["🐍", "a snake"]], "answer": 0}],
- "choose": [{"q": "Kai sneaks past his sleeping ___.", "choices": ["dog", "teacher", "robot"], "answer": 0}, {"q": "Kai tries to be very ___.", "choices": ["quiet", "loud", "slow"], "answer": 0}, {"q": "At the end, Kai says he is just a ___.", "choices": ["ninja", "cat", "ghost"], "answer": 0}],
- "word_zone": [{"emoji": "🤫", "sentence": "Please be ___ in the library.", "options": ["quiet", "whisper"], "answer": 0}, {"emoji": "👣", "sentence": "The cat will ___ up to the bird.", "options": ["sneak", "balance"], "answer": 0}, {"emoji": "🍪", "sentence": "I ate a chocolate ___.", "options": ["cookie", "ninja"], "answer": 0}],
- "wrap_up": {"title": "Story Map", "heads": ["Beginning", "Middle", "End"], "choices": ["Kai trains to balance.", "Kai learns to sneak quietly.", "Kai finds a cookie at night."], "answers": [0, 1, 2]},
- "talk": {"q": "What secret mission would you like to do?", "q_ko": "어떤 비밀 임무를 하고 싶나요?", "frame": "My secret mission is to ___."},
- "sources": "창작 이야기 (닌자 이야기는 Wikipedia 'Ninja' 항목을 확인해 씀)"
+ "pop_quiz": {"q": "Kai is the red ninja. He uses ___.", "answer": "fire"},
+ "you_know": {"emoji": "🏯", "text": "Some LEGOLAND parks have a Ninjago World. Kids can train like ninja there!", "text_ko": "어떤 레고랜드에는 닌자고 월드가 있어서 아이들이 닌자처럼 훈련해 볼 수 있어요!"},
+ "main_idea": {"q": "This passage is about ___.", "options": ["a LEGO world of ninja with special powers", "how to bake cookies"], "answer": 0},
+ "check": [{"q": "What color is Kai?", "options": [["🔴", "red"], ["🟢", "green"]], "answer": 0}, {"q": "Who is the ninja's teacher?", "options": [["🧓", "Master Wu"], ["🎅", "Santa"]], "answer": 0}],
+ "choose": [{"q": "Ninjago began as LEGO sets in ___.", "choices": ["2011", "1911", "2051"], "answer": 0}, {"q": "Jay uses ___.", "choices": ["lightning", "water", "snow"], "answer": 0}, {"q": "The ninja work ___ to keep Ninjago safe.", "choices": ["together", "alone", "slowly"], "answer": 0}],
+ "word_zone": [{"emoji": "🔥", "sentence": "Don't touch the ___. It is hot!", "options": ["fire", "team"], "answer": 0}, {"emoji": "⚡", "sentence": "I saw ___ in the dark sky.", "options": ["lightning", "ninja"], "answer": 0}, {"emoji": "🌀", "sentence": "My top can ___ very fast.", "options": ["spin", "power"], "answer": 0}],
+ "wrap_up": {"title": "Ninja Chart", "heads": ["Kai", "Jay", "Lloyd"], "choices": ["the red ninja of fire", "the blue ninja of lightning", "the Green Ninja"], "answers": [0, 1, 2]},
+ "talk": {"q": "If you were a ninja, what color and power would you have?", "q_ko": "내가 닌자라면 어떤 색깔과 힘을 갖고 싶나요?", "frame": "I would be the ___ ninja with ___ power."},
+ "sources": "LEGO.com Ninjago, Wikipedia (Ninjago)를 확인해 새로 씀"
 }
 EN["2026-12-11"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Christmas", "title": "Who Is Santa Claus?", "title_ko": "산타클로스는 누구일까?",

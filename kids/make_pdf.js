@@ -41,7 +41,7 @@ function studentPage(d, U, lang) {
   // print: real photos only (emoji scenes are used on the website, not on paper)
   const paras = U.passage.map(p => `${p.photo ? figure({ photo: p.photo }, 'side') : ''}<p>${hl(p.text)}</p>`).join('');
   const photos = [U.hero && U.hero.photo, ...U.passage.map(p => p.photo)].filter(Boolean);
-  const heroBg = U.hero && U.hero.photo ? `<div class="ph" style="background-image:url(${img(U.hero.photo.src)})"></div>` : U.hero && U.hero.scene ? sceneHTML(U.hero.scene) : '';
+  const heroBg = U.hero && U.hero.photo ? `<div class="ph" style="background-image:url(${img(U.hero.photo.src)});${U.hero.photo.fit === 'contain' ? 'background-size:contain;background-repeat:no-repeat;background-color:#efe6d2' : ''}"></div>` : U.hero && U.hero.scene ? sceneHTML(U.hero.scene) : '';
   const foot = `<footer>${photos.map(credit).filter(Boolean).join(' / ')}${U.sources ? ` · ${esc(U.sources)}` : ''}</footer>`;
   if (isEn) {
     // English = classic English broadsheet (black & white + red), Korean = colorful Korean paper
@@ -132,7 +132,7 @@ function writePage(d) {
   ${enRow(W.en)}${enRow(W.en)}${enRow('')}
   <h2>내 생각 한 줄</h2>
   <div class="it"><div>${esc(W.prompt)}</div><div class="line"></div><div class="line"></div></div>
-  <footer>영어 구절: World English Bible(공공 영역) · 한국어는 아이 눈높이로 쉽게 풀어 쓴 문장이에요.</footer>
+  <footer>한국어: 개역한글 · 영어: World English Bible(공공 영역)</footer>
 </section>`;
 }
 

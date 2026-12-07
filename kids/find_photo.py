@@ -47,15 +47,19 @@ def search(q, n=20):
     return [o for _, o in sorted(out, key=lambda x: -x[0])]
 
 
-def save(page_url, out_path, width=1280, keep=1000):
+def save(page_url, out_path, width=960, keep=1000):  # 960 = a standard thumb size (others get HTTP 429)
     """Download a Commons file (by its page URL) resized to `width`, print the photo JSON for the lesson."""
     title = urllib.parse.unquote(page_url.rsplit("/File:", 1)[1]).replace("_", " ")
     params = {"action": "query", "format": "json", "titles": "File:" + title, "prop": "imageinfo",
-              "iiprop": "url|extmetadata", "iiurlwidth": width}
+              "iiprop": "url|extmetadata|size", "iiurlwidth": width}
     p = next(iter(json.loads(get(API + "?" + urllib.parse.urlencode(params)))["query"]["pages"].values()))
     ii = p["imageinfo"][0]; m = ii["extmetadata"]
     g = lambda k: html.unescape(re.sub(r"<[^>]+>", "", m.get(k, {}).get("value", ""))).strip()
     url = ii["thumburl"].split("?")[0]
+    if "/thumb/" not in url:  # small original: Commons rate-limits originals, so ask for a standard thumb size
+        std = max([w for w in (120, 250, 330, 500, 960) if w < ii["width"]] or [120])
+        name = url.rsplit("/", 1)[1]
+        url = url.replace("/commons/", "/commons/thumb/", 1) + f"/{std}px-{name}"
     data = get(url)
     from io import BytesIO
     from PIL import Image

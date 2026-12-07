@@ -169,15 +169,10 @@
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:1x3_grey_Lego_brick.jpg"
  },
- "photos/2026-12-10-en.jpg": {
-  "credit": "Jeremy Hall",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Kuro-Shozoku-Ninja-Costume-at-Iga-Ninja-Museum.png"
- },
  "photos/2026-12-10-en2.jpg": {
-  "credit": "Kaliostro",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Happogata-Shuriken-(3).jpg"
+  "credit": "Legoland Billund Resort",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kai_(Ninjago).jpg"
  },
  "photos/2026-12-11-en.jpg": {
   "credit": "Alhill42",
@@ -199,16 +194,6 @@
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:Injeolmi_(tteok)_(rice_cake).jpg"
  },
- "photos/2026-12-09-ko.jpg": {
-  "credit": "KPNO/NOIRLab/NSF/AURA/ P. Marenfeld",
-  "license": "CC BY 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Starry_Sky_over_the_WIYN_3_5-meter_Telescope_(WIYN-09m-NightSky-5184x3456-CC).jpg"
- },
- "photos/2026-12-09-ko2.jpg": {
-  "credit": "丘崈",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E9%AE%AE%E5%82%B3%E7%B5%B1%E9%9F%93%E8%8F%93.jpg"
- },
  "photos/2026-12-11-ko.jpg": {
   "credit": "Dittwjfsdgkvkdjg",
   "license": "CC BY-SA 3.0",
@@ -228,5 +213,30 @@
   "credit": "David Lee",
   "license": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Aespa_04.jpg"
+ },
+ "photos/2026-12-07-ko.jpg": {
+  "credit": "Unknown Joseon painter (private collection, Japan)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Tiger_and_Magpie,_72x59.4_cm,_priviate_collection,_Japan.jpg"
+ },
+ "photos/2026-12-08-ko.jpg": {
+  "credit": "by johl",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Korean.desserts-Tteok-01.jpg"
+ },
+ "photos/2026-12-10-ko.jpg": {
+  "credit": "Daderot",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ridge-end_tile_with_demon_face_design,_excavated_from_former_temple_site_of_Gapsansa_temple,_Gyeongju,_Korea,_Unified_Silla_dynasty,_600s-700s_AD,_clay_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC08268.jpg"
+ },
+ "photos/2026-12-09-ko.jpg": {
+  "credit": "Dwight Burdette",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salvation_Army_red_kettle_at_supermarket_entrance_Ypsilanti_Michigan.JPG"
+ },
+ "photos/2026-12-10-en.jpg": {
+  "credit": "LEGOLAND Billund",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Indvielse_af_Ninjago_World_02.jpg"
  }
 }
