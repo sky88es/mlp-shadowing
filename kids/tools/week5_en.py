@@ -1,103 +1,103 @@
-# Week 5 (2026-12-07 ~ 12-11, Mon-Fri) English units — Bricks Reading style, first-grade length
+# Week 5 (2026-12-07 ~ 12-11, Mon-Fri) English units v2 — fun topics kids love (movie, idol dream, LEGO, ninja, Santa)
 P = lambda src, cap, cap_ko: {"src": src, "caption": cap, "caption_ko": cap_ko}
 EN = {}
 EN["2026-12-07"] = {
- "genre": "Nonfiction", "level": "Bricks 120", "theme": "Animals", "title": "How Animals Stay Warm in Winter", "title_ko": "동물들은 겨울을 어떻게 날까?",
- "lets_start": {"q": "Where do you think animals go in winter?", "q_ko": "겨울에 동물들은 어디로 갈까요?", "options": ["They go to warm places.", "They sleep."]},
- "new_words": [{"word": "winter", "meaning": "겨울", "emoji": "❄️"}, {"word": "migrate", "meaning": "먼 곳으로 옮겨 가다", "emoji": "🕊️"}, {"word": "store", "meaning": "모아 두다, 저장하다", "emoji": "🌰"}, {"word": "fur", "meaning": "털", "emoji": "🧸"}, {"word": "hibernate", "meaning": "겨울잠을 자다", "emoji": "😴"}, {"word": "fat", "meaning": "지방", "emoji": "🫧"}],
- "hero": {"photo": P("photos/2026-12-07-en.jpg", "An Arctic fox in its thick winter coat", "두꺼운 겨울털을 입은 북극여우"), "scene": {"bg": "snow", "items": [["🦊", 40, 64, 30], ["🕊️", 72, 26, 14], ["🐿️", 18, 72, 16], ["❄️", 24, 20, 9], ["❄️", 82, 50, 8]]}},
+ "genre": "Nonfiction", "level": "Bricks 120", "theme": "Movies", "title": "Meet the K-Pop Demon Hunters", "title_ko": "케이팝 데몬 헌터스를 만나요",
+ "lets_start": {"q": "Have you seen KPop Demon Hunters?", "q_ko": "케이팝 데몬 헌터스를 본 적이 있나요?", "options": ["Yes, I have!", "Not yet."]},
+ "new_words": [{"word": "movie", "meaning": "영화", "emoji": "🎬"}, {"word": "band", "meaning": "(노래하는) 그룹", "emoji": "🎤"}, {"word": "secret", "meaning": "비밀의", "emoji": "🤫"}, {"word": "hunter", "meaning": "사냥꾼", "emoji": "🏹"}, {"word": "fans", "meaning": "팬, 응원하는 사람들", "emoji": "🙌"}, {"word": "brave", "meaning": "용감한", "emoji": "🦁"}],
+ "hero": {"photo": P("photos/2026-12-07-en.jpg", "Seoul at night", "밤의 서울"), "scene": {"bg": "night", "items": [["🎤", 50, 60, 30]]}},
  "passage": [
-  {"text": "In **winter**, it is cold and food is hard to find. So animals have clever ways to get through it.", "ko": "겨울에는 춥고 먹이를 찾기 어려워요. 그래서 동물들은 겨울을 나는 똑똑한 방법이 있어요."},
-  {"text": "Some birds **migrate**. They fly to warm places. Squirrels **store** nuts in the ground. Other animals grow thick **fur**.", "ko": "어떤 새는 먼 곳으로 옮겨 가요. 따뜻한 곳으로 날아가요. 다람쥐는 땅에 견과를 모아 두어요. 어떤 동물은 두꺼운 털이 자라요.", "scene": {"bg": "snow", "items": [["🕊️", 22, 34, 14], ["➡️", 38, 36, 8], ["🌴", 58, 40, 14], ["🐿️", 26, 72, 18], ["🌰", 56, 84, 8], ["🦊", 82, 70, 18]]}},
-  {"text": "Bats and chipmunks **hibernate**. That is a very deep sleep. Their hearts beat slowly, and they live on body **fat**.", "ko": "박쥐와 줄무늬다람쥐는 겨울잠을 자요. 아주 깊은 잠이에요. 심장이 천천히 뛰고, 몸의 지방으로 살아요.", "scene": {"bg": "night", "items": [["🦇", 34, 44, 20], ["💤", 56, 30, 12], ["🐿️", 70, 70, 18], ["🕳️", 84, 84, 12]]}}
+  {"text": "KPop Demon Hunters is a **movie** from 2025. It is about three girls. They are a K-pop **band**, and they are also **secret** demon **hunters**!", "ko": "케이팝 데몬 헌터스는 2025년 영화예요. 세 소녀의 이야기예요. 이 소녀들은 케이팝 그룹이면서 비밀 악마 사냥꾼이기도 해요!"},
+  {"text": "Rumi, Mira, and Zoey sing for their **fans**. Their music keeps a magic shield strong. The shield keeps the demons away.", "ko": "루미, 미라, 조이는 팬들을 위해 노래해요. 그들의 음악은 마법 방패를 튼튼하게 지켜요. 방패는 악마를 막아 줘요.", "photo": P("photos/2026-12-07-en2.jpg", "A stage full of lights", "불빛으로 가득한 무대", )},
+  {"text": "A rival band of demons wants to steal their fans. The girls must be **brave**. In the end, they sing together, and the demons lose.", "ko": "악마 라이벌 그룹이 팬들을 빼앗으려 해요. 소녀들은 용감해야 해요. 마지막에 함께 노래하고, 악마들은 지고 말아요."}
  ],
- "pop_quiz": {"q": "Squirrels ___ nuts in the ground.", "answer": "store"},
- "you_know": {"emoji": "🦊", "text": "In winter, an Arctic fox's fur turns white. It helps the fox blend in with the snow!", "text_ko": "겨울이 되면 북극여우의 털이 하얗게 변해요. 눈 속에 잘 숨을 수 있어요!"},
- "main_idea": {"q": "This passage is about ___.", "options": ["how animals get through the cold winter", "how animals build snowmen"], "answer": 0},
- "check": [{"q": "What do some birds do in winter?", "options": [["🕊️", "They fly to warm places."], ["🏊", "They swim in the lake."]], "answer": 0}, {"q": "What do squirrels do with nuts?", "options": [["🌰", "They store them in the ground."], ["🔥", "They cook them."]], "answer": 0}],
- "choose": [{"q": "In winter, food is ___ to find.", "choices": ["hard", "easy", "loud"], "answer": 0}, {"q": "Bats and chipmunks take a very deep ___.", "choices": ["sleep", "walk", "song"], "answer": 0}, {"q": "Hibernating animals live on body ___.", "choices": ["fat", "water", "sand"], "answer": 0}],
- "word_zone": [{"emoji": "🕊️", "sentence": "Many birds ___ to warm places.", "options": ["migrate", "store"], "answer": 0}, {"emoji": "🐸", "sentence": "A frog can ___ under the leaves.", "options": ["hibernate", "migrate"], "answer": 0}, {"emoji": "🐻‍❄️", "sentence": "A polar bear has thick white ___.", "options": ["fur", "store"], "answer": 0}],
- "wrap_up": {"title": "Winter Survival", "heads": ["Migrate", "Store", "Hibernate"], "choices": ["Birds fly to warm places.", "Squirrels hide nuts in the ground.", "Bats sleep deeply and live on body fat."], "answers": [0, 1, 2]},
- "talk": {"q": "What do you do to stay warm in winter?", "q_ko": "겨울에 따뜻하게 지내려고 무엇을 하나요?", "frame": "To stay warm, I ___."},
- "sources": "Time for Kids, Discover Magazine, Michigan State University Extension (animal adaptations for winter)"
+ "pop_quiz": {"q": "The girls are a K-pop ___ and secret hunters.", "answer": "band"},
+ "you_know": {"emoji": "🐯", "text": "The movie has a tiger and a magpie. In old Korean paintings, tigers and magpies are lucky animals!", "text_ko": "영화에는 호랑이와 까치가 나와요. 옛 우리나라 그림에서 호랑이와 까치는 복을 주는 동물이에요!"},
+ "main_idea": {"q": "This passage is about ___.", "options": ["a movie about K-pop singers who hunt demons", "a movie about cooking"], "answer": 0},
+ "check": [{"q": "What are Rumi, Mira, and Zoey?", "options": [["🎤", "a K-pop band and demon hunters"], ["⚽", "a soccer team"]], "answer": 0}, {"q": "What does the girls' music keep strong?", "options": [["🛡️", "a magic shield"], ["🚗", "a fast car"]], "answer": 0}],
+ "choose": [{"q": "The movie is from ___.", "choices": ["2025", "1925", "1825"], "answer": 0}, {"q": "The rival band wants to steal their ___.", "choices": ["fans", "shoes", "food"], "answer": 0}, {"q": "The girls must be ___.", "choices": ["brave", "sleepy", "late"], "answer": 0}],
+ "word_zone": [{"emoji": "🎬", "sentence": "We watched a funny ___ last night.", "options": ["movie", "band"], "answer": 0}, {"emoji": "🤫", "sentence": "It is a ___, so don't tell!", "options": ["secret", "brave"], "answer": 0}, {"emoji": "🙌", "sentence": "The singer waved to her ___.", "options": ["fans", "hunters"], "answer": 0}],
+ "wrap_up": {"title": "Movie Map", "heads": ["Who", "Problem", "End"], "choices": ["Three singers who are secret hunters", "Demons want to steal their fans", "They sing together and win"], "answers": [0, 1, 2]},
+ "talk": {"q": "Who is your favorite character? Why?", "q_ko": "가장 좋아하는 캐릭터는 누구인가요? 왜요?", "frame": "My favorite is ___ because ___."},
+ "sources": "Netflix Tudum, Wikipedia (KPop Demon Hunters), 한국민족문화대백과사전 (까치호랑이)를 확인해 새로 씀 / 영화 속 그림은 쓰지 않았어요"
 }
 EN["2026-12-08"] = {
- "genre": "Fiction", "level": "Bricks 100", "theme": "Animals", "title": "The Sleepy Bear", "title_ko": "졸린 곰",
- "lets_start": {"q": "Do you get sleepy in winter?", "q_ko": "겨울에 졸릴 때가 있나요?", "options": ["Yes, I do!", "No, I don't."]},
- "new_words": [{"word": "sleepy", "meaning": "졸린", "emoji": "😴"}, {"word": "berries", "meaning": "산딸기류 열매", "emoji": "🫐"}, {"word": "fat", "meaning": "통통한, 살찐", "emoji": "🐻"}, {"word": "den", "meaning": "굴, 보금자리", "emoji": "🕳️"}, {"word": "yawn", "meaning": "하품하다", "emoji": "🥱"}, {"word": "spring", "meaning": "봄", "emoji": "🌸"}],
- "hero": {"scene": {"bg": "autumn", "items": [["🐻", 38, 62, 32], ["🫐", 72, 74, 14], ["🐟", 84, 54, 10], ["🍂", 20, 20, 10], ["🍁", 82, 20, 10]]}},
+ "genre": "Fiction", "level": "Bricks 100", "theme": "Dreams", "title": "Mina's First Stage", "title_ko": "미나의 첫 무대",
+ "lets_start": {"q": "Do you like to sing or dance?", "q_ko": "노래하거나 춤추는 것을 좋아하나요?", "options": ["Yes, I do!", "A little."]},
+ "new_words": [{"word": "sing", "meaning": "노래하다", "emoji": "🎤"}, {"word": "practice", "meaning": "연습하다", "emoji": "🔁"}, {"word": "stage", "meaning": "무대", "emoji": "🎭"}, {"word": "nervous", "meaning": "떨리는", "emoji": "😬"}, {"word": "breathe", "meaning": "숨 쉬다", "emoji": "🌬️"}, {"word": "clap", "meaning": "박수 치다", "emoji": "👏"}],
+ "hero": {"photo": P("photos/2026-12-08-en.jpg", "A stage with bright lights", "환하게 빛나는 무대"), "scene": {"bg": "stage", "items": [["🎤", 50, 60, 30]]}},
  "passage": [
-  {"text": "Bruno the bear is very **sleepy**. It is fall, so he eats and eats. **Berries**, fish, and more berries! He gets big and **fat**.", "ko": "곰 브루노는 아주 졸려요. 가을이라서 먹고 또 먹어요. 열매, 물고기, 또 열매! 브루노는 커지고 통통해져요."},
-  {"text": "Snow begins to fall. Bruno finds a warm **den**. He closes his eyes. \"Good night,\" he says with a big **yawn**.", "ko": "눈이 내리기 시작해요. 브루노는 따뜻한 굴을 찾아요. 눈을 감아요. \"잘 자.\" 브루노가 커다란 하품과 함께 말해요.", "scene": {"bg": "snow", "items": [["🕳️", 50, 64, 30], ["🐻", 50, 66, 22], ["🥱", 66, 40, 10], ["❄️", 20, 20, 9], ["❄️", 80, 24, 9]]}},
-  {"text": "Months go by. One day, the sun is bright. It is **spring**! Bruno wakes up and stretches. \"I'm hungry!\" he says.", "ko": "몇 달이 지나요. 어느 날 해가 환하게 떠요. 봄이에요! 브루노가 깨어나 기지개를 켜요. \"배고파!\" 브루노가 말해요.", "scene": {"bg": "day", "items": [["🐻", 40, 62, 30], ["🌸", 16, 70, 14], ["🌷", 70, 74, 14], ["☀️", 84, 16, 12], ["🍽️", 82, 52, 9]]}}
+  {"text": "Mina loves to **sing**. Every day, she **practices** in her room. \"One day, I will be on a big **stage**!\" she says.", "ko": "미나는 노래하기를 좋아해요. 매일 방에서 연습해요. \"언젠가 큰 무대에 설 거야!\" 미나가 말해요."},
+  {"text": "Today is the school show. Mina feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.", "ko": "오늘은 학교 공연이에요. 미나는 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.", "photo": P("photos/2026-12-08-en2.jpg", "A microphone on a stage", "무대 위의 마이크")},
+  {"text": "Mina walks on the stage and starts to sing. Her friends **clap** and cheer! Mina smiles. \"I did it!\"", "ko": "미나는 무대에 올라 노래를 시작해요. 친구들이 박수 치며 응원해요! 미나가 웃어요. \"해냈다!\""}
  ],
- "pop_quiz": {"q": "Bruno finds a warm ___.", "answer": "den"},
- "you_know": {"emoji": "💓", "text": "In winter, a bear's heart beats much more slowly. It lives on the fat stored in its body.", "text_ko": "겨울에 곰의 심장은 훨씬 천천히 뛰어요. 몸에 쌓아 둔 지방으로 살아가요."},
- "main_idea": {"q": "This story is about ___.", "options": ["Bruno eating, sleeping in a den, and waking in spring", "Bruno flying to a warm place"], "answer": 0},
- "check": [{"q": "What does Bruno eat in fall?", "options": [["🫐", "berries and fish"], ["🍕", "pizza"]], "answer": 0}, {"q": "Where does Bruno sleep?", "options": [["🕳️", "in a warm den"], ["🌳", "on top of a tree"]], "answer": 0}],
- "choose": [{"q": "Bruno is very ___ in fall.", "choices": ["sleepy", "tiny", "angry"], "answer": 0}, {"q": "Bruno wakes up in ___.", "choices": ["spring", "fall", "the night"], "answer": 0}, {"q": "At the end, Bruno says, \"I'm ___!\"", "choices": ["hungry", "cold", "lost"], "answer": 0}],
- "word_zone": [{"emoji": "🥱", "sentence": "I ___ when I am tired.", "options": ["yawn", "den"], "answer": 0}, {"emoji": "🌷", "sentence": "Flowers bloom in ___.", "options": ["spring", "berries"], "answer": 0}, {"emoji": "🦊", "sentence": "A fox sleeps in its ___.", "options": ["den", "yawn"], "answer": 0}],
- "wrap_up": {"title": "Story Map", "heads": ["Beginning", "Middle", "End"], "choices": ["Bruno eats lots of berries and fish.", "Bruno finds a den and sleeps.", "Bruno wakes up in spring, hungry."], "answers": [0, 1, 2]},
- "talk": {"q": "What would you eat before a long sleep?", "q_ko": "긴 잠을 자기 전에 무엇을 먹고 싶나요?", "frame": "I would eat ___."},
- "sources": "창작 이야기 (곰의 겨울나기는 PBS NOVA, Sierra Club 자료 참고)"
-}
-EN["2026-12-09"] = {
- "genre": "Nonfiction", "level": "Bricks 120", "theme": "Weather", "title": "Where Does Snow Come From?", "title_ko": "눈은 어디에서 올까?",
- "lets_start": {"q": "Where does snow come from?", "q_ko": "눈은 어디에서 올까요?", "options": ["from the clouds", "from the ground"]},
- "new_words": [{"word": "cloud", "meaning": "구름", "emoji": "☁️"}, {"word": "freeze", "meaning": "얼다", "emoji": "🧊"}, {"word": "dust", "meaning": "먼지", "emoji": "✨"}, {"word": "crystal", "meaning": "결정(반짝이는 작은 조각)", "emoji": "💎"}, {"word": "snowflake", "meaning": "눈송이", "emoji": "❄️"}, {"word": "heavy", "meaning": "무거운", "emoji": "⚖️"}],
- "hero": {"photo": P("photos/2026-12-09-en.jpg", "Snowflakes under a microscope (colors added)", "현미경으로 본 눈송이 (색을 입혔어요)"), "scene": {"bg": "snow", "items": [["☁️", 36, 28, 28], ["❄️", 24, 58, 12], ["❄️", 50, 66, 14], ["❄️", 74, 54, 12], ["⛄", 84, 82, 14]]}},
- "passage": [
-  {"text": "Snow begins high in the **clouds**. It is very cold up there. A tiny drop of water **freezes** onto a speck of **dust**.", "ko": "눈은 높은 구름 속에서 시작돼요. 그곳은 아주 추워요. 작은 물방울이 먼지 알갱이 위에서 얼어요."},
-  {"text": "The drop becomes a little ice **crystal**. Water vapor freezes onto it, and it grows six arms. This is a **snowflake**!", "ko": "물방울은 작은 얼음 결정이 돼요. 수증기가 그 위에 얼어붙어서 여섯 개의 팔이 자라요. 이것이 눈송이예요!", "scene": {"bg": "snow", "items": [["💧", 22, 52, 12], ["➡️", 40, 52, 8], ["💎", 58, 52, 14], ["➡️", 72, 52, 8], ["❄️", 86, 52, 14]]}},
-  {"text": "When the snowflake gets **heavy**, it falls to the ground. Each snowflake takes its own path through the sky, so no two are exactly the same.", "ko": "눈송이가 무거워지면 땅으로 떨어져요. 눈송이마다 하늘에서 지나온 길이 달라서 똑같은 눈송이는 없어요.", "scene": {"bg": "snow", "items": [["☁️", 50, 24, 26], ["❄️", 30, 52, 11], ["❄️", 52, 62, 11], ["❄️", 74, 54, 11], ["🏔️", 50, 84, 20]]}}
- ],
- "pop_quiz": {"q": "A snowflake has ___ arms.", "answer": "six"},
- "you_know": {"emoji": "🌈", "text": "Snow looks white because many tiny ice crystals bounce all the colors of light back to your eyes.", "text_ko": "눈이 하얗게 보이는 것은 수많은 작은 얼음 결정이 모든 색의 빛을 눈으로 되튕기기 때문이에요."},
- "main_idea": {"q": "This passage is about ___.", "options": ["how a snowflake forms and falls", "how clouds are painted"], "answer": 0},
- "check": [{"q": "Where does snow begin?", "options": [["☁️", "high in the clouds"], ["🏔️", "on a mountain top"]], "answer": 0}, {"q": "How many arms does a snowflake grow?", "options": [["6️⃣", "six"], ["4️⃣", "four"]], "answer": 0}],
- "choose": [{"q": "A tiny water drop freezes onto a speck of ___.", "choices": ["dust", "sugar", "paper"], "answer": 0}, {"q": "The snowflake falls when it gets ___.", "choices": ["heavy", "warm", "loud"], "answer": 0}, {"q": "No two snowflakes are exactly ___.", "choices": ["the same", "cold", "big"], "answer": 0}],
- "word_zone": [{"emoji": "🌥️", "sentence": "A gray ___ is in the sky.", "options": ["cloud", "freeze"], "answer": 0}, {"emoji": "🍦", "sentence": "Water can ___ in the freezer.", "options": ["freeze", "dust"], "answer": 0}, {"emoji": "🌟", "sentence": "Ice ___s shine in the sun.", "options": ["crystal", "heavy"], "answer": 0}],
- "wrap_up": {"title": "Making Snow", "heads": ["Start", "Grow", "Fall"], "choices": ["A cold water drop freezes onto dust.", "The ice crystal grows six arms.", "The heavy snowflake falls down."], "answers": [0, 1, 2]},
- "talk": {"q": "What do you like about snow?", "q_ko": "눈의 어떤 점이 좋은가요?", "frame": "I like snow because ___."},
- "sources": "NOAA SciJinks (How do snowflakes form?), Met Office, Live Science (Why is snow white?)"
-}
-EN["2026-12-10"] = {
- "genre": "Fiction", "level": "Bricks 100", "theme": "Winter Fun", "title": "Snowman Sam", "title_ko": "눈사람 샘",
- "lets_start": {"q": "Have you ever made a snowman?", "q_ko": "눈사람을 만들어 본 적이 있나요?", "options": ["Yes, I have!", "Not yet."]},
- "new_words": [{"word": "roll", "meaning": "굴리다", "emoji": "⚪"}, {"word": "snowman", "meaning": "눈사람", "emoji": "⛄"}, {"word": "carrot", "meaning": "당근", "emoji": "🥕"}, {"word": "scarf", "meaning": "목도리", "emoji": "🧣"}, {"word": "sunny", "meaning": "햇볕이 쨍쨍한", "emoji": "☀️"}, {"word": "melt", "meaning": "녹다", "emoji": "💧"}],
- "hero": {"scene": {"bg": "snow", "items": [["⛄", 44, 60, 36], ["🧒", 18, 72, 20], ["👧", 82, 72, 20, True], ["❄️", 26, 20, 9], ["❄️", 70, 14, 8]]}},
- "passage": [
-  {"text": "Mia and Leo **roll** big balls of snow. They make a **snowman**. He has a **carrot** nose and a red **scarf**. \"Hello, Sam!\" they say.", "ko": "미아와 레오는 커다란 눈덩이를 굴려요. 눈사람을 만들어요. 눈사람은 당근 코와 빨간 목도리가 있어요. \"안녕, 샘!\" 둘이 말해요.", "scene": {"bg": "snow", "items": [["⚪", 24, 76, 16], ["⚪", 46, 70, 20], ["⛄", 74, 58, 30], ["🥕", 80, 52, 8]]}},
-  {"text": "The next day is **sunny**. Drip, drip! Sam starts to **melt**. Mia is sad. \"Where is Sam?\"", "ko": "다음 날은 햇볕이 쨍쨍해요. 뚝뚝! 샘이 녹기 시작해요. 미아는 슬퍼요. \"샘이 어디 갔지?\"", "scene": {"bg": "day", "items": [["⛄", 40, 66, 24], ["💧", 66, 78, 10], ["💧", 76, 84, 8], ["☀️", 84, 16, 14], ["😢", 40, 38, 9]]}},
-  {"text": "That night, soft snow falls again. In the morning, Mia and Leo smile. \"Let's make a new Sam!\" they say.", "ko": "그날 밤 부드러운 눈이 다시 내려요. 아침에 미아와 레오가 웃어요. \"새로운 샘을 만들자!\" 둘이 말해요.", "scene": {"bg": "snow", "items": [["⛄", 56, 62, 28], ["🧒", 22, 72, 18], ["👧", 82, 74, 18, True], ["❄️", 40, 20, 9], ["😊", 56, 34, 9]]}}
- ],
- "pop_quiz": {"q": "Sam has a ___ nose.", "answer": "carrot"},
- "you_know": {"emoji": "⛄", "text": "A snowman melts faster in warm sunshine, because ice turns back into water when it gets warm.", "text_ko": "따뜻한 햇볕을 받으면 눈사람이 더 빨리 녹아요. 얼음은 따뜻해지면 다시 물로 변하거든요."},
- "main_idea": {"q": "This story is about ___.", "options": ["Mia and Leo making a snowman and a new one", "Mia and Leo swimming in the sea"], "answer": 0},
- "check": [{"q": "What does Sam wear?", "options": [["🧣", "a red scarf"], ["🧢", "a baseball cap"]], "answer": 0}, {"q": "What happens on the sunny day?", "options": [["💧", "Sam melts."], ["❄️", "Sam grows."]], "answer": 0}],
- "choose": [{"q": "Mia and Leo ___ big balls of snow.", "choices": ["roll", "eat", "paint"], "answer": 0}, {"q": "How does Mia feel when Sam melts?", "choices": ["sad", "angry", "sleepy"], "answer": 0}, {"q": "At the end, they want to ___.", "choices": ["make a new Sam", "go to school", "sleep"], "answer": 0}],
- "word_zone": [{"emoji": "🍦", "sentence": "My ice cream will ___ in the sun.", "options": ["melt", "roll"], "answer": 0}, {"emoji": "🥕", "sentence": "A rabbit likes to eat a ___.", "options": ["carrot", "scarf"], "answer": 0}, {"emoji": "🌞", "sentence": "Today is hot and ___.", "options": ["sunny", "snowman"], "answer": 0}],
- "wrap_up": {"title": "Story Map", "heads": ["Beginning", "Middle", "End"], "choices": ["Mia and Leo make Sam the snowman.", "The sun comes out and Sam melts.", "It snows again and they make a new Sam."], "answers": [0, 1, 2]},
- "talk": {"q": "What would you give your snowman?", "q_ko": "내 눈사람에게 무엇을 달아 주고 싶나요?", "frame": "My snowman would have ___."},
+ "pop_quiz": {"q": "Mina ___ in her room every day.", "answer": "practices"},
+ "you_know": {"emoji": "💪", "text": "Even famous singers feel nervous. Practice and deep breaths help them feel brave.", "text_ko": "유명한 가수도 떨려요. 연습과 심호흡이 용기를 줘요."},
+ "main_idea": {"q": "This story is about ___.", "options": ["Mina practicing and singing on stage", "Mina cooking dinner"], "answer": 0},
+ "check": [{"q": "How does Mina feel before the show?", "options": [["😬", "nervous"], ["😴", "sleepy"]], "answer": 0}, {"q": "What do her friends do?", "options": [["👏", "They clap and cheer."], ["🏃", "They run away."]], "answer": 0}],
+ "choose": [{"q": "Mina ___ in her room every day.", "choices": ["practices", "sleeps", "cooks"], "answer": 0}, {"q": "Before singing, Mina ___ in and out.", "choices": ["breathes", "jumps", "paints"], "answer": 0}, {"q": "At the end, Mina says, \"I ___ it!\"", "choices": ["did", "lost", "broke"], "answer": 0}],
+ "word_zone": [{"emoji": "🎭", "sentence": "The singer walked on the ___.", "options": ["stage", "breathe"], "answer": 0}, {"emoji": "😬", "sentence": "I feel ___ before a test.", "options": ["nervous", "clap"], "answer": 0}, {"emoji": "👏", "sentence": "We ___ when the show ends.", "options": ["clap", "sing"], "answer": 0}],
+ "wrap_up": {"title": "Story Map", "heads": ["Beginning", "Middle", "End"], "choices": ["Mina practices singing every day.", "Mina feels nervous before the show.", "Mina sings and her friends clap."], "answers": [0, 1, 2]},
+ "talk": {"q": "What do you want to do on a big stage?", "q_ko": "큰 무대에서 무엇을 하고 싶나요?", "frame": "On a big stage, I want to ___."},
  "sources": "창작 이야기"
 }
-EN["2026-12-11"] = {
- "genre": "Nonfiction", "level": "Bricks 120", "theme": "Winter Clothes", "title": "Mittens, Hats, and Scarves", "title_ko": "벙어리장갑, 모자, 목도리",
- "lets_start": {"q": "What do you wear on a very cold day?", "q_ko": "아주 추운 날 무엇을 입나요?", "options": ["a hat and a scarf", "mittens"]},
- "new_words": [{"word": "mittens", "meaning": "벙어리장갑", "emoji": "🧤"}, {"word": "gloves", "meaning": "(손가락이 나뉜) 장갑", "emoji": "🧤"}, {"word": "scarf", "meaning": "목도리", "emoji": "🧣"}, {"word": "hat", "meaning": "모자", "emoji": "🧢"}, {"word": "share", "meaning": "나누다", "emoji": "🤝"}, {"word": "warm", "meaning": "따뜻한", "emoji": "🔥"}],
- "hero": {"photo": P("photos/2026-12-11-en.jpg", "Knitted mittens", "털실로 짠 벙어리장갑"), "scene": {"bg": "snow", "items": [["🧤", 36, 58, 26], ["🧣", 66, 62, 22], ["🧢", 52, 30, 18], ["❄️", 20, 20, 9], ["❄️", 84, 22, 9]]}},
+EN["2026-12-09"] = {
+ "genre": "Nonfiction", "level": "Bricks 120", "theme": "Toys", "title": "The Story of LEGO", "title_ko": "레고 이야기",
+ "lets_start": {"q": "What do you like to build?", "q_ko": "무엇을 만들어 보는 것을 좋아하나요?", "options": ["a house", "a robot"]},
+ "new_words": [{"word": "toy", "meaning": "장난감", "emoji": "🧸"}, {"word": "build", "meaning": "만들다, 짓다", "emoji": "🏗️"}, {"word": "brick", "meaning": "(레고) 블록, 벽돌", "emoji": "🧱"}, {"word": "carpenter", "meaning": "목수", "emoji": "🪚"}, {"word": "Denmark", "meaning": "덴마크", "emoji": "🇩🇰"}, {"word": "imagination", "meaning": "상상력", "emoji": "💭"}],
+ "hero": {"photo": P("photos/2026-12-09-en.jpg", "Colorful LEGO bricks", "알록달록한 레고 블록"), "scene": {"bg": "house", "items": [["🧱", 50, 60, 30]]}},
  "passage": [
-  {"text": "Brrr! It is cold outside. Winter clothes help you stay **warm**. A **hat**, a **scarf**, and **mittens** keep the cold air away.", "ko": "으, 추워! 바깥은 추워요. 겨울옷은 따뜻하게 지내도록 도와줘요. 모자, 목도리, 벙어리장갑이 찬 공기를 막아 줘요."},
-  {"text": "Why are mittens warmer than **gloves**? In mittens, your fingers stay together. They **share** their warmth.", "ko": "벙어리장갑은 왜 장갑보다 따뜻할까요? 벙어리장갑 속에서는 손가락이 모여 있어요. 서로 온기를 나눠요.", "scene": {"bg": "snow", "items": [["🧤", 30, 60, 26], ["🤝", 56, 54, 14], ["🔥", 76, 62, 14], ["❄️", 84, 26, 9]]}},
-  {"text": "In gloves, each finger is alone, and more of it touches the cold air. So on a very cold day, try mittens!", "ko": "장갑에서는 손가락이 하나씩 떨어져 있어서 찬 공기에 닿는 부분이 더 많아요. 그러니 아주 추운 날에는 벙어리장갑을 껴 보세요!"}
+  {"text": "LEGO **bricks** are small plastic **toys**. You can **build** a car, a castle, or even a spaceship with them!", "ko": "레고 블록은 작은 플라스틱 장난감이에요. 자동차, 성, 심지어 우주선도 만들 수 있어요!"},
+  {"text": "The LEGO company began in **Denmark** in 1932. A **carpenter** named Ole Kirk Kristiansen made wooden toys. Later, his company made plastic bricks.", "ko": "레고 회사는 1932년 덴마크에서 시작됐어요. 올레 키르크 크리스티안센이라는 목수가 나무 장난감을 만들었어요. 나중에 이 회사는 플라스틱 블록을 만들었어요.", "photo": P("photos/2026-12-09-en2.jpg", "Building with bricks", "블록으로 만들기")},
+  {"text": "The name LEGO comes from two Danish words: \"leg godt.\" They mean \"play well.\" So use your **imagination** and play well!", "ko": "레고라는 이름은 덴마크 말 두 낱말 \"leg godt\"에서 왔어요. '잘 놀아라'라는 뜻이에요. 그러니 상상력을 쓰며 잘 놀아요!"}
  ],
- "pop_quiz": {"q": "In mittens, your fingers ___ their warmth.", "answer": "share"},
- "you_know": {"emoji": "🐑", "text": "Many warm winter hats and scarves are made of wool. Wool comes from sheep!", "text_ko": "따뜻한 겨울 모자와 목도리는 양털(울)로 만든 것이 많아요. 울은 양에게서 얻어요!"},
- "main_idea": {"q": "This passage is about ___.", "options": ["why mittens keep hands warm", "how to knit a hat"], "answer": 0},
- "check": [{"q": "What keeps the cold air away?", "options": [["🧣", "a hat, a scarf, and mittens"], ["🏖️", "a beach towel"]], "answer": 0}, {"q": "Which is warmer on a very cold day?", "options": [["🧤", "mittens"], ["🧤", "gloves"]], "answer": 0}],
- "choose": [{"q": "In mittens, your fingers stay ___.", "choices": ["together", "far apart", "outside"], "answer": 0}, {"q": "In gloves, each finger is ___.", "choices": ["alone", "huge", "wet"], "answer": 0}, {"q": "Winter clothes help you stay ___.", "choices": ["warm", "wet", "hungry"], "answer": 0}],
- "word_zone": [{"emoji": "🧣", "sentence": "I wrap a ___ around my neck.", "options": ["scarf", "gloves"], "answer": 0}, {"emoji": "🍪", "sentence": "Let's ___ the cookies with friends.", "options": ["share", "warm"], "answer": 0}, {"emoji": "🧢", "sentence": "I put a ___ on my head.", "options": ["hat", "scarf"], "answer": 0}],
- "wrap_up": {"title": "Warm Hands", "heads": ["Mittens", "Gloves", "Try this"], "choices": ["Fingers stay together and share warmth.", "Each finger is alone, so more skin touches the cold air.", "Wear mittens on a very cold day."], "answers": [0, 1, 2]},
- "talk": {"q": "Which winter clothes do you like best?", "q_ko": "가장 좋아하는 겨울옷은 무엇인가요?", "frame": "My favorite winter clothes are ___."},
- "sources": "REI Co-op Expert Advice (mittens vs gloves), WCCO CBS Minnesota"
+ "pop_quiz": {"q": "LEGO began in ___ in 1932.", "answer": "Denmark"},
+ "you_know": {"emoji": "🧩", "text": "A LEGO brick has bumps on top and holes underneath. Press two bricks together, and they click!", "text_ko": "레고 블록은 위에 볼록한 점이 있고 아래에 빈 곳이 있어요. 두 블록을 꾹 누르면 딸깍 끼워져요!"},
+ "main_idea": {"q": "This passage is about ___.", "options": ["the story of LEGO toys", "how to bake bread"], "answer": 0},
+ "check": [{"q": "What did Ole Kirk Kristiansen first make?", "options": [["🪵", "wooden toys"], ["🚀", "real spaceships"]], "answer": 0}, {"q": "What does \"leg godt\" mean?", "options": [["🎮", "play well"], ["😴", "sleep well"]], "answer": 0}],
+ "choose": [{"q": "Ole Kirk Kristiansen was a ___.", "choices": ["carpenter", "pilot", "singer"], "answer": 0}, {"q": "LEGO bricks are made of ___.", "choices": ["plastic", "glass", "paper"], "answer": 0}, {"q": "LEGO started in ___.", "choices": ["1932", "1632", "2032"], "answer": 0}],
+ "word_zone": [{"emoji": "🧸", "sentence": "My favorite ___ is a teddy bear.", "options": ["toy", "carpenter"], "answer": 0}, {"emoji": "🏗️", "sentence": "Let's ___ a tall tower!", "options": ["build", "brick"], "answer": 0}, {"emoji": "💭", "sentence": "Use your ___ to make a new story.", "options": ["imagination", "Denmark"], "answer": 0}],
+ "wrap_up": {"title": "LEGO Timeline", "heads": ["1932", "Later", "The name"], "choices": ["A carpenter in Denmark begins the company.", "The company makes plastic bricks.", "LEGO means \"play well.\""], "answers": [0, 1, 2]},
+ "talk": {"q": "What would you build with LEGO?", "q_ko": "레고로 무엇을 만들고 싶나요?", "frame": "I would build a ___."},
+ "sources": "LEGO Group History (lego.com), Wikipedia (History of Lego)를 확인해 새로 씀"
+}
+EN["2026-12-10"] = {
+ "genre": "Fiction", "level": "Bricks 100", "theme": "Adventure", "title": "Kai the Little Ninja", "title_ko": "꼬마 닌자 카이",
+ "lets_start": {"q": "Can you walk without any sound?", "q_ko": "소리 없이 걸을 수 있나요?", "options": ["Yes, I can!", "I will try!"]},
+ "new_words": [{"word": "ninja", "meaning": "닌자", "emoji": "🥷"}, {"word": "balance", "meaning": "균형을 잡다", "emoji": "⚖️"}, {"word": "quiet", "meaning": "조용한", "emoji": "🤫"}, {"word": "sneak", "meaning": "살금살금 가다", "emoji": "👣"}, {"word": "cookie", "meaning": "쿠키", "emoji": "🍪"}, {"word": "whisper", "meaning": "속삭이다", "emoji": "🗣️"}],
+ "hero": {"photo": P("photos/2026-12-10-en.jpg", "A ninja house in Japan", "일본의 닌자 집"), "scene": {"bg": "night", "items": [["🥷", 50, 60, 30]]}},
+ "passage": [
+  {"text": "Kai wants to be a **ninja**. Every day, he trains in the garden. First, he learns to **balance** on one foot.", "ko": "카이는 닌자가 되고 싶어요. 매일 마당에서 훈련해요. 먼저 한 발로 균형 잡는 법을 배워요."},
+  {"text": "Next, he learns to be **quiet**. Step, step, step. No sound! Kai **sneaks** past his sleeping dog.", "ko": "다음에는 조용히 하는 법을 배워요. 사뿐, 사뿐, 사뿐. 소리가 안 나요! 카이는 자는 강아지 옆을 살금살금 지나가요.", "photo": P("photos/2026-12-10-en2.jpg", "Ninja tools called shuriken", "닌자가 쓰던 도구, 수리검")},
+  {"text": "At night, Kai tiptoes to the kitchen. He finds one **cookie**. Crunch! \"Who is there?\" asks Mom. \"Just a ninja,\" Kai **whispers**.", "ko": "밤이 되자 카이는 까치발로 부엌에 가요. 쿠키 하나를 찾았어요. 오독! \"거기 누구니?\" 엄마가 물어요. \"그냥 닌자예요.\" 카이가 속삭여요."}
+ ],
+ "pop_quiz": {"q": "Kai learns to ___ on one foot.", "answer": "balance"},
+ "you_know": {"emoji": "🏯", "text": "Real ninjas lived in Japan long ago. Many were spies who moved quietly and watched carefully.", "text_ko": "진짜 닌자는 아주 오래전 일본에 살았어요. 조용히 움직이며 살펴보는 정탐꾼이 많았어요."},
+ "main_idea": {"q": "This story is about ___.", "options": ["a boy who trains to be a ninja", "a boy who flies to the moon"], "answer": 0},
+ "check": [{"q": "What does Kai learn first?", "options": [["⚖️", "to balance on one foot"], ["🏊", "to swim"]], "answer": 0}, {"q": "What does Kai find in the kitchen?", "options": [["🍪", "a cookie"], ["🐍", "a snake"]], "answer": 0}],
+ "choose": [{"q": "Kai sneaks past his sleeping ___.", "choices": ["dog", "teacher", "robot"], "answer": 0}, {"q": "Kai tries to be very ___.", "choices": ["quiet", "loud", "slow"], "answer": 0}, {"q": "At the end, Kai says he is just a ___.", "choices": ["ninja", "cat", "ghost"], "answer": 0}],
+ "word_zone": [{"emoji": "🤫", "sentence": "Please be ___ in the library.", "options": ["quiet", "whisper"], "answer": 0}, {"emoji": "👣", "sentence": "The cat will ___ up to the bird.", "options": ["sneak", "balance"], "answer": 0}, {"emoji": "🍪", "sentence": "I ate a chocolate ___.", "options": ["cookie", "ninja"], "answer": 0}],
+ "wrap_up": {"title": "Story Map", "heads": ["Beginning", "Middle", "End"], "choices": ["Kai trains to balance.", "Kai learns to sneak quietly.", "Kai finds a cookie at night."], "answers": [0, 1, 2]},
+ "talk": {"q": "What secret mission would you like to do?", "q_ko": "어떤 비밀 임무를 하고 싶나요?", "frame": "My secret mission is to ___."},
+ "sources": "창작 이야기 (닌자 이야기는 Wikipedia 'Ninja' 항목을 확인해 씀)"
+}
+EN["2026-12-11"] = {
+ "genre": "Nonfiction", "level": "Bricks 120", "theme": "Christmas", "title": "Who Is Santa Claus?", "title_ko": "산타클로스는 누구일까?",
+ "lets_start": {"q": "What would you like for Christmas?", "q_ko": "크리스마스에 무엇을 받고 싶나요?", "options": ["a toy", "a book"]},
+ "new_words": [{"word": "bishop", "meaning": "주교(교회의 지도자)", "emoji": "⛪"}, {"word": "kind", "meaning": "친절한", "emoji": "💛"}, {"word": "gift", "meaning": "선물", "emoji": "🎁"}, {"word": "Turkey", "meaning": "튀르키예(나라 이름)", "emoji": "🌍"}, {"word": "Dutch", "meaning": "네덜란드의", "emoji": "🇳🇱"}, {"word": "Christmas", "meaning": "크리스마스, 성탄절", "emoji": "🎄"}],
+ "hero": {"photo": P("photos/2026-12-11-en.jpg", "A Christmas tree with gifts", "선물이 놓인 크리스마스 트리"), "scene": {"bg": "snow", "items": [["🎅", 50, 60, 30]]}},
+ "passage": [
+  {"text": "Santa Claus comes from a real man named Saint Nicholas. He lived a very long time ago in a place that is now **Turkey**.", "ko": "산타클로스는 성 니콜라스라는 실제 인물에게서 왔어요. 아주 오래전 지금의 튀르키예 땅에서 살았어요."},
+  {"text": "Nicholas was a **bishop**. He was very **kind**, and he loved to give **gifts** to children.", "ko": "니콜라스는 주교였어요. 아주 친절했고 어린이들에게 선물 주기를 좋아했어요.", "photo": P("photos/2026-12-11-en2.jpg", "An old picture of Saint Nicholas", "성 니콜라스를 그린 옛 그림")},
+  {"text": "The **Dutch** people called him \"Sinterklaas.\" Many years later, that name became \"Santa Claus.\" Now he brings gifts at **Christmas**!", "ko": "네덜란드 사람들은 그를 '신터클라스'라고 불렀어요. 오랜 시간이 지나 그 이름이 '산타클로스'가 되었어요. 이제 크리스마스에 선물을 가져다줘요!"}
+ ],
+ "pop_quiz": {"q": "Saint Nicholas was a kind ___.", "answer": "bishop"},
+ "you_know": {"emoji": "🛷", "text": "In Finland, many children visit Santa Claus Village near the Arctic Circle to send him letters.", "text_ko": "핀란드에는 북극권 가까이에 산타 마을이 있어서 어린이들이 편지를 보내요."},
+ "main_idea": {"q": "This passage is about ___.", "options": ["the real man behind Santa Claus", "how to cook turkey"], "answer": 0},
+ "check": [{"q": "Who was Saint Nicholas?", "options": [["⛪", "a kind bishop"], ["🚀", "an astronaut"]], "answer": 0}, {"q": "What did he love to give?", "options": [["🎁", "gifts to children"], ["🍕", "pizza to dogs"]], "answer": 0}],
+ "choose": [{"q": "Nicholas lived in a place that is now ___.", "choices": ["Turkey", "Korea", "Brazil"], "answer": 0}, {"q": "The Dutch called him ___.", "choices": ["Sinterklaas", "Superman", "Pinocchio"], "answer": 0}, {"q": "Today, Santa brings gifts at ___.", "choices": ["Christmas", "midnight snack", "school"], "answer": 0}],
+ "word_zone": [{"emoji": "🎁", "sentence": "I wrapped a ___ for my friend.", "options": ["gift", "bishop"], "answer": 0}, {"emoji": "💛", "sentence": "She is ___ and always helps others.", "options": ["kind", "Dutch"], "answer": 0}, {"emoji": "🎄", "sentence": "We put up a tree for ___.", "options": ["Christmas", "Turkey"], "answer": 0}],
+ "wrap_up": {"title": "Santa's Story", "heads": ["Long ago", "Nicholas was", "Today"], "choices": ["A man named Nicholas lived in Turkey.", "A kind bishop who gave gifts.", "Santa Claus brings Christmas gifts."], "answers": [0, 1, 2]},
+ "talk": {"q": "What kind gift would you give a friend?", "q_ko": "친구에게 어떤 따뜻한 선물을 주고 싶나요?", "frame": "I would give my friend ___."},
+ "sources": "Britannica (Saint Nicholas), Medievalists.net, Europeana, Visit Rovaniemi를 확인해 새로 씀"
 }
