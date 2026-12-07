@@ -35,19 +35,17 @@ const GENRE = { Fiction: ['📖 Fiction', '#ff6f86'], Nonfiction: ['🔎 Nonfict
 function studentPage(d, U, lang) {
   const isEn = lang === 'en';
   const [gl, gc] = GENRE[U.genre] || [U.genre, '#888'];
-  const L = isEn ? { start: "Let's Start", words: 'New Words', pop: 'Pop Quiz', know: 'You Know What?' } : { start: '생각 열기', words: '새 낱말', pop: '깜짝 퀴즈', know: '알고 있나요?' };
-  const paras = U.passage.map(p => {
-    const f = p.photo ? { photo: p.photo } : p.scene ? { scene: p.scene } : null;
-    return `${f ? figure(f, 'side') : ''}<p>${hl(p.text)}</p>`;
-  }).join('');
+  const L = isEn ? { start: "Let's Start", words: 'New Words', pop: 'Pop Quiz', know: 'You Know What?' } : { start: '생각 열기', words: '낱말 풀이', pop: '깜짝 퀴즈', know: '알고 있나요?' };
+  // print: real photos only (emoji scenes are used on the website, not on paper)
+  const paras = U.passage.map(p => `${p.photo ? figure({ photo: p.photo }, 'side') : ''}<p>${hl(p.text)}</p>`).join('');
   const photos = [U.hero && U.hero.photo, ...U.passage.map(p => p.photo)].filter(Boolean);
   const heroBg = U.hero && U.hero.photo ? `<div class="ph" style="background-image:url(${img(U.hero.photo.src)})"></div>` : U.hero && U.hero.scene ? sceneHTML(U.hero.scene) : '';
-  return `<section class="pg ${lang}" style="--g:${gc}">
-  ${mast(d, (isEn ? 'English' : '국어') + ' 면')}
-  <div class="kick"><span class="chip">${gl}</span><span class="th">${esc(U.theme)} · ${esc(U.level)}</span></div>
-  <h1 class="hl">${esc(U.title)}</h1>${U.title_ko ? `<div class="deck">${esc(U.title_ko)}</div>` : ''}
-  <figure class="herof"><div class="hero">${heroBg}</div>${U.hero && U.hero.photo ? `<figcaption class="hc">▲ ${esc(U.hero.photo.caption || '')}${U.hero.photo.caption && U.hero.photo.caption_ko ? ' · ' : ''}${esc(U.hero.photo.caption_ko || '')} <i>${credit(U.hero.photo)}</i></figcaption>` : `<figcaption class="hc">▲ 그림: 아침 리딩 편집부</figcaption>`}</figure>
-  <div class="by">${isEn ? 'By the Morning Reading Desk' : '글 · 아침 리딩 편집부'}</div>
+  const foot = `<footer>${photos.map(credit).filter(Boolean).join(' / ')}${U.sources ? ` · ${esc(U.sources)}` : ''}</footer>`;
+  if (isEn) {
+    return `<section class="pg en" style="--g:${gc}">
+  <div class="meta"><span class="unit">UNIT ${d.day}</span><span>${gl.replace(/^\S+ /, '')} · ${esc(U.theme)} · ${esc(U.level)}</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>
+  <div class="hero">${heroBg}<div class="shade"></div><div class="ttl"><h1>${esc(U.title)}</h1>${U.title_ko ? `<div class="sub">${esc(U.title_ko)}</div>` : ''}</div>
+    ${U.hero && U.hero.photo ? `<div class="cap">${esc(U.hero.photo.caption || U.hero.photo.caption_ko)}</div>` : ''}</div>
   <div class="body">
     <div class="main">
       <div class="start"><b>${L.start}</b> ${esc(U.lets_start.q)} <span class="opts">${U.lets_start.options.map(o => `<span>☐ ${esc(o)}</span>`).join('')}</span></div>
@@ -60,7 +58,23 @@ function studentPage(d, U, lang) {
       <div class="know"><div class="sh">${L.know}</div>${esc(U.you_know.text)}${U.you_know.text_ko ? `<div class="k">${esc(U.you_know.text_ko)}</div>` : ''}</div>
     </aside>
   </div>
-  <footer>${photos.map(credit).filter(Boolean).join(' / ')}${U.sources ? ` · ${esc(U.sources)}` : ''}</footer>
+  ${foot}
+</section>`;
+  }
+  return `<section class="pg ko art" style="--g:${gc}">
+  ${mast(d, '국어 면')}
+  <div class="kick"><span class="chip">${gl}</span><span class="th">${esc(U.theme)} · ${esc(U.level)}</span></div>
+  <h1 class="hl">${esc(U.title)}</h1>
+  <figure class="herof"><div class="hero">${heroBg}</div><figcaption class="hc">▲ ${U.hero && U.hero.photo ? esc(U.hero.photo.caption_ko || U.hero.photo.caption || '') : '그림: 아침 리딩 편집부'}</figcaption></figure>
+  <div class="by">글 · 아침 리딩 편집부</div>
+  <div class="start"><b>${L.start}</b> ${esc(U.lets_start.q)} <span class="opts">${U.lets_start.options.map(o => `<span>☐ ${esc(o)}</span>`).join('')}</span></div>
+  <div class="cols">${paras}</div>
+  <div class="boxes">
+    <div class="wordbox"><div class="sh">${L.words}</div><div class="wg">${U.new_words.map(w => `<div class="wd"><span class="e">${w.emoji}</span><div><b>${esc(w.word)}</b> <i>${esc(w.meaning)}</i></div></div>`).join('')}</div></div>
+    <div class="side2"><div class="pop"><div class="sh">${L.pop}</div>${blank(U.pop_quiz.q)}</div>
+      <div class="know"><div class="sh">${L.know}</div>${esc(U.you_know.text)}</div></div>
+  </div>
+  ${foot}
 </section>`;
 }
 
@@ -71,7 +85,7 @@ function workPage(d, U, lang) {
     ? { comp: 'Comprehension Zone', a: 'Check the main idea.', b: 'Check the correct answers.', c: 'Choose and write the correct answers.', word: 'Word Zone', wz: 'Circle and write the words.', wrap: 'Story Wrap Up', wrapq: 'Choose and write the letters.', talk: 'Talk! Your Turn' }
     : { comp: '내용 확인', a: '중심 내용에 ✔ 하세요.', b: '알맞은 것에 ✔ 하세요.', c: '알맞은 답의 기호를 쓰세요.', word: '낱말 놀이', wz: '알맞은 낱말에 ○ 하고 빈칸에 써 보세요.', wrap: '내용 정리', wrapq: '알맞은 기호를 쓰세요.', talk: '내 생각 말하기' };
   return `<section class="pg ${lang} wb" style="--g:${gc}">
-  ${mast(d, (isEn ? 'English' : '국어') + ' 활동 면')}
+  ${isEn ? `<div class="meta"><span class="unit">UNIT ${d.day}</span><span>${esc(U.title)}</span><span class="dt">Workbook</span></div>` : mast(d, '국어 활동 면')}
   <h2>${L.comp}</h2>
   <div class="it"><div class="h">A. ${L.a}</div><div>${blank(U.main_idea.q)}</div>${U.main_idea.options.map(o => `<div class="cb">☐ ${esc(o)}</div>`).join('')}</div>
   <div class="it"><div class="h">B. ${L.b}</div><div class="bgrid">${U.check.map((c, i) => `<div><div>${i + 1}. ${esc(c.q)}</div>${c.options.map(([e, t]) => `<div class="pic"><span class="e">${e}</span>☐ ${esc(t)}</div>`).join('')}</div>`).join('')}</div></div>
@@ -245,13 +259,11 @@ footer{font-size:6.5pt;color:#aaa5b4;margin-top:auto;padding-top:2mm;line-height
 .hc{font-family:'Gowun Batang',serif;font-size:8pt;color:#555;margin:1mm 0 0;line-height:1.35}.hc i{font-style:normal;color:#9a95a6;margin-left:1.5mm}
 .by{font-family:'Gowun Batang',serif;font-size:8.5pt;color:#6d6a78;margin-top:2mm;letter-spacing:.2mm}
 .by:before{content:"";display:inline-block;width:8mm;border-top:.5mm solid var(--g);vertical-align:middle;margin-right:2mm}
-.body{margin-top:1.5mm;grid-template-columns:1fr 52mm}
-.en .passage p:first-of-type:first-letter{float:left;font-family:'Black Han Sans','Playfair Display',serif;font-size:36pt;line-height:.9;padding:1.2mm 2mm 0 0;color:var(--g);font-family:'Playfair Display',serif;font-weight:900}
-.start{background:#faf7ef;border-left:1.2mm solid var(--g);padding:2mm 3mm}
-aside{border-left:0;padding-left:0;border:.4mm solid #2a2833;border-top-width:1.1mm;padding:2.5mm 3mm;background:#fff}
-.sh{font-family:'Gowun Batang',serif!important;font-weight:700!important;color:#2a2833;border-bottom:.3mm solid #2a2833;padding-bottom:.8mm}
-.know{background:#fff6cf;border:.3mm dashed #c9a400}
-.wb h2,.wr h2{font-family:'Gowun Batang','Jua',serif!important;font-weight:700!important;color:#2a2833;border-top:.8mm solid var(--g);border-bottom:.3mm solid #2a2833;padding:.4mm 0;margin-top:1.4mm;margin-bottom:1mm!important}
+.en .zz p:first-of-type:first-letter{float:left;font-family:'Black Han Sans','Playfair Display',serif;font-size:36pt;line-height:.9;padding:1.2mm 2mm 0 0;color:var(--g);font-family:'Playfair Display',serif;font-weight:900}
+.ko .start{background:#faf7ef;border-left:1.2mm solid var(--g);padding:2mm 3mm}
+.ko .sh{font-family:'Gowun Batang',serif!important;font-weight:700!important;color:#2a2833;border-bottom:.3mm solid #2a2833;padding-bottom:.8mm}
+.ko .know{background:#fff6cf;border:.3mm dashed #c9a400}
+.ko.wb h2,.wr h2{font-family:'Gowun Batang','Jua',serif!important;font-weight:700!important;color:#2a2833;border-top:.8mm solid var(--g);border-bottom:.3mm solid #2a2833;padding:.4mm 0;margin-top:1.4mm;margin-bottom:1mm!important}
 .wr h2 small{font-weight:400}
 .verse{background:#faf7ef;border:.4mm solid #2a2833;border-radius:0;border-top-width:1.1mm}
 .vk{font-family:'Black Han Sans','Jua'!important}
@@ -266,6 +278,24 @@ aside{border-left:0;padding-left:0;border:.4mm solid #2a2833;border-top-width:1.
 .sect{font-family:'Gowun Batang',serif;font-weight:700;font-size:11pt;border-top:.8mm solid #ff6f86;border-bottom:.3mm solid #2a2833;padding:1mm 0;margin-bottom:1mm}
 .plan th{font-family:'Gowun Batang',serif;font-weight:700;color:#2a2833;border-bottom:.4mm solid #2a2833}
 .key h2{font-family:'Black Han Sans','Jua'}
+
+/* Korean = newspaper article, English = magazine */
+.herof .hero{height:84mm}
+.hl{font-size:26pt}
+.cols{columns:2;column-gap:8mm;column-rule:.3mm solid #2a2833;font-family:'Gowun Batang',serif;font-size:13.5pt;line-height:1.9;margin-top:3mm;flex:none}
+.cols p{margin:0 0 2.5mm;text-align:justify;break-inside:avoid-column}
+.cols mark{font-weight:700}
+.cols .side{float:none;width:100%;margin:0 0 2.5mm;break-inside:avoid}
+.cols .side .ph{height:34mm;border:.3mm solid #2a2833;border-radius:0}
+.boxes{display:grid;grid-template-columns:1.4fr 1fr;gap:5mm;margin-top:auto}
+.wordbox,.side2 .pop,.side2 .know{border:.4mm solid #2a2833;border-top-width:1.1mm;padding:2mm 3mm;background:#fff;font-family:'Gowun Dodum',sans-serif;font-size:9pt;line-height:1.45}
+.side2{display:flex;flex-direction:column;gap:3mm}
+.side2 .know{background:#fff6cf;border:.3mm dashed #c9a400;border-top-width:.3mm}
+.wg{display:grid;grid-template-columns:1fr 1fr;gap:1.2mm 4mm}
+.wd{display:flex;gap:1.5mm;align-items:flex-start}.wd .e{font-family:'Noto Color Emoji';font-size:11pt}
+.wd b{font-family:'Black Han Sans','Jua';font-weight:400;font-size:10pt}.wd i{font-style:normal;color:#6d6a78;font-size:8pt}
+.en .hero{height:100mm;border-radius:4mm}
+.en .passage{font-size:15.5pt}
 </style></head><body>${pages}</body></html>`;
 
 (async () => {
