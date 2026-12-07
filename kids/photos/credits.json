@@ -149,15 +149,10 @@
   "license": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Docks_Bruxsel_-_LEGO_Giraffe_(2024-10-19).jpg"
  },
- "photos/2026-12-07-en2.jpg": {
-  "credit": "Mathias Appel",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Siberian_Tiger_(38846192081).jpg"
- },
  "photos/2026-12-07-en3.jpg": {
-  "credit": "David Lee",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Aespa_01.jpg"
+  "credit": "Netflix / Sony Pictures Animation (영화 포스터, 소개용 인용)",
+  "license": "© Netflix",
+  "page": "https://en.wikipedia.org/wiki/File:KPDHposter.jpeg"
  },
  "photos/2026-12-08-en.jpg": {
   "credit": "PattayaPatrol",
@@ -238,5 +233,10 @@
   "credit": "LEGOLAND Billund",
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Indvielse_af_Ninjago_World_02.jpg"
+ },
+ "photos/2026-12-07-en4.jpg": {
+  "credit": "John Manard (https://www.flickr.com/photos/145739041@N05/54742456858/)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cosplay_of_KPop_Demon_Hunters_at_Galaxy_Con_San_Jose_2025,_crop.jpg"
  }
 }

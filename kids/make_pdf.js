@@ -21,6 +21,7 @@ function img(src) {
   if (!fs.existsSync(file)) return '';
   return `data:image/jpeg;base64,${fs.readFileSync(file).toString('base64')}`;
 }
+const phStyle = p => `background-image:url(${img(p.src)});${p.fit === 'contain' ? `background-size:contain;background-repeat:no-repeat;background-color:${p.bg || '#efe6d2'}` : ''}`;
 const credit = p => { const c = credits[p.src]; return c ? `📷 ${esc(c.credit)} · ${esc(c.license)}` : ''; };
 function figure(f, cls) {
   if (!f) return '';
@@ -41,7 +42,7 @@ function studentPage(d, U, lang) {
   // print: real photos only (emoji scenes are used on the website, not on paper)
   const paras = U.passage.map(p => `${p.photo ? figure({ photo: p.photo }, 'side') : ''}<p>${hl(p.text)}</p>`).join('');
   const photos = [U.hero && U.hero.photo, ...U.passage.map(p => p.photo)].filter(Boolean);
-  const heroBg = U.hero && U.hero.photo ? `<div class="ph" style="background-image:url(${img(U.hero.photo.src)});${U.hero.photo.fit === 'contain' ? 'background-size:contain;background-repeat:no-repeat;background-color:#efe6d2' : ''}"></div>` : U.hero && U.hero.scene ? sceneHTML(U.hero.scene) : '';
+  const heroBg = U.hero && U.hero.photo ? `<div class="ph" style="${phStyle(U.hero.photo)}"></div>` : U.hero && U.hero.scene ? sceneHTML(U.hero.scene) : '';
   const foot = `<footer>${photos.map(credit).filter(Boolean).join(' / ')}${U.sources ? ` · ${esc(U.sources)}` : ''}</footer>`;
   if (isEn) {
     // English = classic English broadsheet (black & white + red), Korean = colorful Korean paper
@@ -51,7 +52,7 @@ function studentPage(d, U, lang) {
   <div class="esec"><span class="tag">${esc(String(U.theme).toUpperCase())}</span><span>${esc(U.level)}</span></div>
   <h1 class="ehl">${esc(U.title)}</h1>
   ${U.title_ko ? `<div class="edeck">${esc(U.title_ko)}</div>` : ''}
-  ${hp ? `<figure class="efig"><div class="ph" style="background-image:url(${img(hp.src)})"></div><figcaption>${esc(hp.caption)}${hp.caption_ko ? ` <span>· ${esc(hp.caption_ko)}</span>` : ''}</figcaption></figure>` : ''}
+  ${hp ? `<figure class="efig"><div class="ph" style="${phStyle(hp)}"></div><figcaption>${esc(hp.caption)}${hp.caption_ko ? ` <span>· ${esc(hp.caption_ko)}</span>` : ''}</figcaption></figure>` : ''}
   <div class="estart"><b>${L.start}</b> ${esc(U.lets_start.q)} <span class="opts">${U.lets_start.options.map(o => `<span>☐ ${esc(o)}</span>`).join('')}</span></div>
   <div class="ebody">
     <div class="ecols"><div class="eby">By the Morning Reader Desk</div>${paras}</div>
@@ -140,7 +141,7 @@ function cover(ls) {
   const a = ls[0].date, b = ls[ls.length - 1].date, no = Math.floor((ls[0].day - 1) / 5) + 1;
   const lead = ls.find(d => d.en.hero && d.en.hero.photo && img(d.en.hero.photo.src)) || ls[0];
   const lh = lead.en.hero || {};
-  const leadBg = lh.photo ? `<div class="ph" style="background-image:url(${img(lh.photo.src)})"></div>` : lh.scene ? sceneHTML(lh.scene) : '';
+  const leadBg = lh.photo ? `<div class="ph" style="${phStyle(lh.photo)}"></div>` : lh.scene ? sceneHTML(lh.scene) : '';
   return `<section class="pg cover"><div class="cv-mast"><div class="ed"><span>제 ${no}호</span><span>${a.replace(/-/g, '.')} – ${b.slice(5).replace('-', '.')}</span><span>값: 웃음 한 번 😊</span></div>
   <h1>☀️ 아침 리딩 신문</h1><div class="tag">WEEKLY REPORT · English + 국어 + 글쓰기 · 하루 20분</div></div>
   <div class="lead"><figure class="herof"><div class="hero" style="height:62mm">${leadBg}</div><figcaption class="hc">▲ ${lh.photo ? esc(lh.photo.caption || lh.photo.caption_ko) : '이번 주 대표 그림'}</figcaption></figure>
