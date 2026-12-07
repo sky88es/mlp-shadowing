@@ -19,7 +19,7 @@ const a = ls[0].date, b = ls[ls.length - 1].date;
 const next = cal.days.filter(x => x.date > b).slice(0, 7);
 console.log(`<div style="font-family:Arial,'Malgun Gothic',sans-serif;max-width:620px;color:#262433;line-height:1.55;background:#fff8ec;padding:18px;border-radius:18px">
 <div style="background:linear-gradient(135deg,#ffcf6b,#ff8fa3);border-radius:16px;padding:18px;text-align:center;color:#fff">
-<div style="font-size:40px">🌞</div><div style="font-size:24px;font-weight:bold">아침 리딩 · 이번 주 Weekly Pack</div>
+<div style="font-size:40px">🌞</div><div style="font-size:24px;font-weight:bold">아침 리딩 · Weekly Report</div>
 <div style="font-size:14px">${a.replace(/-/g, '.')} – ${b.slice(5).replace('-', '.')} · English + 국어 + 글쓰기</div></div>
 ${ATTACH ? `<div style="text-align:center;font-size:16px;font-weight:bold;color:#7b6cf6;margin:14px 0 4px">📎 인쇄용 PDF(${ls.length * (ls[0].write ? 5 : 4) + 2}쪽)가 첨부되어 있어요</div>` : ''}
 <div style="text-align:center;margin:${ATTACH ? '4px' : '14px'} 0 14px">${ATTACH ? '' : btn(raw('pdf/' + pdfName), '#7b6cf6', `🖨 인쇄용 PDF 받기 (${ls.length * (ls[0].write ? 5 : 4) + 2}쪽)`)}${site ? btn(site, '#2fb26b', '🔊 사이트에서 듣기') : ''}${ATTACH ? btn(raw('pdf/' + pdfName), '#a79ef5', '첨부가 안 열리면 여기서 받기') : ''}</div>
