@@ -30,6 +30,8 @@ function figure(f, cls) {
 }
 const WK = ['일','월','화','수','목','금','토'];
 const mast = (d, right) => `<div class="mast"><span class="np">☀️ 아침 리딩 신문</span><span class="no">제 ${Math.floor((d.day - 1) / 5) + 1}호 · ${esc(right)}</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>`;
+const enDate = d => new Date(d.date + 'T00:00:00Z').toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).toUpperCase();
+const enMast = (d, right) => `<div class="emast"><div class="eline"><span>VOL. 1 · NO. ${Math.floor((d.day - 1) / 5) + 1}</span><span>${enDate(d)}</span><span>${right}</span></div><div class="enp">The Morning Reader</div><div class="eline2"><span>ENGLISH EDITION</span><span>“All the news that’s fun to read”</span><span>PRICE: ONE SMILE</span></div></div>`;
 const GENRE = { Fiction: ['📖 Fiction', '#ff6f86'], Nonfiction: ['🔎 Nonfiction', '#2f9ee1'], '이야기': ['📖 이야기', '#ff6f86'], '정보글': ['🔎 정보글', '#2f9ee1'], '기사문': ['📰 기사문', '#8a63d2'], '서평': ['📚 서평', '#2fb26b'], '속담': ['📜 속담', '#c98a2b'], '동시': ['🎵 동시', '#e0609a'] };
 
 function studentPage(d, U, lang) {
@@ -42,20 +44,21 @@ function studentPage(d, U, lang) {
   const heroBg = U.hero && U.hero.photo ? `<div class="ph" style="background-image:url(${img(U.hero.photo.src)})"></div>` : U.hero && U.hero.scene ? sceneHTML(U.hero.scene) : '';
   const foot = `<footer>${photos.map(credit).filter(Boolean).join(' / ')}${U.sources ? ` · ${esc(U.sources)}` : ''}</footer>`;
   if (isEn) {
-    return `<section class="pg en" style="--g:${gc}">
-  <div class="meta"><span class="unit">UNIT ${d.day}</span><span>${gl.replace(/^\S+ /, '')} · ${esc(U.theme)} · ${esc(U.level)}</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>
-  <div class="hero">${heroBg}<div class="shade"></div><div class="ttl"><h1>${esc(U.title)}</h1>${U.title_ko ? `<div class="sub">${esc(U.title_ko)}</div>` : ''}</div>
-    ${U.hero && U.hero.photo ? `<div class="cap">${esc(U.hero.photo.caption || U.hero.photo.caption_ko)}</div>` : ''}</div>
-  <div class="body">
-    <div class="main">
-      <div class="start"><b>${L.start}</b> ${esc(U.lets_start.q)} <span class="opts">${U.lets_start.options.map(o => `<span>☐ ${esc(o)}</span>`).join('')}</span></div>
-      <div class="passage">${paras}</div>
-    </div>
-    <aside>
-      <div class="sh">${L.words}</div>
-      ${U.new_words.map(w => `<div class="nw"><span class="e">${w.emoji}</span><div><b>${esc(w.word)}</b><i>${esc(w.meaning)}</i></div></div>`).join('')}
-      <div class="pop"><div class="sh">${L.pop}</div>${blank(U.pop_quiz.q)}</div>
-      <div class="know"><div class="sh">${L.know}</div>${esc(U.you_know.text)}${U.you_know.text_ko ? `<div class="k">${esc(U.you_know.text_ko)}</div>` : ''}</div>
+    // English = classic English broadsheet (black & white + red), Korean = colorful Korean paper
+    const hp = U.hero && U.hero.photo;
+    return `<section class="pg en np-en">
+  ${enMast(d, U.genre === 'Fiction' ? 'STORY PAGE' : 'NEWS &amp; FACTS')}
+  <div class="esec"><span class="tag">${esc(String(U.theme).toUpperCase())}</span><span>${esc(U.level)}</span></div>
+  <h1 class="ehl">${esc(U.title)}</h1>
+  ${U.title_ko ? `<div class="edeck">${esc(U.title_ko)}</div>` : ''}
+  ${hp ? `<figure class="efig"><div class="ph" style="background-image:url(${img(hp.src)})"></div><figcaption>${esc(hp.caption)}${hp.caption_ko ? ` <span>· ${esc(hp.caption_ko)}</span>` : ''}</figcaption></figure>` : ''}
+  <div class="estart"><b>${L.start}</b> ${esc(U.lets_start.q)} <span class="opts">${U.lets_start.options.map(o => `<span>☐ ${esc(o)}</span>`).join('')}</span></div>
+  <div class="ebody">
+    <div class="ecols"><div class="eby">By the Morning Reader Desk</div>${paras}</div>
+    <aside class="eside">
+      <div class="ebox"><h4>WORD BANK</h4>${U.new_words.map(w => `<div class="ew"><span class="e">${w.emoji}</span><div><b>${esc(w.word)}</b><i>${esc(w.meaning)}</i></div></div>`).join('')}</div>
+      <div class="ebox"><h4>POP QUIZ</h4>${blank(U.pop_quiz.q)}</div>
+      <div class="ebox know2"><h4>DID YOU KNOW?</h4>${esc(U.you_know.text)}${U.you_know.text_ko ? `<div class="k">${esc(U.you_know.text_ko)}</div>` : ''}</div>
     </aside>
   </div>
   ${foot}
@@ -85,7 +88,7 @@ function workPage(d, U, lang) {
     ? { comp: 'Comprehension Zone', a: 'Check the main idea.', b: 'Check the correct answers.', c: 'Choose and write the correct answers.', word: 'Word Zone', wz: 'Circle and write the words.', wrap: 'Story Wrap Up', wrapq: 'Choose and write the letters.', talk: 'Talk! Your Turn' }
     : { comp: '내용 확인', a: '중심 내용에 ✔ 하세요.', b: '알맞은 것에 ✔ 하세요.', c: '알맞은 답의 기호를 쓰세요.', word: '낱말 놀이', wz: '알맞은 낱말에 ○ 하고 빈칸에 써 보세요.', wrap: '내용 정리', wrapq: '알맞은 기호를 쓰세요.', talk: '내 생각 말하기' };
   return `<section class="pg ${lang} wb" style="--g:${gc}">
-  ${isEn ? `<div class="meta"><span class="unit">UNIT ${d.day}</span><span>${esc(U.title)}</span><span class="dt">Workbook</span></div>` : mast(d, '국어 활동 면')}
+  ${isEn ? `<div class="emini"><span class="enp2">The Morning Reader</span><span>PUZZLES &amp; ACTIVITIES · ${esc(U.title)}</span><span>${enDate(d)}</span></div>` : mast(d, '국어 활동 면')}
   <h2>${L.comp}</h2>
   <div class="it"><div class="h">A. ${L.a}</div><div>${blank(U.main_idea.q)}</div>${U.main_idea.options.map(o => `<div class="cb">☐ ${esc(o)}</div>`).join('')}</div>
   <div class="it"><div class="h">B. ${L.b}</div><div class="bgrid">${U.check.map((c, i) => `<div><div>${i + 1}. ${esc(c.q)}</div>${c.options.map(([e, t]) => `<div class="pic"><span class="e">${e}</span>☐ ${esc(t)}</div>`).join('')}</div>`).join('')}</div></div>
@@ -139,7 +142,7 @@ function cover(ls) {
   const lh = lead.en.hero || {};
   const leadBg = lh.photo ? `<div class="ph" style="background-image:url(${img(lh.photo.src)})"></div>` : lh.scene ? sceneHTML(lh.scene) : '';
   return `<section class="pg cover"><div class="cv-mast"><div class="ed"><span>제 ${no}호</span><span>${a.replace(/-/g, '.')} – ${b.slice(5).replace('-', '.')}</span><span>값: 웃음 한 번 😊</span></div>
-  <h1>☀️ 아침 리딩 신문</h1><div class="tag">WEEKLY READING PACK · English + 국어 + 글쓰기 · 하루 20분</div></div>
+  <h1>☀️ 아침 리딩 신문</h1><div class="tag">WEEKLY REPORT · English + 국어 + 글쓰기 · 하루 20분</div></div>
   <div class="lead"><figure class="herof"><div class="hero" style="height:62mm">${leadBg}</div><figcaption class="hc">▲ ${lh.photo ? esc(lh.photo.caption || lh.photo.caption_ko) : '이번 주 대표 그림'}</figcaption></figure>
   <div class="leadtx"><div class="chip">이번 주 1면</div><h2>${esc(lead.en.title)}</h2><div class="deck">${esc(lead.en.title_ko || '')}</div><p>월요일부터 금요일까지, 매일 영어 이야기 하나와 국어 이야기 하나, 그리고 글쓰기 한 장을 읽고 써요. 다 하면 ⭐ 칸에 스티커를 붙여요!</p></div></div>
   <div class="sect">이번 주 기사 목록</div>
@@ -155,7 +158,7 @@ function answers(ls) {
 const pages = (lessons.length > 1 ? cover(lessons) : '') + lessons.map(d => studentPage(d, d.en, 'en') + workPage(d, d.en, 'en') + studentPage(d, d.ko, 'ko') + workPage(d, d.ko, 'ko') + writePage(d)).join('') + (lessons.length > 1 ? answers(lessons) : '');
 
 const html = `<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Playfair+Display:wght@700;900&family=Gowun+Batang:wght@400;700&family=Jua&family=Gowun+Dodum&family=Fredoka:wght@500;600&family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Playfair+Display:wght@700;900&family=Gowun+Batang:wght@400;700&family=Jua&family=Gowun+Dodum&family=Fredoka:wght@500;600&family=Andika:wght@400;700&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
 <style>${SCENE_CSS}
 .scene .it{filter:none!important;animation:none!important}
 @page{size:A4;margin:10mm}
@@ -296,6 +299,48 @@ footer{font-size:6.5pt;color:#aaa5b4;margin-top:auto;padding-top:2mm;line-height
 .wd b{font-family:'Black Han Sans','Jua';font-weight:400;font-size:10pt}.wd i{font-style:normal;color:#6d6a78;font-size:8pt}
 .en .hero{height:100mm;border-radius:4mm}
 .en .passage{font-size:15.5pt}
+
+/* ===== English broadsheet: The Morning Reader ===== */
+.emast{text-align:center;margin-bottom:1.5mm;color:#111}
+.eline,.eline2{display:flex;justify-content:space-between;font-family:'Playfair Display',serif;font-weight:700;font-size:7pt;letter-spacing:.35mm}
+.eline{border-top:.3mm solid #111;border-bottom:.3mm solid #111;padding:.6mm 0}
+.enp{font-family:'UnifrakturMaguntia','Playfair Display',serif;font-size:33pt;line-height:1.08;padding:.6mm 0 0}
+.eline2{border-top:.3mm solid #111;border-bottom:1.2mm solid #111;padding:.6mm 0 .8mm;font-weight:400;font-style:italic}
+.esec{display:flex;justify-content:space-between;align-items:center;font-family:'Playfair Display',serif;font-weight:700;font-size:8pt;letter-spacing:.6mm;color:#555}
+.esec .tag{background:#c0392b;color:#fff;padding:.5mm 2.5mm;letter-spacing:.8mm}
+.ehl{font-family:'Playfair Display',serif;font-weight:900;font-size:29pt;line-height:1.04;margin:1.2mm 0 .6mm;color:#111;letter-spacing:-.3mm}
+.edeck{font-family:'Gowun Batang',serif;font-size:11pt;color:#555;margin-bottom:1.8mm}
+.efig{margin:0;flex:none}
+.efig .ph{height:72mm;background-size:cover;background-position:center 30%;border:.3mm solid #111}
+.efig figcaption{font-family:'Playfair Display',serif;font-style:italic;font-size:8.5pt;color:#333;margin:.8mm 0 0;padding-bottom:1mm;border-bottom:.3mm solid #bbb}
+.efig figcaption span{font-family:'Gowun Batang',serif;font-style:normal;color:#777}
+.estart{font-family:'Andika',sans-serif;font-size:9.5pt;color:#333;background:#f4f1ea;border-left:1.2mm solid #c0392b;padding:1.5mm 3mm;margin:2mm 0 2.5mm;flex:none}
+.estart b{font-family:'Playfair Display',serif;font-weight:900;color:#c0392b;margin-right:1.5mm}
+.estart .opts span{margin-left:3mm;white-space:nowrap}
+.ebody{display:grid;grid-template-columns:1fr 50mm;gap:5mm;min-height:0}
+.ecols{columns:2;column-gap:6mm;column-rule:.3mm solid #999;font-family:'Andika',sans-serif;font-size:13.5pt;line-height:1.62;color:#1d1b24}
+.ecols p{margin:0 0 2mm}
+.ecols p:first-of-type:first-letter{float:left;font-family:'Playfair Display',serif;font-weight:900;font-size:41pt;line-height:.82;padding:1.2mm 1.6mm 0 0;color:#c0392b}
+.ecols .side{float:none;width:100%;margin:.5mm 0 2mm;break-inside:avoid}
+.ecols .side .ph{height:29mm;border:.3mm solid #111;border-radius:0}
+.ecols .side figcaption{font-family:'Playfair Display',serif;font-style:italic;font-size:7.5pt;color:#555}
+.ecols .side .real{display:none}
+.eby{font-family:'Playfair Display',serif;font-weight:700;font-size:7.5pt;letter-spacing:.5mm;text-transform:uppercase;color:#555;margin-bottom:1.2mm}
+.eside{border-left:.3mm solid #111;padding-left:4mm;display:flex;flex-direction:column;gap:2.2mm}
+.ebox{border-top:1.2mm solid #111;padding-top:1mm;font-family:'Andika',sans-serif;font-size:9pt;line-height:1.4}
+.ebox h4{font-family:'Playfair Display',serif;font-weight:900;font-size:10pt;letter-spacing:.7mm;margin:0 0 1.2mm}
+.ew{display:flex;gap:2mm;align-items:center;margin-bottom:.6mm}
+.ew .e{font-family:'Noto Color Emoji';font-size:12pt;width:8mm;flex:none;text-align:center}
+.ew b{display:block;font-family:'Playfair Display',serif;font-weight:900;font-size:11pt;line-height:1.1}
+.ew i{font-style:normal;font-size:8pt;color:#666;font-family:'Gowun Dodum',sans-serif}
+.know2{background:#f4f1ea;padding:1.2mm 2mm 2mm}
+.np-en footer{color:#888}
+.emini{display:flex;justify-content:space-between;align-items:baseline;gap:3mm;border-top:.3mm solid #111;border-bottom:1.2mm solid #111;padding:.4mm 0 .8mm;margin-bottom:1.5mm;font-family:'Playfair Display',serif;font-weight:700;font-size:7.5pt;letter-spacing:.3mm;color:#111}
+.emini .enp2{font-family:'UnifrakturMaguntia',serif;font-weight:400;font-size:17pt;letter-spacing:0}
+.en.wb h2{font-family:'Playfair Display',serif;font-weight:900;color:#111;border-top:1.1mm solid #111;border-bottom:.3mm solid #111;padding:.5mm 0;letter-spacing:.3mm;font-size:13pt}
+.en.wb .it .h{font-family:'Playfair Display',serif;font-weight:700;color:#333}
+.en .col .hd{background:#111;font-family:'Playfair Display',serif;font-weight:700}.en .col .slot{border-color:#111;border-radius:0}.en .col .hd{border-radius:0}
+.en .pic .e,.en .wz .e{background:#f4f1ea;border-radius:0}
 </style></head><body>${pages}</body></html>`;
 
 (async () => {

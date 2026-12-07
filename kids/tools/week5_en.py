@@ -5,11 +5,11 @@ EN["2026-12-07"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Movies", "title": "Meet the K-Pop Demon Hunters", "title_ko": "케이팝 데몬 헌터스를 만나요",
  "lets_start": {"q": "Have you seen KPop Demon Hunters?", "q_ko": "케이팝 데몬 헌터스를 본 적이 있나요?", "options": ["Yes, I have!", "Not yet."]},
  "new_words": [{"word": "movie", "meaning": "영화", "emoji": "🎬"}, {"word": "band", "meaning": "(노래하는) 그룹", "emoji": "🎤"}, {"word": "secret", "meaning": "비밀의", "emoji": "🤫"}, {"word": "hunter", "meaning": "사냥꾼", "emoji": "🏹"}, {"word": "fans", "meaning": "팬, 응원하는 사람들", "emoji": "🙌"}, {"word": "brave", "meaning": "용감한", "emoji": "🦁"}],
- "hero": {"photo": P("photos/2026-12-07-en.jpg", "Seoul at night", "밤의 서울"), "scene": {"bg": "night", "items": [["🎤", 50, 60, 30]]}},
+ "hero": {"photo": P("photos/2026-12-07-en3.jpg", "aespa, a real K-pop girl group, on stage", "실제 케이팝 걸그룹 에스파의 무대"), "scene": {"bg": "night", "items": [["🎤", 50, 60, 30]]}},
  "passage": [
-  {"text": "KPop Demon Hunters is a **movie** from 2025. It is about three girls. They are a K-pop **band**, and they are also **secret** demon **hunters**!", "ko": "케이팝 데몬 헌터스는 2025년 영화예요. 세 소녀의 이야기예요. 이 소녀들은 케이팝 그룹이면서 비밀 악마 사냥꾼이기도 해요!"},
-  {"text": "Rumi, Mira, and Zoey sing for their **fans**. Their music keeps a magic shield strong. The shield keeps the demons away.", "ko": "루미, 미라, 조이는 팬들을 위해 노래해요. 그들의 음악은 마법 방패를 튼튼하게 지켜요. 방패는 악마를 막아 줘요.", "photo": P("photos/2026-12-07-en2.jpg", "A stage full of lights", "불빛으로 가득한 무대", )},
-  {"text": "A rival band of demons wants to steal their fans. The girls must be **brave**. In the end, they sing together, and the demons lose.", "ko": "악마 라이벌 그룹이 팬들을 빼앗으려 해요. 소녀들은 용감해야 해요. 마지막에 함께 노래하고, 악마들은 지고 말아요."}
+  {"text": "KPop Demon Hunters is a **movie** from 2025. It is about three girls. They are a K-pop **band**, and they are also **secret** demon **hunters**! The story happens in Seoul.", "ko": "케이팝 데몬 헌터스는 2025년 영화예요. 세 소녀의 이야기예요. 이 소녀들은 케이팝 그룹이면서 비밀 악마 사냥꾼이기도 해요! 이야기는 서울에서 펼쳐져요.", "photo": P("photos/2026-12-07-en.jpg", "Seoul at night, where the story happens", "이야기의 무대, 밤의 서울")},
+  {"text": "Rumi, Mira, and Zoey sing for their **fans**. Their music keeps a magic shield strong. The shield keeps the demons away.", "ko": "루미, 미라, 조이는 팬들을 위해 노래해요. 그들의 음악은 마법 방패를 튼튼하게 지켜요. 방패는 악마를 막아 줘요."},
+  {"text": "A rival band of demons wants to steal their fans. The girls must be **brave**. In the end, they sing together, and the demons lose.", "ko": "악마 라이벌 그룹이 팬들을 빼앗으려 해요. 소녀들은 용감해야 해요. 마지막에 함께 노래하고, 악마들은 지고 말아요.", "photo": P("photos/2026-12-07-en2.jpg", "A tiger — the movie has a funny tiger, too!", "영화에도 재미있는 호랑이가 나와요")}
  ],
  "pop_quiz": {"q": "The girls are a K-pop ___ and secret hunters.", "answer": "band"},
  "you_know": {"emoji": "🐯", "text": "The movie has a tiger and a magpie. In old Korean paintings, tigers and magpies are lucky animals!", "text_ko": "영화에는 호랑이와 까치가 나와요. 옛 우리나라 그림에서 호랑이와 까치는 복을 주는 동물이에요!"},
@@ -25,10 +25,10 @@ EN["2026-12-08"] = {
  "genre": "Fiction", "level": "Bricks 100", "theme": "Dreams", "title": "Mina's First Stage", "title_ko": "미나의 첫 무대",
  "lets_start": {"q": "Do you like to sing or dance?", "q_ko": "노래하거나 춤추는 것을 좋아하나요?", "options": ["Yes, I do!", "A little."]},
  "new_words": [{"word": "sing", "meaning": "노래하다", "emoji": "🎤"}, {"word": "practice", "meaning": "연습하다", "emoji": "🔁"}, {"word": "stage", "meaning": "무대", "emoji": "🎭"}, {"word": "nervous", "meaning": "떨리는", "emoji": "😬"}, {"word": "breathe", "meaning": "숨 쉬다", "emoji": "🌬️"}, {"word": "clap", "meaning": "박수 치다", "emoji": "👏"}],
- "hero": {"photo": P("photos/2026-12-08-en.jpg", "A stage with bright lights", "환하게 빛나는 무대"), "scene": {"bg": "stage", "items": [["🎤", 50, 60, 30]]}},
+ "hero": {"photo": P("photos/2026-12-08-en.jpg", "A K-pop style concert stage", "케이팝 스타일의 콘서트 무대"), "scene": {"bg": "stage", "items": [["🎤", 50, 60, 30]]}},
  "passage": [
   {"text": "Mina loves to **sing**. Every day, she **practices** in her room. \"One day, I will be on a big **stage**!\" she says.", "ko": "미나는 노래하기를 좋아해요. 매일 방에서 연습해요. \"언젠가 큰 무대에 설 거야!\" 미나가 말해요."},
-  {"text": "Today is the school show. Mina feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.", "ko": "오늘은 학교 공연이에요. 미나는 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.", "photo": P("photos/2026-12-08-en2.jpg", "A microphone on a stage", "무대 위의 마이크")},
+  {"text": "Today is the school show. Mina feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.", "ko": "오늘은 학교 공연이에요. 미나는 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.", "photo": P("photos/2026-12-08-en2.jpg", "aespa sings on a big stage", "큰 무대에서 노래하는 에스파")},
   {"text": "Mina walks on the stage and starts to sing. Her friends **clap** and cheer! Mina smiles. \"I did it!\"", "ko": "미나는 무대에 올라 노래를 시작해요. 친구들이 박수 치며 응원해요! 미나가 웃어요. \"해냈다!\""}
  ],
  "pop_quiz": {"q": "Mina ___ in her room every day.", "answer": "practices"},
@@ -45,10 +45,10 @@ EN["2026-12-09"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Toys", "title": "The Story of LEGO", "title_ko": "레고 이야기",
  "lets_start": {"q": "What do you like to build?", "q_ko": "무엇을 만들어 보는 것을 좋아하나요?", "options": ["a house", "a robot"]},
  "new_words": [{"word": "toy", "meaning": "장난감", "emoji": "🧸"}, {"word": "build", "meaning": "만들다, 짓다", "emoji": "🏗️"}, {"word": "brick", "meaning": "(레고) 블록, 벽돌", "emoji": "🧱"}, {"word": "carpenter", "meaning": "목수", "emoji": "🪚"}, {"word": "Denmark", "meaning": "덴마크", "emoji": "🇩🇰"}, {"word": "imagination", "meaning": "상상력", "emoji": "💭"}],
- "hero": {"photo": P("photos/2026-12-09-en.jpg", "Colorful LEGO bricks", "알록달록한 레고 블록"), "scene": {"bg": "house", "items": [["🧱", 50, 60, 30]]}},
+ "hero": {"photo": P("photos/2026-12-09-en.jpg", "A giraffe built from LEGO bricks", "레고 블록으로 만든 기린"), "scene": {"bg": "house", "items": [["🧱", 50, 60, 30]]}},
  "passage": [
   {"text": "LEGO **bricks** are small plastic **toys**. You can **build** a car, a castle, or even a spaceship with them!", "ko": "레고 블록은 작은 플라스틱 장난감이에요. 자동차, 성, 심지어 우주선도 만들 수 있어요!"},
-  {"text": "The LEGO company began in **Denmark** in 1932. A **carpenter** named Ole Kirk Kristiansen made wooden toys. Later, his company made plastic bricks.", "ko": "레고 회사는 1932년 덴마크에서 시작됐어요. 올레 키르크 크리스티안센이라는 목수가 나무 장난감을 만들었어요. 나중에 이 회사는 플라스틱 블록을 만들었어요.", "photo": P("photos/2026-12-09-en2.jpg", "Building with bricks", "블록으로 만들기")},
+  {"text": "The LEGO company began in **Denmark** in 1932. A **carpenter** named Ole Kirk Kristiansen made wooden toys. Later, his company made plastic bricks.", "ko": "레고 회사는 1932년 덴마크에서 시작됐어요. 올레 키르크 크리스티안센이라는 목수가 나무 장난감을 만들었어요. 나중에 이 회사는 플라스틱 블록을 만들었어요.", "photo": P("photos/2026-12-09-en2.jpg", "A LEGO brick with bumps on top", "위에 동그란 돌기가 있는 레고 블록")},
   {"text": "The name LEGO comes from two Danish words: \"leg godt.\" They mean \"play well.\" So use your **imagination** and play well!", "ko": "레고라는 이름은 덴마크 말 두 낱말 \"leg godt\"에서 왔어요. '잘 놀아라'라는 뜻이에요. 그러니 상상력을 쓰며 잘 놀아요!"}
  ],
  "pop_quiz": {"q": "LEGO began in ___ in 1932.", "answer": "Denmark"},
@@ -65,7 +65,7 @@ EN["2026-12-10"] = {
  "genre": "Fiction", "level": "Bricks 100", "theme": "Adventure", "title": "Kai the Little Ninja", "title_ko": "꼬마 닌자 카이",
  "lets_start": {"q": "Can you walk without any sound?", "q_ko": "소리 없이 걸을 수 있나요?", "options": ["Yes, I can!", "I will try!"]},
  "new_words": [{"word": "ninja", "meaning": "닌자", "emoji": "🥷"}, {"word": "balance", "meaning": "균형을 잡다", "emoji": "⚖️"}, {"word": "quiet", "meaning": "조용한", "emoji": "🤫"}, {"word": "sneak", "meaning": "살금살금 가다", "emoji": "👣"}, {"word": "cookie", "meaning": "쿠키", "emoji": "🍪"}, {"word": "whisper", "meaning": "속삭이다", "emoji": "🗣️"}],
- "hero": {"photo": P("photos/2026-12-10-en.jpg", "A ninja house in Japan", "일본의 닌자 집"), "scene": {"bg": "night", "items": [["🥷", 50, 60, 30]]}},
+ "hero": {"photo": P("photos/2026-12-10-en.jpg", "Ninja clothes at a museum in Japan", "일본 박물관에 전시된 닌자 옷"), "scene": {"bg": "night", "items": [["🥷", 50, 60, 30]]}},
  "passage": [
   {"text": "Kai wants to be a **ninja**. Every day, he trains in the garden. First, he learns to **balance** on one foot.", "ko": "카이는 닌자가 되고 싶어요. 매일 마당에서 훈련해요. 먼저 한 발로 균형 잡는 법을 배워요."},
   {"text": "Next, he learns to be **quiet**. Step, step, step. No sound! Kai **sneaks** past his sleeping dog.", "ko": "다음에는 조용히 하는 법을 배워요. 사뿐, 사뿐, 사뿐. 소리가 안 나요! 카이는 자는 강아지 옆을 살금살금 지나가요.", "photo": P("photos/2026-12-10-en2.jpg", "Ninja tools called shuriken", "닌자가 쓰던 도구, 수리검")},
@@ -88,7 +88,7 @@ EN["2026-12-11"] = {
  "hero": {"photo": P("photos/2026-12-11-en.jpg", "A Christmas tree with gifts", "선물이 놓인 크리스마스 트리"), "scene": {"bg": "snow", "items": [["🎅", 50, 60, 30]]}},
  "passage": [
   {"text": "Santa Claus comes from a real man named Saint Nicholas. He lived a very long time ago in a place that is now **Turkey**.", "ko": "산타클로스는 성 니콜라스라는 실제 인물에게서 왔어요. 아주 오래전 지금의 튀르키예 땅에서 살았어요."},
-  {"text": "Nicholas was a **bishop**. He was very **kind**, and he loved to give **gifts** to children.", "ko": "니콜라스는 주교였어요. 아주 친절했고 어린이들에게 선물 주기를 좋아했어요.", "photo": P("photos/2026-12-11-en2.jpg", "An old picture of Saint Nicholas", "성 니콜라스를 그린 옛 그림")},
+  {"text": "Nicholas was a **bishop**. He was very **kind**, and he loved to give **gifts** to children.", "ko": "니콜라스는 주교였어요. 아주 친절했고 어린이들에게 선물 주기를 좋아했어요.", "photo": P("photos/2026-12-11-en2.jpg", "A stone statue of Saint Nicholas", "성 니콜라스 석상")},
   {"text": "The **Dutch** people called him \"Sinterklaas.\" Many years later, that name became \"Santa Claus.\" Now he brings gifts at **Christmas**!", "ko": "네덜란드 사람들은 그를 '신터클라스'라고 불렀어요. 오랜 시간이 지나 그 이름이 '산타클로스'가 되었어요. 이제 크리스마스에 선물을 가져다줘요!"}
  ],
  "pop_quiz": {"q": "Saint Nicholas was a kind ___.", "answer": "bishop"},

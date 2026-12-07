@@ -6,243 +6,128 @@
  "en": {
   "genre": "Fiction",
   "level": "Bricks 100",
-  "theme": "Winter Fun",
-  "title": "Snowman Sam",
-  "title_ko": "눈사람 샘",
+  "theme": "Adventure",
+  "title": "Kai the Little Ninja",
+  "title_ko": "꼬마 닌자 카이",
   "lets_start": {
-   "q": "Have you ever made a snowman?",
-   "q_ko": "눈사람을 만들어 본 적이 있나요?",
+   "q": "Can you walk without any sound?",
+   "q_ko": "소리 없이 걸을 수 있나요?",
    "options": [
-    "Yes, I have!",
-    "Not yet."
+    "Yes, I can!",
+    "I will try!"
    ]
   },
   "new_words": [
    {
-    "word": "roll",
-    "meaning": "굴리다",
-    "emoji": "⚪"
+    "word": "ninja",
+    "meaning": "닌자",
+    "emoji": "🥷"
    },
    {
-    "word": "snowman",
-    "meaning": "눈사람",
-    "emoji": "⛄"
+    "word": "balance",
+    "meaning": "균형을 잡다",
+    "emoji": "⚖️"
    },
    {
-    "word": "carrot",
-    "meaning": "당근",
-    "emoji": "🥕"
+    "word": "quiet",
+    "meaning": "조용한",
+    "emoji": "🤫"
    },
    {
-    "word": "scarf",
-    "meaning": "목도리",
-    "emoji": "🧣"
+    "word": "sneak",
+    "meaning": "살금살금 가다",
+    "emoji": "👣"
    },
    {
-    "word": "sunny",
-    "meaning": "햇볕이 쨍쨍한",
-    "emoji": "☀️"
+    "word": "cookie",
+    "meaning": "쿠키",
+    "emoji": "🍪"
    },
    {
-    "word": "melt",
-    "meaning": "녹다",
-    "emoji": "💧"
+    "word": "whisper",
+    "meaning": "속삭이다",
+    "emoji": "🗣️"
    }
   ],
   "hero": {
+   "photo": {
+    "src": "photos/2026-12-10-en.jpg",
+    "caption": "Ninja clothes at a museum in Japan",
+    "caption_ko": "일본 박물관에 전시된 닌자 옷"
+   },
    "scene": {
-    "bg": "snow",
+    "bg": "night",
     "items": [
      [
-      "⛄",
-      44,
+      "🥷",
+      50,
       60,
-      36
-     ],
-     [
-      "🧒",
-      18,
-      72,
-      20
-     ],
-     [
-      "👧",
-      82,
-      72,
-      20,
-      true
-     ],
-     [
-      "❄️",
-      26,
-      20,
-      9
-     ],
-     [
-      "❄️",
-      70,
-      14,
-      8
+      30
      ]
     ]
    }
   },
   "passage": [
    {
-    "text": "Mia and Leo **roll** big balls of snow. They make a **snowman**. He has a **carrot** nose and a red **scarf**. \"Hello, Sam!\" they say.",
-    "ko": "미아와 레오는 커다란 눈덩이를 굴려요. 눈사람을 만들어요. 눈사람은 당근 코와 빨간 목도리가 있어요. \"안녕, 샘!\" 둘이 말해요.",
-    "scene": {
-     "bg": "snow",
-     "items": [
-      [
-       "⚪",
-       24,
-       76,
-       16
-      ],
-      [
-       "⚪",
-       46,
-       70,
-       20
-      ],
-      [
-       "⛄",
-       74,
-       58,
-       30
-      ],
-      [
-       "🥕",
-       80,
-       52,
-       8
-      ]
-     ]
+    "text": "Kai wants to be a **ninja**. Every day, he trains in the garden. First, he learns to **balance** on one foot.",
+    "ko": "카이는 닌자가 되고 싶어요. 매일 마당에서 훈련해요. 먼저 한 발로 균형 잡는 법을 배워요."
+   },
+   {
+    "text": "Next, he learns to be **quiet**. Step, step, step. No sound! Kai **sneaks** past his sleeping dog.",
+    "ko": "다음에는 조용히 하는 법을 배워요. 사뿐, 사뿐, 사뿐. 소리가 안 나요! 카이는 자는 강아지 옆을 살금살금 지나가요.",
+    "photo": {
+     "src": "photos/2026-12-10-en2.jpg",
+     "caption": "Ninja tools called shuriken",
+     "caption_ko": "닌자가 쓰던 도구, 수리검"
     }
    },
    {
-    "text": "The next day is **sunny**. Drip, drip! Sam starts to **melt**. Mia is sad. \"Where is Sam?\"",
-    "ko": "다음 날은 햇볕이 쨍쨍해요. 뚝뚝! 샘이 녹기 시작해요. 미아는 슬퍼요. \"샘이 어디 갔지?\"",
-    "scene": {
-     "bg": "day",
-     "items": [
-      [
-       "⛄",
-       40,
-       66,
-       24
-      ],
-      [
-       "💧",
-       66,
-       78,
-       10
-      ],
-      [
-       "💧",
-       76,
-       84,
-       8
-      ],
-      [
-       "☀️",
-       84,
-       16,
-       14
-      ],
-      [
-       "😢",
-       40,
-       38,
-       9
-      ]
-     ]
-    }
-   },
-   {
-    "text": "That night, soft snow falls again. In the morning, Mia and Leo smile. \"Let's make a new Sam!\" they say.",
-    "ko": "그날 밤 부드러운 눈이 다시 내려요. 아침에 미아와 레오가 웃어요. \"새로운 샘을 만들자!\" 둘이 말해요.",
-    "scene": {
-     "bg": "snow",
-     "items": [
-      [
-       "⛄",
-       56,
-       62,
-       28
-      ],
-      [
-       "🧒",
-       22,
-       72,
-       18
-      ],
-      [
-       "👧",
-       82,
-       74,
-       18,
-       true
-      ],
-      [
-       "❄️",
-       40,
-       20,
-       9
-      ],
-      [
-       "😊",
-       56,
-       34,
-       9
-      ]
-     ]
-    }
+    "text": "At night, Kai tiptoes to the kitchen. He finds one **cookie**. Crunch! \"Who is there?\" asks Mom. \"Just a ninja,\" Kai **whispers**.",
+    "ko": "밤이 되자 카이는 까치발로 부엌에 가요. 쿠키 하나를 찾았어요. 오독! \"거기 누구니?\" 엄마가 물어요. \"그냥 닌자예요.\" 카이가 속삭여요."
    }
   ],
   "pop_quiz": {
-   "q": "Sam has a ___ nose.",
-   "answer": "carrot"
+   "q": "Kai learns to ___ on one foot.",
+   "answer": "balance"
   },
   "you_know": {
-   "emoji": "⛄",
-   "text": "A snowman melts faster in warm sunshine, because ice turns back into water when it gets warm.",
-   "text_ko": "따뜻한 햇볕을 받으면 눈사람이 더 빨리 녹아요. 얼음은 따뜻해지면 다시 물로 변하거든요."
+   "emoji": "🏯",
+   "text": "Real ninjas lived in Japan long ago. Many were spies who moved quietly and watched carefully.",
+   "text_ko": "진짜 닌자는 아주 오래전 일본에 살았어요. 조용히 움직이며 살펴보는 정탐꾼이 많았어요."
   },
   "main_idea": {
    "q": "This story is about ___.",
    "options": [
-    "Mia and Leo making a snowman and a new one",
-    "Mia and Leo swimming in the sea"
+    "a boy who trains to be a ninja",
+    "a boy who flies to the moon"
    ],
    "answer": 0
   },
   "check": [
    {
-    "q": "What does Sam wear?",
+    "q": "What does Kai learn first?",
     "options": [
      [
-      "🧣",
-      "a red scarf"
+      "⚖️",
+      "to balance on one foot"
      ],
      [
-      "🧢",
-      "a baseball cap"
+      "🏊",
+      "to swim"
      ]
     ],
     "answer": 0
    },
    {
-    "q": "What happens on the sunny day?",
+    "q": "What does Kai find in the kitchen?",
     "options": [
      [
-      "💧",
-      "Sam melts."
+      "🍪",
+      "a cookie"
      ],
      [
-      "❄️",
-      "Sam grows."
+      "🐍",
+      "a snake"
      ]
     ],
     "answer": 0
@@ -250,58 +135,58 @@
   ],
   "choose": [
    {
-    "q": "Mia and Leo ___ big balls of snow.",
+    "q": "Kai sneaks past his sleeping ___.",
     "choices": [
-     "roll",
-     "eat",
-     "paint"
+     "dog",
+     "teacher",
+     "robot"
     ],
     "answer": 0
    },
    {
-    "q": "How does Mia feel when Sam melts?",
+    "q": "Kai tries to be very ___.",
     "choices": [
-     "sad",
-     "angry",
-     "sleepy"
+     "quiet",
+     "loud",
+     "slow"
     ],
     "answer": 0
    },
    {
-    "q": "At the end, they want to ___.",
+    "q": "At the end, Kai says he is just a ___.",
     "choices": [
-     "make a new Sam",
-     "go to school",
-     "sleep"
+     "ninja",
+     "cat",
+     "ghost"
     ],
     "answer": 0
    }
   ],
   "word_zone": [
    {
-    "emoji": "🍦",
-    "sentence": "My ice cream will ___ in the sun.",
+    "emoji": "🤫",
+    "sentence": "Please be ___ in the library.",
     "options": [
-     "melt",
-     "roll"
+     "quiet",
+     "whisper"
     ],
     "answer": 0
    },
    {
-    "emoji": "🥕",
-    "sentence": "A rabbit likes to eat a ___.",
+    "emoji": "👣",
+    "sentence": "The cat will ___ up to the bird.",
     "options": [
-     "carrot",
-     "scarf"
+     "sneak",
+     "balance"
     ],
     "answer": 0
    },
    {
-    "emoji": "🌞",
-    "sentence": "Today is hot and ___.",
+    "emoji": "🍪",
+    "sentence": "I ate a chocolate ___.",
     "options": [
-     "sunny",
-     "snowman"
+     "cookie",
+     "ninja"
     ],
     "answer": 0
    }
@@ -314,9 +199,9 @@
     "End"
    ],
    "choices": [
-    "Mia and Leo make Sam the snowman.",
-    "The sun comes out and Sam melts.",
-    "It snows again and they make a new Sam."
+    "Kai trains to balance.",
+    "Kai learns to sneak quietly.",
+    "Kai finds a cookie at night."
    ],
    "answers": [
     0,
@@ -325,203 +210,125 @@
    ]
   },
   "talk": {
-   "q": "What would you give your snowman?",
-   "q_ko": "내 눈사람에게 무엇을 달아 주고 싶나요?",
-   "frame": "My snowman would have ___."
+   "q": "What secret mission would you like to do?",
+   "q_ko": "어떤 비밀 임무를 하고 싶나요?",
+   "frame": "My secret mission is to ___."
   },
-  "sources": "창작 이야기"
+  "sources": "창작 이야기 (닌자 이야기는 Wikipedia 'Ninja' 항목을 확인해 씀)"
  },
  "ko": {
   "genre": "이야기",
   "level": "초1~2",
   "theme": "옛이야기",
-  "title": "개미와 베짱이",
+  "title": "도깨비 방망이",
   "lets_start": {
-   "q": "여름에 열심히 일하면 겨울에는 어떻게 될까요?",
+   "q": "'뚝딱!' 하면 무엇이든 나오는 방망이가 있다면?",
    "options": [
-    "편하게 지내요",
-    "배가 고파요"
+    "맛있는 음식",
+    "장난감"
    ]
   },
   "new_words": [
    {
-    "word": "베짱이",
-    "meaning": "노래하듯 우는 풀벌레",
-    "emoji": "🦗"
+    "word": "도깨비",
+    "meaning": "옛이야기에 나오는 신기한 존재",
+    "emoji": "👹"
    },
    {
-    "word": "개미",
-    "meaning": "작고 부지런한 곤충",
-    "emoji": "🐜"
+    "word": "방망이",
+    "meaning": "손으로 쥐는 긴 막대",
+    "emoji": "🏏"
    },
    {
-    "word": "양식",
-    "meaning": "먹을거리",
-    "emoji": "🌾"
+    "word": "나무꾼",
+    "meaning": "산에서 나무를 하는 사람",
+    "emoji": "🪓"
    },
    {
-    "word": "부지런히",
-    "meaning": "게으르지 않고 열심히",
-    "emoji": "💪"
+    "word": "뚝딱",
+    "meaning": "일을 빨리 해내는 모양",
+    "emoji": "✨"
    },
    {
-    "word": "후회",
-    "meaning": "지난 일을 안타까워하는 마음",
-    "emoji": "😢"
+    "word": "이웃",
+    "meaning": "가까이 사는 사람",
+    "emoji": "🏘️"
    },
    {
-    "word": "나누다",
-    "meaning": "함께 가지다",
-    "emoji": "🤝"
+    "word": "욕심",
+    "meaning": "지나치게 가지려는 마음",
+    "emoji": "😈"
    }
   ],
   "hero": {
+   "photo": {
+    "src": "photos/2026-12-10-ko2.jpg",
+    "caption_ko": "우리나라 옛 초가집"
+   },
    "scene": {
-    "bg": "field",
+    "bg": "night",
     "items": [
      [
-      "🐜",
-      30,
-      66,
-      20
-     ],
-     [
-      "🦗",
-      68,
-      62,
-      22
-     ],
-     [
-      "🌾",
+      "👹",
       50,
-      76,
-      16
-     ],
-     [
-      "🎵",
-      76,
-      36,
-      10
-     ],
-     [
-      "☀️",
-      84,
-      16,
-      12
+      60,
+      30
      ]
     ]
    }
   },
   "passage": [
    {
-    "text": "여름날, **개미**들은 **부지런히** 일했어요. 더워도 쉬지 않고 **양식**을 날랐어요. 그런데 **베짱이**는 노래만 불렀어요. \"놀자, 놀자!\""
+    "text": "옛날에 마음씨 착한 **나무꾼**이 산에서 **도깨비**들을 만났어요. 도깨비들은 **방망이**를 흔들며 \"**뚝딱!**\" 하고 외치고 있었어요. 그러자 맛있는 음식이 나왔어요."
    },
    {
-    "text": "겨울이 왔어요. 눈이 펑펑 내렸어요. 베짱이는 먹을 것이 없어서 배가 고팠어요. 베짱이는 자기가 한 일을 **후회**했어요.",
-    "scene": {
-     "bg": "snow",
-     "items": [
-      [
-       "🦗",
-       50,
-       66,
-       22
-      ],
-      [
-       "😢",
-       50,
-       40,
-       10
-      ],
-      [
-       "❄️",
-       20,
-       22,
-       10
-      ],
-      [
-       "❄️",
-       80,
-       26,
-       9
-      ]
-     ]
-    }
+    "text": "도깨비들은 나무꾼이 마음에 들어 방망이를 선물했어요. 나무꾼은 집에 와서 \"뚝딱!\" 하고 외쳤어요. 음식이 가득 나왔고, 나무꾼은 **이웃**과 나누어 먹었어요."
    },
    {
-    "text": "베짱이가 개미의 집을 찾아갔어요. 개미는 문을 열고 말했어요. \"어서 와! 우리 양식을 **나누자**.\" 베짱이는 따뜻한 방에서 신나게 노래를 불렀어요.",
-    "scene": {
-     "bg": "house",
-     "items": [
-      [
-       "🐜",
-       30,
-       66,
-       18
-      ],
-      [
-       "🦗",
-       62,
-       66,
-       20
-      ],
-      [
-       "🎵",
-       72,
-       36,
-       10
-      ],
-      [
-       "🍲",
-       48,
-       80,
-       10
-      ]
-     ]
-    }
+    "text": "그 소문을 들은 **욕심**쟁이가 방망이를 훔치러 갔어요. 하지만 도깨비에게 들켜 혼쭐이 났어요. 나눌 줄 아는 사람에게 복이 와요."
    }
   ],
   "pop_quiz": {
-   "q": "여름에 개미는 ___ 일했어요.",
-   "answer": "부지런히"
+   "q": "도깨비가 방망이를 흔들며 ___ 하고 외쳤어요.",
+   "answer": "뚝딱"
   },
   "you_know": {
-   "emoji": "📖",
-   "text": "이 이야기는 아주 오래전 그리스의 이솝 할아버지가 지은 이야기로 전해져요."
+   "emoji": "🏠",
+   "text": "옛 기와에는 나쁜 기운을 막으려고 도깨비 얼굴을 새긴 것이 있어요."
   },
   "main_idea": {
    "q": "이 이야기에서 알 수 있는 것은?",
    "options": [
-    "미리 준비하고 서로 나누면 좋아요",
-    "노래는 하면 안 돼요"
+    "나누는 마음이 복을 불러요",
+    "도깨비는 무서운 동물이에요"
    ],
    "answer": 0
   },
   "check": [
    {
-    "q": "여름에 베짱이는 무엇을 했나요?",
+    "q": "도깨비가 나무꾼에게 준 것은 무엇인가요?",
     "options": [
      [
-      "🎵",
-      "노래만 불렀어요"
+      "🏏",
+      "방망이"
      ],
      [
-      "🌾",
-      "양식을 날랐어요"
+      "📚",
+      "책"
      ]
     ],
     "answer": 0
    },
    {
-    "q": "겨울에 개미는 베짱이에게 어떻게 했나요?",
+    "q": "나무꾼은 음식을 어떻게 했나요?",
     "options": [
      [
       "🤝",
-      "양식을 나누었어요"
+      "이웃과 나누어 먹었어요"
      ],
      [
       "🚪",
-      "문을 닫았어요"
+      "혼자 숨어서 먹었어요"
      ]
     ],
     "answer": 0
@@ -529,58 +336,58 @@
   ],
   "choose": [
    {
-    "q": "겨울에 베짱이는 왜 배가 고팠나요?",
+    "q": "방망이를 흔들며 외치는 말은?",
     "choices": [
-     "먹을 것이 없어서",
-     "너무 많이 먹어서",
-     "아파서"
+     "뚝딱!",
+     "야호!",
+     "쿨쿨!"
     ],
     "answer": 0
    },
    {
-    "q": "베짱이는 어떤 마음이 들었나요?",
+    "q": "욕심쟁이는 방망이를 어떻게 하려고 했나요?",
     "choices": [
-     "후회",
-     "자랑",
-     "화남"
+     "훔치려고 했어요",
+     "선물했어요",
+     "버렸어요"
     ],
     "answer": 0
    },
    {
-    "q": "이야기의 끝에서 베짱이는 무엇을 했나요?",
+    "q": "이야기의 끝에서 복이 오는 사람은?",
     "choices": [
-     "따뜻한 방에서 노래를 불렀어요",
-     "멀리 떠났어요",
-     "잠만 잤어요"
+     "나눌 줄 아는 사람",
+     "욕심 많은 사람",
+     "잠꾸러기"
     ],
     "answer": 0
    }
   ],
   "word_zone": [
    {
-    "emoji": "🐜",
-    "sentence": "___는 작지만 힘이 세요.",
+    "emoji": "🪓",
+    "sentence": "___이 산에서 나무를 했어요.",
     "options": [
-     "개미",
-     "양식"
+     "나무꾼",
+     "방망이"
     ],
     "answer": 0
    },
    {
-    "emoji": "🌾",
-    "sentence": "겨울에 먹을 ___을 모아 두었어요.",
+    "emoji": "🏘️",
+    "sentence": "맛있는 떡을 ___에게 나누어 주었어요.",
     "options": [
-     "양식",
-     "후회"
+     "이웃",
+     "욕심"
     ],
     "answer": 0
    },
    {
-    "emoji": "🍪",
-    "sentence": "과자를 친구와 ___기로 했어요.",
+    "emoji": "😈",
+    "sentence": "___을 부리면 친구가 속상해해요.",
     "options": [
-     "나누",
-     "부지런히"
+     "욕심",
+     "도깨비"
     ],
     "answer": 0
    }
@@ -593,9 +400,9 @@
     "끝"
    ],
    "choices": [
-    "개미는 일하고 베짱이는 노래만 불러요",
-    "겨울이 오자 베짱이는 배가 고파요",
-    "개미가 양식을 나눠 주어요"
+    "나무꾼이 도깨비를 만나요",
+    "방망이로 음식을 이웃과 나눠요",
+    "욕심쟁이는 혼쭐이 나요"
    ],
    "answers": [
     0,
@@ -604,18 +411,18 @@
    ]
   },
   "talk": {
-   "q": "내가 개미라면 베짱이에게 뭐라고 말할까요?",
-   "frame": "베짱이야, ___."
+   "q": "내가 방망이로 '뚝딱!' 만들고 싶은 것은?",
+   "frame": "나는 '뚝딱!' 하고 ___을/를 만들고 싶어요."
   },
   "dictation": [
-   "개미",
-   "베짱이",
-   "양식",
-   "겨울",
-   "나누다"
+   "도깨비",
+   "방망이",
+   "나무꾼",
+   "이웃",
+   "욕심"
   ],
-  "copy": "개미는 양식을 나누었어요.",
-  "sources": "이솝 우화(공유 저작물)를 초1 눈높이로 새로 씀"
+  "copy": "도깨비가 뚝딱 외쳤어요.",
+  "sources": "우리나라 전래동화(공유 저작물)를 초1 눈높이로 새로 씀"
  },
  "write": {
   "ref_ko": "전도서 3장 1절",

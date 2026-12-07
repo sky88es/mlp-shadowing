@@ -6,212 +6,128 @@
  "en": {
   "genre": "Fiction",
   "level": "Bricks 100",
-  "theme": "Animals",
-  "title": "The Sleepy Bear",
-  "title_ko": "졸린 곰",
+  "theme": "Dreams",
+  "title": "Mina's First Stage",
+  "title_ko": "미나의 첫 무대",
   "lets_start": {
-   "q": "Do you get sleepy in winter?",
-   "q_ko": "겨울에 졸릴 때가 있나요?",
+   "q": "Do you like to sing or dance?",
+   "q_ko": "노래하거나 춤추는 것을 좋아하나요?",
    "options": [
     "Yes, I do!",
-    "No, I don't."
+    "A little."
    ]
   },
   "new_words": [
    {
-    "word": "sleepy",
-    "meaning": "졸린",
-    "emoji": "😴"
+    "word": "sing",
+    "meaning": "노래하다",
+    "emoji": "🎤"
    },
    {
-    "word": "berries",
-    "meaning": "산딸기류 열매",
-    "emoji": "🫐"
+    "word": "practice",
+    "meaning": "연습하다",
+    "emoji": "🔁"
    },
    {
-    "word": "fat",
-    "meaning": "통통한, 살찐",
-    "emoji": "🐻"
+    "word": "stage",
+    "meaning": "무대",
+    "emoji": "🎭"
    },
    {
-    "word": "den",
-    "meaning": "굴, 보금자리",
-    "emoji": "🕳️"
+    "word": "nervous",
+    "meaning": "떨리는",
+    "emoji": "😬"
    },
    {
-    "word": "yawn",
-    "meaning": "하품하다",
-    "emoji": "🥱"
+    "word": "breathe",
+    "meaning": "숨 쉬다",
+    "emoji": "🌬️"
    },
    {
-    "word": "spring",
-    "meaning": "봄",
-    "emoji": "🌸"
+    "word": "clap",
+    "meaning": "박수 치다",
+    "emoji": "👏"
    }
   ],
   "hero": {
+   "photo": {
+    "src": "photos/2026-12-08-en.jpg",
+    "caption": "A K-pop style concert stage",
+    "caption_ko": "케이팝 스타일의 콘서트 무대"
+   },
    "scene": {
-    "bg": "autumn",
+    "bg": "stage",
     "items": [
      [
-      "🐻",
-      38,
-      62,
-      32
-     ],
-     [
-      "🫐",
-      72,
-      74,
-      14
-     ],
-     [
-      "🐟",
-      84,
-      54,
-      10
-     ],
-     [
-      "🍂",
-      20,
-      20,
-      10
-     ],
-     [
-      "🍁",
-      82,
-      20,
-      10
+      "🎤",
+      50,
+      60,
+      30
      ]
     ]
    }
   },
   "passage": [
    {
-    "text": "Bruno the bear is very **sleepy**. It is fall, so he eats and eats. **Berries**, fish, and more berries! He gets big and **fat**.",
-    "ko": "곰 브루노는 아주 졸려요. 가을이라서 먹고 또 먹어요. 열매, 물고기, 또 열매! 브루노는 커지고 통통해져요."
+    "text": "Mina loves to **sing**. Every day, she **practices** in her room. \"One day, I will be on a big **stage**!\" she says.",
+    "ko": "미나는 노래하기를 좋아해요. 매일 방에서 연습해요. \"언젠가 큰 무대에 설 거야!\" 미나가 말해요."
    },
    {
-    "text": "Snow begins to fall. Bruno finds a warm **den**. He closes his eyes. \"Good night,\" he says with a big **yawn**.",
-    "ko": "눈이 내리기 시작해요. 브루노는 따뜻한 굴을 찾아요. 눈을 감아요. \"잘 자.\" 브루노가 커다란 하품과 함께 말해요.",
-    "scene": {
-     "bg": "snow",
-     "items": [
-      [
-       "🕳️",
-       50,
-       64,
-       30
-      ],
-      [
-       "🐻",
-       50,
-       66,
-       22
-      ],
-      [
-       "🥱",
-       66,
-       40,
-       10
-      ],
-      [
-       "❄️",
-       20,
-       20,
-       9
-      ],
-      [
-       "❄️",
-       80,
-       24,
-       9
-      ]
-     ]
+    "text": "Today is the school show. Mina feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.",
+    "ko": "오늘은 학교 공연이에요. 미나는 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.",
+    "photo": {
+     "src": "photos/2026-12-08-en2.jpg",
+     "caption": "aespa sings on a big stage",
+     "caption_ko": "큰 무대에서 노래하는 에스파"
     }
    },
    {
-    "text": "Months go by. One day, the sun is bright. It is **spring**! Bruno wakes up and stretches. \"I'm hungry!\" he says.",
-    "ko": "몇 달이 지나요. 어느 날 해가 환하게 떠요. 봄이에요! 브루노가 깨어나 기지개를 켜요. \"배고파!\" 브루노가 말해요.",
-    "scene": {
-     "bg": "day",
-     "items": [
-      [
-       "🐻",
-       40,
-       62,
-       30
-      ],
-      [
-       "🌸",
-       16,
-       70,
-       14
-      ],
-      [
-       "🌷",
-       70,
-       74,
-       14
-      ],
-      [
-       "☀️",
-       84,
-       16,
-       12
-      ],
-      [
-       "🍽️",
-       82,
-       52,
-       9
-      ]
-     ]
-    }
+    "text": "Mina walks on the stage and starts to sing. Her friends **clap** and cheer! Mina smiles. \"I did it!\"",
+    "ko": "미나는 무대에 올라 노래를 시작해요. 친구들이 박수 치며 응원해요! 미나가 웃어요. \"해냈다!\""
    }
   ],
   "pop_quiz": {
-   "q": "Bruno finds a warm ___.",
-   "answer": "den"
+   "q": "Mina ___ in her room every day.",
+   "answer": "practices"
   },
   "you_know": {
-   "emoji": "💓",
-   "text": "In winter, a bear's heart beats much more slowly. It lives on the fat stored in its body.",
-   "text_ko": "겨울에 곰의 심장은 훨씬 천천히 뛰어요. 몸에 쌓아 둔 지방으로 살아가요."
+   "emoji": "💪",
+   "text": "Even famous singers feel nervous. Practice and deep breaths help them feel brave.",
+   "text_ko": "유명한 가수도 떨려요. 연습과 심호흡이 용기를 줘요."
   },
   "main_idea": {
    "q": "This story is about ___.",
    "options": [
-    "Bruno eating, sleeping in a den, and waking in spring",
-    "Bruno flying to a warm place"
+    "Mina practicing and singing on stage",
+    "Mina cooking dinner"
    ],
    "answer": 0
   },
   "check": [
    {
-    "q": "What does Bruno eat in fall?",
+    "q": "How does Mina feel before the show?",
     "options": [
      [
-      "🫐",
-      "berries and fish"
+      "😬",
+      "nervous"
      ],
      [
-      "🍕",
-      "pizza"
+      "😴",
+      "sleepy"
      ]
     ],
     "answer": 0
    },
    {
-    "q": "Where does Bruno sleep?",
+    "q": "What do her friends do?",
     "options": [
      [
-      "🕳️",
-      "in a warm den"
+      "👏",
+      "They clap and cheer."
      ],
      [
-      "🌳",
-      "on top of a tree"
+      "🏃",
+      "They run away."
      ]
     ],
     "answer": 0
@@ -219,58 +135,58 @@
   ],
   "choose": [
    {
-    "q": "Bruno is very ___ in fall.",
+    "q": "Mina ___ in her room every day.",
     "choices": [
-     "sleepy",
-     "tiny",
-     "angry"
+     "practices",
+     "sleeps",
+     "cooks"
     ],
     "answer": 0
    },
    {
-    "q": "Bruno wakes up in ___.",
+    "q": "Before singing, Mina ___ in and out.",
     "choices": [
-     "spring",
-     "fall",
-     "the night"
+     "breathes",
+     "jumps",
+     "paints"
     ],
     "answer": 0
    },
    {
-    "q": "At the end, Bruno says, \"I'm ___!\"",
+    "q": "At the end, Mina says, \"I ___ it!\"",
     "choices": [
-     "hungry",
-     "cold",
-     "lost"
+     "did",
+     "lost",
+     "broke"
     ],
     "answer": 0
    }
   ],
   "word_zone": [
    {
-    "emoji": "🥱",
-    "sentence": "I ___ when I am tired.",
+    "emoji": "🎭",
+    "sentence": "The singer walked on the ___.",
     "options": [
-     "yawn",
-     "den"
+     "stage",
+     "breathe"
     ],
     "answer": 0
    },
    {
-    "emoji": "🌷",
-    "sentence": "Flowers bloom in ___.",
+    "emoji": "😬",
+    "sentence": "I feel ___ before a test.",
     "options": [
-     "spring",
-     "berries"
+     "nervous",
+     "clap"
     ],
     "answer": 0
    },
    {
-    "emoji": "🦊",
-    "sentence": "A fox sleeps in its ___.",
+    "emoji": "👏",
+    "sentence": "We ___ when the show ends.",
     "options": [
-     "den",
-     "yawn"
+     "clap",
+     "sing"
     ],
     "answer": 0
    }
@@ -283,9 +199,9 @@
     "End"
    ],
    "choices": [
-    "Bruno eats lots of berries and fish.",
-    "Bruno finds a den and sleeps.",
-    "Bruno wakes up in spring, hungry."
+    "Mina practices singing every day.",
+    "Mina feels nervous before the show.",
+    "Mina sings and her friends clap."
    ],
    "answers": [
     0,
@@ -294,174 +210,125 @@
    ]
   },
   "talk": {
-   "q": "What would you eat before a long sleep?",
-   "q_ko": "긴 잠을 자기 전에 무엇을 먹고 싶나요?",
-   "frame": "I would eat ___."
+   "q": "What do you want to do on a big stage?",
+   "q_ko": "큰 무대에서 무엇을 하고 싶나요?",
+   "frame": "On a big stage, I want to ___."
   },
-  "sources": "창작 이야기 (곰의 겨울나기는 PBS NOVA, Sierra Club 자료 참고)"
+  "sources": "창작 이야기"
  },
  "ko": {
-  "genre": "동시",
+  "genre": "서평",
   "level": "초1~2",
-  "theme": "겨울잠 동시",
-  "title": "쿨쿨 겨울잠",
+  "theme": "재미있는 책",
+  "title": "『만복이네 떡집』을 읽고",
   "lets_start": {
-   "q": "겨울잠 자는 동물을 알고 있나요?",
+   "q": "말이 예쁘게 나오는 떡이 있다면 먹어 볼래요?",
    "options": [
-    "곰, 개구리",
-    "참새"
+    "먹어 볼래요",
+    "싫어요"
    ]
   },
   "new_words": [
    {
-    "word": "쿨쿨",
-    "meaning": "깊이 자는 소리를 흉내 낸 말",
-    "emoji": "💤"
+    "word": "서평",
+    "meaning": "책을 읽고 쓴 글",
+    "emoji": "📚"
    },
    {
-    "word": "포근포근",
-    "meaning": "부드럽고 따뜻한 모양",
-    "emoji": "🧸"
+    "word": "지은이",
+    "meaning": "책을 쓴 사람",
+    "emoji": "✍️"
    },
    {
-    "word": "새근새근",
-    "meaning": "고르게 숨 쉬며 자는 소리",
-    "emoji": "😴"
+    "word": "떡집",
+    "meaning": "떡을 만들어 파는 가게",
+    "emoji": "🍡"
    },
    {
-    "word": "기지개",
-    "meaning": "자고 일어나 팔다리를 쭉 펴는 것",
-    "emoji": "🙆"
+    "word": "신기한",
+    "meaning": "이상하고 놀라운",
+    "emoji": "✨"
    },
    {
-    "word": "봄",
-    "meaning": "겨울 다음 계절",
-    "emoji": "🌸"
+    "word": "달라지다",
+    "meaning": "전과 다르게 되다",
+    "emoji": "🦋"
    },
    {
-    "word": "깨다",
-    "meaning": "잠에서 벗어나다",
-    "emoji": "⏰"
+    "word": "느낀 점",
+    "meaning": "읽고 난 뒤의 생각",
+    "emoji": "💭"
    }
   ],
   "hero": {
+   "photo": {
+    "src": "photos/2026-12-08-ko2.jpg",
+    "caption_ko": "고소한 콩고물을 묻힌 인절미"
+   },
    "scene": {
-    "bg": "night",
+    "bg": "kitchen",
     "items": [
      [
-      "🐻",
-      40,
+      "🍡",
+      50,
       60,
       30
-     ],
-     [
-      "💤",
-      62,
-      34,
-      14
-     ],
-     [
-      "🐸",
-      76,
-      76,
-      12
-     ],
-     [
-      "⭐",
-      20,
-      20,
-      9
-     ],
-     [
-      "❄️",
-      84,
-      24,
-      9
      ]
     ]
    }
   },
   "passage": [
    {
-    "text": "눈이 **포근포근** 내리는 밤\n곰 아저씨는 **쿨쿨**\n굴속에서 **새근새근**"
+    "text": "『만복이네 떡집』은 김리리 선생님이 쓰고 이승현 선생님이 그린 책이에요. 책을 쓴 사람을 **지은이**라고 해요."
    },
    {
-    "text": "개구리도 쿨쿨\n다람쥐도 쿨쿨\n모두 모두 꿈나라",
-    "scene": {
-     "bg": "night",
-     "items": [
-      [
-       "🐸",
-       24,
-       70,
-       16
-      ],
-      [
-       "🐿️",
-       50,
-       70,
-       16
-      ],
-      [
-       "🦇",
-       76,
-       40,
-       16
-      ],
-      [
-       "💤",
-       50,
-       30,
-       12
-      ]
-     ]
-    }
+    "text": "주인공 만복이는 자기도 모르게 나쁜 말을 툭툭 해요. 그러다 **신기한** **떡집**을 만나요. 마법 같은 떡을 하나씩 먹으며 만복이는 조금씩 **달라져요**."
    },
    {
-    "text": "**봄**이 오면 눈을 뜨고\n**기지개** 쭈욱 켜며\n\"안녕, 봄!\" 인사해요"
+    "text": "저는 이 책을 읽고 말을 예쁘게 해야겠다고 생각했어요. 이런 **느낀 점**을 쓴 글이 **서평**이에요. 여러분도 읽어 보세요!"
    }
   ],
   "pop_quiz": {
-   "q": "곰 아저씨는 굴속에서 ___ 잠을 자요.",
-   "answer": "새근새근"
+   "q": "책을 쓴 사람을 ___이라고 해요.",
+   "answer": "지은이"
   },
   "you_know": {
-   "emoji": "🎵",
-   "text": "'쿨쿨', '새근새근'처럼 소리나 모양을 흉내 내는 말을 쓰면 시가 더 재미있어져요."
+   "emoji": "📖",
+   "text": "『만복이네 떡집』은 초등학교 3학년 교과서에도 실린 인기 있는 동화예요."
   },
   "main_idea": {
-   "q": "이 시는 무엇에 대한 시인가요?",
+   "q": "이 글은 무엇을 알려 주나요?",
    "options": [
-    "겨울잠을 자는 동물들",
-    "신나는 눈싸움"
+    "『만복이네 떡집』을 읽은 생각",
+    "떡을 만드는 방법"
    ],
    "answer": 0
   },
   "check": [
    {
-    "q": "시에서 곰 아저씨는 무엇을 하나요?",
+    "q": "만복이는 어디를 만났나요?",
     "options": [
      [
-      "💤",
-      "쿨쿨 자요"
+      "🍡",
+      "신기한 떡집"
      ],
      [
-      "⚽",
-      "축구를 해요"
+      "🏫",
+      "새 학교"
      ]
     ],
     "answer": 0
    },
    {
-    "q": "봄이 오면 동물들은 어떻게 하나요?",
+    "q": "떡을 먹은 만복이는 어떻게 되었나요?",
     "options": [
      [
-      "🙆",
-      "눈을 뜨고 기지개를 켜요"
+      "🦋",
+      "조금씩 달라졌어요"
      ],
      [
       "😴",
-      "계속 자요"
+      "계속 잠을 잤어요"
      ]
     ],
     "answer": 0
@@ -469,73 +336,73 @@
   ],
   "choose": [
    {
-    "q": "눈은 어떻게 내리나요?",
+    "q": "이 책을 쓴 사람은 누구인가요?",
     "choices": [
-     "포근포근",
-     "쾅쾅",
-     "뚝뚝"
+     "김리리",
+     "세종대왕",
+     "이순신"
     ],
     "answer": 0
    },
    {
-    "q": "시에 나오지 않는 동물은?",
+    "q": "책을 읽고 쓴 글을 무엇이라고 하나요?",
     "choices": [
-     "사자",
-     "곰",
-     "개구리"
+     "서평",
+     "일기예보",
+     "광고"
     ],
     "answer": 0
    },
    {
-    "q": "동물들이 봄에 하는 인사는?",
+    "q": "글쓴이는 읽고 어떤 생각을 했나요?",
     "choices": [
-     "안녕, 봄!",
-     "잘 자!",
-     "고마워!"
+     "말을 예쁘게 해야겠다",
+     "떡을 팔아야겠다",
+     "여행을 가야겠다"
     ],
     "answer": 0
    }
   ],
   "word_zone": [
    {
-    "emoji": "🙆",
-    "sentence": "아침에 일어나 ___를 쭉 켰어요.",
+    "emoji": "🍡",
+    "sentence": "동네 ___에서 따끈한 떡을 샀어요.",
     "options": [
-     "기지개",
-     "봄"
+     "떡집",
+     "서평"
     ],
     "answer": 0
    },
    {
-    "emoji": "🌸",
-    "sentence": "꽃이 피는 ___이 왔어요.",
+    "emoji": "✨",
+    "sentence": "마술사가 ___ 마술을 보여 주었어요.",
     "options": [
-     "봄",
-     "쿨쿨"
+     "신기한",
+     "느낀 점"
     ],
     "answer": 0
    },
    {
-    "emoji": "😴",
-    "sentence": "아기가 ___ 잠을 자요.",
+    "emoji": "🦋",
+    "sentence": "애벌레가 나비로 ___.",
     "options": [
-     "새근새근",
-     "포근포근"
+     "달라졌어요",
+     "지은이"
     ],
     "answer": 0
    }
   ],
   "wrap_up": {
-   "title": "시 정리하기",
+   "title": "서평 정리하기",
    "heads": [
-    "첫째 연",
-    "둘째 연",
-    "셋째 연"
+    "책 이름",
+    "내용",
+    "느낀 점"
    ],
    "choices": [
-    "곰 아저씨가 굴속에서 자요",
-    "개구리와 다람쥐도 자요",
-    "봄이 오면 깨어나요"
+    "『만복이네 떡집』",
+    "만복이가 마법 떡을 먹고 달라져요",
+    "말을 예쁘게 해야겠어요"
    ],
    "answers": [
     0,
@@ -544,19 +411,19 @@
    ]
   },
   "talk": {
-   "q": "'쿨쿨' 같은 흉내 내는 말을 하나 더 만들어 보세요.",
-   "frame": "나는 ___ 하고 말해요."
+   "q": "내가 먹고 싶은 마법 떡은 어떤 떡인가요?",
+   "frame": "나는 ___ 떡을 먹고 싶어요."
   },
   "dictation": [
-   "겨울잠",
-   "쿨쿨",
-   "포근포근",
-   "기지개",
-   "봄"
+   "서평",
+   "지은이",
+   "떡집",
+   "신기한",
+   "느낀 점"
   ],
-  "copy": "곰 아저씨는 쿨쿨 자요.",
-  "parent_tip": "시를 소리 내어 읽으며 '쿨쿨', '새근새근'을 목소리를 바꿔 흉내 내 보세요.",
-  "sources": "창작 동시 (겨울잠 내용은 Time for Kids, PBS NOVA 확인)"
+  "copy": "말을 예쁘게 해요.",
+  "parent_tip": "책을 다 읽고 '책 이름·내용·느낀 점' 세 가지만 말해 보면 서평 쓰기가 쉬워져요.",
+  "sources": "비룡소·교보문고 책 소개를 확인해 새로 씀 (책 표지는 쓰지 않았어요)"
  },
  "write": {
   "ref_ko": "시편 4편 8절",
