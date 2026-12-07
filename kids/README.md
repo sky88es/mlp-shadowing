@@ -26,27 +26,37 @@
 - 한국어는 저작권 있는 번역본을 옮기지 않고, 아이 눈높이로 **쉽게 풀어 쓴 문장**을 쓴다.
 - 필드: `ref_ko, ref, ko, en, words[2], prompt`
 
-## 주제
-- English: 같은 주제를 Fiction ↔ Nonfiction으로 이틀씩 짝짓기. 미국 초1~2 교과 주제(동물, 우주, 몸, 날씨, 지역사회, 세계, 소리, 음식)를 고루.
-- 국어: 어린이신문에서 소재를 고른다(조금 지난 기사도 됨). 정보글 · 이야기 · 기사문 · 서평 · 동시 · 속담을 돌린다.
+## 주제 — 아이들이 "읽고 재밌어야" 한다
+- **영어와 국어는 매일 완전히 다른 주제**로 쓴다(같은 소재 금지). 영어끼리도 같은 주 안에서 소재가 겹치지 않게.
+- 진부한 소재(겨울엔 동물 겨울나기, 눈, 눈사람처럼 뻔한 계절 설명)는 피한다. 쓰더라도 아이들이 좋아하는 반전·질문으로 시작한다.
+- 매주 영어 5일 중 **2~3일은 아이들이 좋아하는 것**: 영화·애니메이션(KPop Demon Hunters 등), 케이팝·아이돌 이야기, 레고·닌자고·마이리틀포니·포켓몬·마리오·마인크래프트 같은 장난감·게임, 유튜버, 인기 동화책, 운동선수, 크리스마스·산타·성탄절 같은 명절 이야기, 직업·인물(꿈과 노력), 과일·음식, 공룡·우주·로봇.
+  - 소재 은행: `kids/topic_bank.json`(약 200개 + fun 목록). 한 번 쓴 소재는 다시 쓰지 않는다.
+  - 영화·캐릭터 이야기는 **줄거리·사실만 자기 문장으로** 짧게 쓴다(대사·가사·장면 그림 복사 금지). 사실은 WebSearch로 확인하고 `sources`에 적는다.
+  - 캐릭터 그림은 저작권이 있으니 쓰지 않는다. 대신 **실제 세계의 사진**을 쓴다(예: 마이리틀포니 → 진짜 조랑말, 닌자고 → 실제 닌자 박물관, 레고 → 실제 레고 블록).
+- Fiction은 아이가 주인공인 짧고 웃긴 이야기(작은 반전, 짧은 대화). Nonfiction은 "와, 정말?" 하는 사실 하나를 꼭 넣는다.
+- 국어: 어린이신문(소년한국일보·내친구서울)에서 소재를 고르되 **재미 우선**(전래동화·도깨비·민화·서평·동시·속담·한글·공룡·우리나라 이야기). 정보글 · 이야기 · 기사문 · 서평 · 동시 · 속담을 돌린다.
   - 소년한국일보 `https://www.kidshankook.kr/` — 스페셜뉴스, 지구촌뉴스, 글나라책마을, 속담 팩트체크, 과학 연재
   - 내친구서울 `https://kids.seoul.go.kr/` — 꼼꼼 서울소식, 두 배로 성장소, 어린이 기자 기사
   - 문장은 그대로 옮기지 않고 새로 쓴다. `sources`에 매체·제목을 적는다. 어린이 기자 이름은 쓰지 않는다.
-- `kids/calendar.json`에 날짜별 계획(월~금만 사용).
+- `kids/calendar.json`에 날짜별 계획(월~금만 사용). 계획보다 더 재미있는 소재가 있으면 바꾼다.
 
-## 사진·그림
-- 사진: Wikimedia Commons 무료 라이선스만. `python3 kids/find_photo.py "검색어"` → `--save <Commons 페이지 URL> kids/photos/<날짜>-<en|ko>[2].jpg`
+## 사진 — 전부 진짜 사진
+- **그림(이모지)은 인쇄물에 쓰지 않는다.** 모든 `hero`에 실사 `photo`를 넣고, 가능하면 문단에도 `photo` 1~2장을 넣는다(`scene`은 사진을 못 받았을 때의 비상용일 뿐).
+- 사진: Wikimedia Commons 무료 라이선스만(CC0·PD·CC BY·CC BY-SA). `python3 kids/find_photo.py "검색어"` → `--save <Commons 페이지 URL> kids/photos/<날짜>-<en|ko>[2].jpg`
   - Commons는 연달아 받으면 429를 준다. 한 장 받고 20초 이상 쉰다.
-  - 저장한 사진은 꼭 열어 보고 주제와 맞는지 확인한다.
-  - 사진을 못 받을 때를 대비해 `hero`에 `photo`와 `scene`을 **둘 다** 넣는다(사진이 없으면 그림이 나온다).
-- 그림: `scene = {bg, items:[[이모지, x%, y%, 크기%, 반전?]]}`. bg: day field autumn snow night house kitchen sea pitch stage space rain.
+  - 저장한 사진은 꼭 열어 보고 주제와 맞는지 확인한다. 안 맞으면 지우고 `credits.json` 항목도 지운다.
+  - 어린이 얼굴이 크게 나온 사진은 피하고, 영화·캐릭터 그림은 쓰지 않는다.
+
+## 쪽 디자인 — 영어와 국어는 모양이 다르다
+- 영어: 잡지식. 큰 사진 위에 제목, 큰 글씨 본문, 오른쪽에 새 낱말 카드(파랑·둥근 모서리).
+- 국어: 신문 기사식. 제호(아침 리딩 신문), 굵은 헤드라인, 사진 설명, 2단 본문, 아래에 낱말 풀이 박스.
 
 ## 매주 작업 순서
 1. `kids/tools/week<N>_en.py`(EN), `week<N>_ko.py`(KO, WRITE)에 5일치를 쓴다. 스키마는 `week2_*.py`와 같게.
 2. 사진 찾기·저장.
 3. `python3 kids/tools/build_week.py week<N>` → `node kids/build_index.js`
-4. `node kids/make_pdf.js kids/pdf/week-<월요일>.pdf <5일치 json>` → 27쪽. `OVERFLOW`가 나오면 글을 줄인다. 그다음 `python3 -W ignore kids/tools/shrink_pdf.py kids/pdf/week-<월요일>.pdf`로 무손실 정리(약 3MB, **3.0MB 이하여야 메일에 붙는다**). `pdftoppm`으로 직접 확인(이모지 그림이 나오는지).
+4. `node kids/make_pdf.js kids/pdf/week-<월요일>.pdf <5일치 json>` → 27쪽. `OVERFLOW`가 나오면 글을 줄인다. 그다음 `python3 -W ignore kids/tools/shrink_pdf.py kids/pdf/week-<월요일>.pdf`로 무손실 정리(약 3MB, **3.0MB 이하여야 메일에 붙는다**). `pdftoppm`(또는 PyMuPDF)으로 표지와 하루치를 그려 직접 확인(사진이 제대로 들어갔는지, 넘치는 쪽이 없는지).
    - 3.0MB를 넘으면: `build_week.py`의 인쇄용 사진 폭(600)을 500으로 낮춰 다시 빌드하거나, 쪽수가 많으면 사진을 줄인다.
-   - 절대 PyMuPDF `rewrite_images()`를 쓰지 않는다(이모지 그림이 지워진다).
+   - 절대 PyMuPDF `rewrite_images()`를 쓰지 않는다(이모지 아이콘이 지워진다).
 5. 커밋 · push → **PDF를 첨부해서** 메일 발송: `node kids/make_email.js week-<월요일>.pdf <5일치 json> --attach` 출력을 htmlBody로, PDF는 Gmail `send_message`의 attachments(`content`: `sha256:<해시>:<절대경로>`, filename `week-<월요일>.pdf`, mimeType `application/pdf`)로 붙인다. 해시는 `sha256sum`으로. 첨부 용량 한도(약 3MB)를 넘겨 거절되면 메일 안 링크 버튼만 있는 판(`--attach` 없이)으로 보낸다.
 6. `gh api`(REST)로 PR 생성 후 squash 병합(사이트 갱신): POST repos/{owner}/{repo}/pulls, PUT pulls/{n}/merge -f merge_method=squash.

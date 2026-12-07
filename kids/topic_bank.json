@@ -192,5 +192,79 @@
   "Food Story: Ice Cream",
   "Food Story: Soup"
  ],
- "count": 184
+ "count": 184,
+ "fun": {
+  "movies_animation": [
+   "KPop Demon Hunters",
+   "Frozen: Ice Magic",
+   "Zootopia: Animal City",
+   "Inside Out: Feelings",
+   "Moana: The Ocean Voyage",
+   "Encanto: A Magic House",
+   "Kung Fu Panda: A Panda Hero",
+   "Toy Story: Toys Alive",
+   "Totoro and the Forest",
+   "Minions",
+   "Pororo the Little Penguin",
+   "Robocar Poli",
+   "How to Train Your Dragon"
+  ],
+  "toys_games": [
+   "LEGO",
+   "LEGO Ninjago (real ninja history)",
+   "My Little Pony (real ponies)",
+   "Pokemon (real animals that inspired them)",
+   "Super Mario (How a Video Game Is Made)",
+   "Minecraft (Blocks and Builders)",
+   "Paw Patrol (Real Rescue Dogs)",
+   "Hello Kitty (Why Do We Love Cute?)",
+   "Transformers (Real Robots)",
+   "Barbie (Jobs a Doll Can Have)",
+   "Rubik's Cube",
+   "Yo-yo and Spinning Top",
+   "Hula Hoop"
+  ],
+  "kpop_idols": [
+   "How Do K-pop Idols Practice?",
+   "Why Do Fans Wave Light Sticks?",
+   "A Day in the Life of a Trainee",
+   "Why Do K-pop Dancers Move Together?",
+   "Hangul on a Concert Banner",
+   "The Story of a Cheer Song"
+  ],
+  "books": [
+   "Famous picture books (summaries in own words)",
+   "Diary of a Wimpy Kid (Why Is a Diary Fun?)",
+   "Harry Potter (Real Owls)",
+   "Winnie-the-Pooh",
+   "The Very Hungry Caterpillar (Real Caterpillars)",
+   "Charlie and the Chocolate Factory (Chocolate)"
+  ],
+  "holidays": [
+   "Santa Claus",
+   "Saint Nicholas",
+   "Rudolph and Real Reindeer",
+   "Why Do We Hang Stockings?",
+   "Christmas Trees Around the World",
+   "Seongtanjeol (성탄절) in Korea",
+   "Christmas Lights",
+   "Advent Calendars",
+   "Gingerbread Houses",
+   "New Year Sunrise",
+   "Seollal Traditions"
+  ],
+  "people_dreams": [
+   "Kim Yuna",
+   "Son Heung-min",
+   "Lee Sang-hwa",
+   "Choi Min-jeong",
+   "Marie Curie",
+   "Neil Armstrong",
+   "Jane Goodall",
+   "Helen Keller",
+   "Walt Disney",
+   "Mozart"
+  ]
+ },
+ "count_fun": 59
 }
