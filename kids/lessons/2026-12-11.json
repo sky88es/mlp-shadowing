@@ -6,171 +6,128 @@
  "en": {
   "genre": "Nonfiction",
   "level": "Bricks 120",
-  "theme": "Winter Clothes",
-  "title": "Mittens, Hats, and Scarves",
-  "title_ko": "벙어리장갑, 모자, 목도리",
+  "theme": "Christmas",
+  "title": "Who Is Santa Claus?",
+  "title_ko": "산타클로스는 누구일까?",
   "lets_start": {
-   "q": "What do you wear on a very cold day?",
-   "q_ko": "아주 추운 날 무엇을 입나요?",
+   "q": "What would you like for Christmas?",
+   "q_ko": "크리스마스에 무엇을 받고 싶나요?",
    "options": [
-    "a hat and a scarf",
-    "mittens"
+    "a toy",
+    "a book"
    ]
   },
   "new_words": [
    {
-    "word": "mittens",
-    "meaning": "벙어리장갑",
-    "emoji": "🧤"
+    "word": "bishop",
+    "meaning": "주교(교회의 지도자)",
+    "emoji": "⛪"
    },
    {
-    "word": "gloves",
-    "meaning": "(손가락이 나뉜) 장갑",
-    "emoji": "🧤"
+    "word": "kind",
+    "meaning": "친절한",
+    "emoji": "💛"
    },
    {
-    "word": "scarf",
-    "meaning": "목도리",
-    "emoji": "🧣"
+    "word": "gift",
+    "meaning": "선물",
+    "emoji": "🎁"
    },
    {
-    "word": "hat",
-    "meaning": "모자",
-    "emoji": "🧢"
+    "word": "Turkey",
+    "meaning": "튀르키예(나라 이름)",
+    "emoji": "🌍"
    },
    {
-    "word": "share",
-    "meaning": "나누다",
-    "emoji": "🤝"
+    "word": "Dutch",
+    "meaning": "네덜란드의",
+    "emoji": "🇳🇱"
    },
    {
-    "word": "warm",
-    "meaning": "따뜻한",
-    "emoji": "🔥"
+    "word": "Christmas",
+    "meaning": "크리스마스, 성탄절",
+    "emoji": "🎄"
    }
   ],
   "hero": {
+   "photo": {
+    "src": "photos/2026-12-11-en.jpg",
+    "caption": "A Christmas tree with gifts",
+    "caption_ko": "선물이 놓인 크리스마스 트리"
+   },
    "scene": {
     "bg": "snow",
     "items": [
      [
-      "🧤",
-      36,
-      58,
-      26
-     ],
-     [
-      "🧣",
-      66,
-      62,
-      22
-     ],
-     [
-      "🧢",
-      52,
-      30,
-      18
-     ],
-     [
-      "❄️",
-      20,
-      20,
-      9
-     ],
-     [
-      "❄️",
-      84,
-      22,
-      9
+      "🎅",
+      50,
+      60,
+      30
      ]
     ]
    }
   },
   "passage": [
    {
-    "text": "Brrr! It is cold outside. Winter clothes help you stay **warm**. A **hat**, a **scarf**, and **mittens** keep the cold air away.",
-    "ko": "으, 추워! 바깥은 추워요. 겨울옷은 따뜻하게 지내도록 도와줘요. 모자, 목도리, 벙어리장갑이 찬 공기를 막아 줘요."
+    "text": "Santa Claus comes from a real man named Saint Nicholas. He lived a very long time ago in a place that is now **Turkey**.",
+    "ko": "산타클로스는 성 니콜라스라는 실제 인물에게서 왔어요. 아주 오래전 지금의 튀르키예 땅에서 살았어요."
    },
    {
-    "text": "Why are mittens warmer than **gloves**? In mittens, your fingers stay together. They **share** their warmth.",
-    "ko": "벙어리장갑은 왜 장갑보다 따뜻할까요? 벙어리장갑 속에서는 손가락이 모여 있어요. 서로 온기를 나눠요.",
-    "scene": {
-     "bg": "snow",
-     "items": [
-      [
-       "🧤",
-       30,
-       60,
-       26
-      ],
-      [
-       "🤝",
-       56,
-       54,
-       14
-      ],
-      [
-       "🔥",
-       76,
-       62,
-       14
-      ],
-      [
-       "❄️",
-       84,
-       26,
-       9
-      ]
-     ]
+    "text": "Nicholas was a **bishop**. He was very **kind**, and he loved to give **gifts** to children.",
+    "ko": "니콜라스는 주교였어요. 아주 친절했고 어린이들에게 선물 주기를 좋아했어요.",
+    "photo": {
+     "src": "photos/2026-12-11-en2.jpg",
+     "caption": "A stone statue of Saint Nicholas",
+     "caption_ko": "성 니콜라스 석상"
     }
    },
    {
-    "text": "In gloves, each finger is alone, and more of it touches the cold air. So on a very cold day, try mittens!",
-    "ko": "장갑에서는 손가락이 하나씩 떨어져 있어서 찬 공기에 닿는 부분이 더 많아요. 그러니 아주 추운 날에는 벙어리장갑을 껴 보세요!"
+    "text": "The **Dutch** people called him \"Sinterklaas.\" Many years later, that name became \"Santa Claus.\" Now he brings gifts at **Christmas**!",
+    "ko": "네덜란드 사람들은 그를 '신터클라스'라고 불렀어요. 오랜 시간이 지나 그 이름이 '산타클로스'가 되었어요. 이제 크리스마스에 선물을 가져다줘요!"
    }
   ],
   "pop_quiz": {
-   "q": "In mittens, your fingers ___ their warmth.",
-   "answer": "share"
+   "q": "Saint Nicholas was a kind ___.",
+   "answer": "bishop"
   },
   "you_know": {
-   "emoji": "🐑",
-   "text": "Many warm winter hats and scarves are made of wool. Wool comes from sheep!",
-   "text_ko": "따뜻한 겨울 모자와 목도리는 양털(울)로 만든 것이 많아요. 울은 양에게서 얻어요!"
+   "emoji": "🛷",
+   "text": "In Finland, many children visit Santa Claus Village near the Arctic Circle to send him letters.",
+   "text_ko": "핀란드에는 북극권 가까이에 산타 마을이 있어서 어린이들이 편지를 보내요."
   },
   "main_idea": {
    "q": "This passage is about ___.",
    "options": [
-    "why mittens keep hands warm",
-    "how to knit a hat"
+    "the real man behind Santa Claus",
+    "how to cook turkey"
    ],
    "answer": 0
   },
   "check": [
    {
-    "q": "What keeps the cold air away?",
+    "q": "Who was Saint Nicholas?",
     "options": [
      [
-      "🧣",
-      "a hat, a scarf, and mittens"
+      "⛪",
+      "a kind bishop"
      ],
      [
-      "🏖️",
-      "a beach towel"
+      "🚀",
+      "an astronaut"
      ]
     ],
     "answer": 0
    },
    {
-    "q": "Which is warmer on a very cold day?",
+    "q": "What did he love to give?",
     "options": [
      [
-      "🧤",
-      "mittens"
+      "🎁",
+      "gifts to children"
      ],
      [
-      "🧤",
-      "gloves"
+      "🍕",
+      "pizza to dogs"
      ]
     ],
     "answer": 0
@@ -178,73 +135,73 @@
   ],
   "choose": [
    {
-    "q": "In mittens, your fingers stay ___.",
+    "q": "Nicholas lived in a place that is now ___.",
     "choices": [
-     "together",
-     "far apart",
-     "outside"
+     "Turkey",
+     "Korea",
+     "Brazil"
     ],
     "answer": 0
    },
    {
-    "q": "In gloves, each finger is ___.",
+    "q": "The Dutch called him ___.",
     "choices": [
-     "alone",
-     "huge",
-     "wet"
+     "Sinterklaas",
+     "Superman",
+     "Pinocchio"
     ],
     "answer": 0
    },
    {
-    "q": "Winter clothes help you stay ___.",
+    "q": "Today, Santa brings gifts at ___.",
     "choices": [
-     "warm",
-     "wet",
-     "hungry"
+     "Christmas",
+     "midnight snack",
+     "school"
     ],
     "answer": 0
    }
   ],
   "word_zone": [
    {
-    "emoji": "🧣",
-    "sentence": "I wrap a ___ around my neck.",
+    "emoji": "🎁",
+    "sentence": "I wrapped a ___ for my friend.",
     "options": [
-     "scarf",
-     "gloves"
+     "gift",
+     "bishop"
     ],
     "answer": 0
    },
    {
-    "emoji": "🍪",
-    "sentence": "Let's ___ the cookies with friends.",
+    "emoji": "💛",
+    "sentence": "She is ___ and always helps others.",
     "options": [
-     "share",
-     "warm"
+     "kind",
+     "Dutch"
     ],
     "answer": 0
    },
    {
-    "emoji": "🧢",
-    "sentence": "I put a ___ on my head.",
+    "emoji": "🎄",
+    "sentence": "We put up a tree for ___.",
     "options": [
-     "hat",
-     "scarf"
+     "Christmas",
+     "Turkey"
     ],
     "answer": 0
    }
   ],
   "wrap_up": {
-   "title": "Warm Hands",
+   "title": "Santa's Story",
    "heads": [
-    "Mittens",
-    "Gloves",
-    "Try this"
+    "Long ago",
+    "Nicholas was",
+    "Today"
    ],
    "choices": [
-    "Fingers stay together and share warmth.",
-    "Each finger is alone, so more skin touches the cold air.",
-    "Wear mittens on a very cold day."
+    "A man named Nicholas lived in Turkey.",
+    "A kind bishop who gave gifts.",
+    "Santa Claus brings Christmas gifts."
    ],
    "answers": [
     0,
@@ -253,168 +210,129 @@
    ]
   },
   "talk": {
-   "q": "Which winter clothes do you like best?",
-   "q_ko": "가장 좋아하는 겨울옷은 무엇인가요?",
-   "frame": "My favorite winter clothes are ___."
+   "q": "What kind gift would you give a friend?",
+   "q_ko": "친구에게 어떤 따뜻한 선물을 주고 싶나요?",
+   "frame": "I would give my friend ___."
   },
-  "sources": "REI Co-op Expert Advice (mittens vs gloves), WCCO CBS Minnesota"
+  "sources": "Britannica (Saint Nicholas), Medievalists.net, Europeana, Visit Rovaniemi를 확인해 새로 씀"
  },
  "ko": {
-  "genre": "속담",
+  "genre": "정보글",
   "level": "초1~2",
-  "theme": "속담과 저금",
-  "title": "티끌 모아 태산",
+  "theme": "공룡 이야기",
+  "title": "공룡 발자국을 찾아서",
   "lets_start": {
-   "q": "저금통에 동전을 모아 본 적이 있나요?",
+   "q": "우리나라에도 공룡이 살았을까요?",
    "options": [
-    "있어요",
-    "없어요"
+    "살았어요",
+    "안 살았어요"
    ]
   },
   "new_words": [
    {
-    "word": "티끌",
-    "meaning": "아주 작은 먼지",
-    "emoji": "✨"
+    "word": "공룡",
+    "meaning": "아주 오래전에 살았던 큰 동물",
+    "emoji": "🦕"
    },
    {
-    "word": "태산",
-    "meaning": "아주 크고 높은 산",
-    "emoji": "⛰️"
+    "word": "발자국",
+    "meaning": "걸을 때 땅에 남는 발의 자국",
+    "emoji": "👣"
    },
    {
-    "word": "저금통",
-    "meaning": "돈을 모아 두는 통",
-    "emoji": "🐷"
+    "word": "화석",
+    "meaning": "돌 속에 남은 옛 생물의 흔적",
+    "emoji": "🦴"
    },
    {
-    "word": "동전",
-    "meaning": "둥글고 작은 쇠돈",
-    "emoji": "🪙"
+    "word": "고성",
+    "meaning": "경상남도에 있는 바닷가 마을",
+    "emoji": "🌊"
    },
    {
-    "word": "모으다",
-    "meaning": "한곳에 쌓다",
-    "emoji": "🧺"
+    "word": "바위",
+    "meaning": "크고 단단한 돌",
+    "emoji": "🪨"
    },
    {
-    "word": "꾸준히",
-    "meaning": "쉬지 않고 계속",
-    "emoji": "🐢"
+    "word": "천연기념물",
+    "meaning": "나라가 지키는 소중한 자연물",
+    "emoji": "🏅"
    }
   ],
   "hero": {
+   "photo": {
+    "src": "photos/2026-12-11-ko.jpg",
+    "caption_ko": "고성 바닷가의 공룡 발자국 화석"
+   },
    "scene": {
-    "bg": "day",
+    "bg": "sea",
     "items": [
      [
-      "🐷",
-      40,
-      62,
-      28
-     ],
-     [
-      "🪙",
-      68,
-      40,
-      12
-     ],
-     [
-      "⛰️",
-      80,
-      70,
-      24
-     ],
-     [
-      "✨",
-      22,
-      30,
-      10
+      "🦕",
+      50,
+      60,
+      30
      ]
     ]
    }
   },
   "passage": [
    {
-    "text": "**티끌**은 눈에 잘 보이지도 않는 작은 먼지예요. **태산**은 아주 크고 높은 산이에요."
+    "text": "경상남도 **고성**의 바닷가에는 **공룡** **발자국**이 아주 많아요. 공룡이 걸어간 자국이 **바위** 위에 그대로 남아 있어요."
    },
    {
-    "text": "그런데 작은 티끌을 계속 **모으면** 태산처럼 커질 수 있어요. 그래서 이렇게 말해요. \"티끌 모아 태산.\" 작은 것도 모이면 큰 것이 된다는 뜻이에요.",
-    "scene": {
-     "bg": "day",
-     "items": [
-      [
-       "✨",
-       20,
-       70,
-       10
-      ],
-      [
-       "✨",
-       34,
-       70,
-       10
-      ],
-      [
-       "➡️",
-       50,
-       66,
-       8
-      ],
-      [
-       "⛰️",
-       74,
-       62,
-       26
-      ]
-     ]
+    "text": "이 발자국은 아주 오래전, 공룡이 살던 시대에 생겼어요. 진흙 위에 찍힌 발자국이 오랜 시간 동안 돌처럼 단단하게 굳었어요. 이런 것을 **화석**이라고 해요.",
+    "photo": {
+     "src": "photos/2026-12-11-ko2.jpg",
+     "caption_ko": "박물관에 전시된 공룡 뼈 화석"
     }
    },
    {
-    "text": "하루에 **동전** 하나씩 **저금통**에 넣어 보세요. 처음에는 조금이지만 **꾸준히** 모으면 어느새 저금통이 가득 차요."
+    "text": "고성의 공룡 발자국은 우리나라의 **천연기념물**이에요. 발자국을 보면 공룡이 얼마나 컸는지 알 수 있어요."
    }
   ],
   "pop_quiz": {
-   "q": "작은 것도 모이면 ___ 것이 돼요.",
-   "answer": "큰"
+   "q": "돌 속에 남은 옛 생물의 흔적을 ___이라고 해요.",
+   "answer": "화석"
   },
   "you_know": {
-   "emoji": "🐷",
-   "text": "돼지 모양 저금통이 많은 까닭은, 돼지가 복을 가져다준다고 믿었기 때문이래요."
+   "emoji": "🌏",
+   "text": "고성은 세계에서 손꼽히는 공룡 발자국 화석지로 알려져 있어요."
   },
   "main_idea": {
-   "q": "이 속담은 무엇을 말하나요?",
+   "q": "이 글은 무엇을 알려 주나요?",
    "options": [
-    "작은 것도 모으면 큰 것이 된다",
-    "산은 정말 높다"
+    "고성의 공룡 발자국 화석",
+    "바다에서 수영하는 방법"
    ],
    "answer": 0
   },
   "check": [
    {
-    "q": "'티끌'은 무엇인가요?",
+    "q": "공룡 발자국은 어디에 남아 있나요?",
     "options": [
      [
-      "✨",
-      "아주 작은 먼지"
+      "🪨",
+      "바닷가의 바위"
      ],
      [
-      "⛰️",
-      "아주 높은 산"
+      "🏫",
+      "학교 운동장"
      ]
     ],
     "answer": 0
    },
    {
-    "q": "저금통에는 무엇을 넣나요?",
+    "q": "고성의 공룡 발자국은 무엇인가요?",
     "options": [
      [
-      "🪙",
-      "동전"
+      "🏅",
+      "천연기념물"
      ],
      [
-      "🍚",
-      "밥"
+      "🍕",
+      "음식"
      ]
     ],
     "answer": 0
@@ -422,73 +340,73 @@
   ],
   "choose": [
    {
-    "q": "'태산'은 어떤 산인가요?",
+    "q": "화석은 어떻게 만들어졌나요?",
     "choices": [
-     "아주 크고 높은 산",
-     "아주 작은 산",
-     "눈에 보이지 않는 산"
+     "진흙 위의 발자국이 돌처럼 굳어서",
+     "그림을 그려서",
+     "공룡이 만들어서"
     ],
     "answer": 0
    },
    {
-    "q": "'티끌 모아 태산'과 어울리는 행동은?",
+    "q": "고성은 어디에 있나요?",
     "choices": [
-     "하루에 동전 하나씩 모으기",
-     "한꺼번에 다 쓰기",
-     "아무것도 안 하기"
+     "경상남도",
+     "제주도",
+     "서울"
     ],
     "answer": 0
    },
    {
-    "q": "저금통이 가득 차려면 어떻게 해야 하나요?",
+    "q": "발자국을 보면 무엇을 알 수 있나요?",
     "choices": [
-     "꾸준히 모아요",
-     "한 번만 넣어요",
-     "흔들어요"
+     "공룡이 얼마나 컸는지",
+     "오늘의 날씨",
+     "내 키"
     ],
     "answer": 0
    }
   ],
   "word_zone": [
    {
-    "emoji": "⛰️",
-    "sentence": "우리는 ___에 올라가 소리쳤어요.",
+    "emoji": "🦕",
+    "sentence": "박물관에서 큰 ___ 뼈를 보았어요.",
     "options": [
-     "태산",
-     "티끌"
+     "공룡",
+     "바위"
     ],
     "answer": 0
    },
    {
-    "emoji": "🪙",
-    "sentence": "저금통에 ___을 넣었어요.",
+    "emoji": "👣",
+    "sentence": "눈 위에 강아지 ___이 찍혔어요.",
     "options": [
-     "동전",
-     "꾸준히"
+     "발자국",
+     "화석"
     ],
     "answer": 0
    },
    {
-    "emoji": "🐢",
-    "sentence": "거북이는 ___ 걸어서 결국 도착했어요.",
+    "emoji": "🦴",
+    "sentence": "돌 속에서 ___이 발견되었어요.",
     "options": [
-     "꾸준히",
-     "저금통"
+     "화석",
+     "고성"
     ],
     "answer": 0
    }
   ],
   "wrap_up": {
-   "title": "속담 풀이",
+   "title": "공룡 발자국 정리",
    "heads": [
-    "티끌",
-    "태산",
-    "속담의 뜻"
+    "어디에?",
+    "어떻게?",
+    "지금은?"
    ],
    "choices": [
-    "아주 작은 먼지",
-    "아주 크고 높은 산",
-    "작은 것도 모으면 큰 것이 돼요"
+    "고성의 바닷가 바위",
+    "진흙 발자국이 굳어 화석이 되었어요",
+    "천연기념물이에요"
    ],
    "answers": [
     0,
@@ -497,18 +415,18 @@
    ]
   },
   "talk": {
-   "q": "작은 것을 꾸준히 모아서 이루고 싶은 일은?",
-   "frame": "나는 ___을/를 꾸준히 모을 거예요."
+   "q": "공룡을 만난다면 무엇을 하고 싶나요?",
+   "frame": "공룡을 만나면 ___ 싶어요."
   },
   "dictation": [
-   "티끌",
-   "태산",
-   "저금통",
-   "동전",
-   "꾸준히"
+   "공룡",
+   "발자국",
+   "화석",
+   "고성",
+   "바위"
   ],
-  "copy": "티끌 모아 태산이에요.",
-  "sources": "표준국어대사전의 속담 풀이를 바탕으로 초1 눈높이로 새로 씀 (어린이신문 속담 코너 본문은 이미지라 일반 지식으로 작성)"
+  "copy": "공룡 발자국이 바위에 남았어요.",
+  "sources": "한국학중앙연구원 향토문화전자대전·고성군 자료(상족암 공룡 발자국, 천연기념물 제411호)를 확인해 새로 씀"
  },
  "write": {
   "ref_ko": "창세기 1장 1절",
