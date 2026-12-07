@@ -25,21 +25,21 @@ EN["2026-12-08"] = {
  "genre": "Fiction", "level": "Bricks 100", "theme": "Dreams", "title": "Mina's First Stage", "title_ko": "미나의 첫 무대",
  "lets_start": {"q": "Do you like to sing or dance?", "q_ko": "노래하거나 춤추는 것을 좋아하나요?", "options": ["Yes, I do!", "A little."]},
  "new_words": [{"word": "sing", "meaning": "노래하다", "emoji": "🎤"}, {"word": "practice", "meaning": "연습하다", "emoji": "🔁"}, {"word": "stage", "meaning": "무대", "emoji": "🎭"}, {"word": "nervous", "meaning": "떨리는", "emoji": "😬"}, {"word": "breathe", "meaning": "숨 쉬다", "emoji": "🌬️"}, {"word": "clap", "meaning": "박수 치다", "emoji": "👏"}],
- "hero": {"photo": P("photos/2026-12-08-en.jpg", "A K-pop style concert stage", "케이팝 스타일의 콘서트 무대"), "scene": {"bg": "stage", "items": [["🎤", 50, 60, 30]]}},
+ "hero": {"photo": P("photos/2026-12-08-en.jpg", "The real singers of HUNTR/X on a big concert stage", "큰 콘서트 무대에서 헌트릭스 노래를 부르는 진짜 가수들"), "scene": {"bg": "stage", "items": [["🎤", 50, 60, 30]]}},
  "passage": [
-  {"text": "Mina loves to **sing**. Every day, she **practices** in her room. \"One day, I will be on a big **stage**!\" she says.", "ko": "미나는 노래하기를 좋아해요. 매일 방에서 연습해요. \"언젠가 큰 무대에 설 거야!\" 미나가 말해요."},
-  {"text": "Today is the school show. Mina feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.", "ko": "오늘은 학교 공연이에요. 미나는 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.", "photo": P("photos/2026-12-08-en2.jpg", "aespa sings on a big stage", "큰 무대에서 노래하는 에스파")},
-  {"text": "Mina walks on the stage and starts to sing. Her friends **clap** and cheer! Mina smiles. \"I did it!\"", "ko": "미나는 무대에 올라 노래를 시작해요. 친구들이 박수 치며 응원해요! 미나가 웃어요. \"해냈다!\""}
+  {"text": "Mina loves to **sing**. Her favorite band is HUNTR/X from KPop Demon Hunters. Every day, she **practices** their songs in her room. \"One day, I will sing on a big **stage**, like Rumi!\"", "ko": "미나는 노래하기를 좋아해요. 가장 좋아하는 그룹은 케이팝 데몬 헌터스의 헌트릭스예요. 매일 방에서 헌트릭스 노래를 연습해요. \"언젠가 루미처럼 큰 무대에서 노래할 거야!\""},
+  {"text": "Today is the school show. Mina wears a jacket like Rumi's. But she feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.", "ko": "오늘은 학교 공연이에요. 미나는 루미 같은 재킷을 입었어요. 그런데 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.", "photo": P("photos/2026-12-08-en2.jpg", "Fans dressed as Rumi, Mira, and Zoey of HUNTR/X", "헌트릭스의 루미·미라·조이로 변신한 팬들")},
+  {"text": "Mina walks on the stage and sings a HUNTR/X song. Her friends **clap** and cheer! Mina smiles. \"I did it!\"", "ko": "미나는 무대에 올라 헌트릭스 노래를 불러요. 친구들이 박수 치며 응원해요! 미나가 웃어요. \"해냈다!\""}
  ],
  "pop_quiz": {"q": "Mina ___ in her room every day.", "answer": "practices"},
- "you_know": {"emoji": "💪", "text": "Even famous singers feel nervous. Practice and deep breaths help them feel brave.", "text_ko": "유명한 가수도 떨려요. 연습과 심호흡이 용기를 줘요."},
+ "you_know": {"emoji": "🎤", "text": "Rumi's singing voice is a real singer, EJAE. Even real singers feel nervous. Practice and deep breaths help them feel brave.", "text_ko": "루미의 노래는 실제 가수 이재(EJAE)가 불렀어요. 진짜 가수도 떨려요. 연습과 심호흡이 용기를 줘요."},
  "main_idea": {"q": "This story is about ___.", "options": ["Mina practicing and singing on stage", "Mina cooking dinner"], "answer": 0},
  "check": [{"q": "How does Mina feel before the show?", "options": [["😬", "nervous"], ["😴", "sleepy"]], "answer": 0}, {"q": "What do her friends do?", "options": [["👏", "They clap and cheer."], ["🏃", "They run away."]], "answer": 0}],
  "choose": [{"q": "Mina ___ in her room every day.", "choices": ["practices", "sleeps", "cooks"], "answer": 0}, {"q": "Before singing, Mina ___ in and out.", "choices": ["breathes", "jumps", "paints"], "answer": 0}, {"q": "At the end, Mina says, \"I ___ it!\"", "choices": ["did", "lost", "broke"], "answer": 0}],
  "word_zone": [{"emoji": "🎭", "sentence": "The singer walked on the ___.", "options": ["stage", "breathe"], "answer": 0}, {"emoji": "😬", "sentence": "I feel ___ before a test.", "options": ["nervous", "clap"], "answer": 0}, {"emoji": "👏", "sentence": "We ___ when the show ends.", "options": ["clap", "sing"], "answer": 0}],
  "wrap_up": {"title": "Story Map", "heads": ["Beginning", "Middle", "End"], "choices": ["Mina practices singing every day.", "Mina feels nervous before the show.", "Mina sings and her friends clap."], "answers": [0, 1, 2]},
- "talk": {"q": "What do you want to do on a big stage?", "q_ko": "큰 무대에서 무엇을 하고 싶나요?", "frame": "On a big stage, I want to ___."},
- "sources": "창작 이야기"
+ "talk": {"q": "Which HUNTR/X member do you like best? Why?", "q_ko": "헌트릭스 중 누가 제일 좋아요? 왜요?", "frame": "I like ___ best because ___."},
+ "sources": "창작 이야기 (KPop Demon Hunters, Netflix 2025를 소재로)"
 }
 EN["2026-12-09"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Toys", "title": "The Story of LEGO", "title_ko": "레고 이야기",

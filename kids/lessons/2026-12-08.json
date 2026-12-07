@@ -52,8 +52,8 @@
   "hero": {
    "photo": {
     "src": "photos/2026-12-08-en.jpg",
-    "caption": "A K-pop style concert stage",
-    "caption_ko": "케이팝 스타일의 콘서트 무대"
+    "caption": "The real singers of HUNTR/X on a big concert stage",
+    "caption_ko": "큰 콘서트 무대에서 헌트릭스 노래를 부르는 진짜 가수들"
    },
    "scene": {
     "bg": "stage",
@@ -69,21 +69,21 @@
   },
   "passage": [
    {
-    "text": "Mina loves to **sing**. Every day, she **practices** in her room. \"One day, I will be on a big **stage**!\" she says.",
-    "ko": "미나는 노래하기를 좋아해요. 매일 방에서 연습해요. \"언젠가 큰 무대에 설 거야!\" 미나가 말해요."
+    "text": "Mina loves to **sing**. Her favorite band is HUNTR/X from KPop Demon Hunters. Every day, she **practices** their songs in her room. \"One day, I will sing on a big **stage**, like Rumi!\"",
+    "ko": "미나는 노래하기를 좋아해요. 가장 좋아하는 그룹은 케이팝 데몬 헌터스의 헌트릭스예요. 매일 방에서 헌트릭스 노래를 연습해요. \"언젠가 루미처럼 큰 무대에서 노래할 거야!\""
    },
    {
-    "text": "Today is the school show. Mina feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.",
-    "ko": "오늘은 학교 공연이에요. 미나는 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.",
+    "text": "Today is the school show. Mina wears a jacket like Rumi's. But she feels **nervous**. Her hands shake. She **breathes** in and out. One, two, three.",
+    "ko": "오늘은 학교 공연이에요. 미나는 루미 같은 재킷을 입었어요. 그런데 떨려요. 손이 덜덜 떨려요. 미나는 숨을 들이쉬고 내쉬어요. 하나, 둘, 셋.",
     "photo": {
      "src": "photos/2026-12-08-en2.jpg",
-     "caption": "aespa sings on a big stage",
-     "caption_ko": "큰 무대에서 노래하는 에스파"
+     "caption": "Fans dressed as Rumi, Mira, and Zoey of HUNTR/X",
+     "caption_ko": "헌트릭스의 루미·미라·조이로 변신한 팬들"
     }
    },
    {
-    "text": "Mina walks on the stage and starts to sing. Her friends **clap** and cheer! Mina smiles. \"I did it!\"",
-    "ko": "미나는 무대에 올라 노래를 시작해요. 친구들이 박수 치며 응원해요! 미나가 웃어요. \"해냈다!\""
+    "text": "Mina walks on the stage and sings a HUNTR/X song. Her friends **clap** and cheer! Mina smiles. \"I did it!\"",
+    "ko": "미나는 무대에 올라 헌트릭스 노래를 불러요. 친구들이 박수 치며 응원해요! 미나가 웃어요. \"해냈다!\""
    }
   ],
   "pop_quiz": {
@@ -91,9 +91,9 @@
    "answer": "practices"
   },
   "you_know": {
-   "emoji": "💪",
-   "text": "Even famous singers feel nervous. Practice and deep breaths help them feel brave.",
-   "text_ko": "유명한 가수도 떨려요. 연습과 심호흡이 용기를 줘요."
+   "emoji": "🎤",
+   "text": "Rumi's singing voice is a real singer, EJAE. Even real singers feel nervous. Practice and deep breaths help them feel brave.",
+   "text_ko": "루미의 노래는 실제 가수 이재(EJAE)가 불렀어요. 진짜 가수도 떨려요. 연습과 심호흡이 용기를 줘요."
   },
   "main_idea": {
    "q": "This story is about ___.",
@@ -210,11 +210,11 @@
    ]
   },
   "talk": {
-   "q": "What do you want to do on a big stage?",
-   "q_ko": "큰 무대에서 무엇을 하고 싶나요?",
-   "frame": "On a big stage, I want to ___."
+   "q": "Which HUNTR/X member do you like best? Why?",
+   "q_ko": "헌트릭스 중 누가 제일 좋아요? 왜요?",
+   "frame": "I like ___ best because ___."
   },
-  "sources": "창작 이야기"
+  "sources": "창작 이야기 (KPop Demon Hunters, Netflix 2025를 소재로)"
  },
  "ko": {
   "genre": "서평",
