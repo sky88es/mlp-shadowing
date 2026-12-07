@@ -44,6 +44,14 @@ key_sentences[3]{en,note}, questions[4]{q,options?,answer}, blanks[5]{sentence,a
 
 # Daily 국문 읽기 (영어와 함께 매일 발송)
 
+## ⚠️ 2026-12-08부터: 국문은 '쓱 보는 한 장'으로 (사용자 요청)
+- 영어와 국문이 비슷하게 느껴진다는 피드백 → **국문은 영어 주제와 엮지 않는다**(intro에서 영어 메일 언급 금지). 요일별 분야(시·서평·고전·에세이·인물·소설·한 주 돌아보기)는 그대로.
+- **PDF 1쪽**: `node daily-reading/kr/make_pdf_kr_1p.js <json> daily-reading/kr/pdf/<date>.pdf` → pdfinfo로 **1쪽** 확인.
+- **메일 본문**: `node daily-reading/kr/make_email_kr_1p.js <json>` 출력 그대로(첨부 안내 포함, sed 치환 불필요).
+- 스키마(1p): day, date, category, title, work, text_type("poem"|"prose"), text(시는 1~3행 인용, 산문은 400~700자), text_source, note(해설 150~250자, 한 문단), question(1개), action(1줄), quote, quote_by.
+- 저작권·사실 확인 규칙은 기존과 동일.
+
+
 생각할 거리를 주는 한국어 글 한 편. 영어 메일을 보낸 직후 별도 메일로 보낸다.
 
 ## 요일별 분야
