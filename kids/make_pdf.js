@@ -28,6 +28,8 @@ function figure(f, cls) {
   if (f.scene) return `<figure class="${cls}">${sceneHTML(f.scene)}</figure>`;
   return '';
 }
+const WK = ['일','월','화','수','목','금','토'];
+const mast = (d, right) => `<div class="mast"><span class="np">☀️ 아침 리딩 신문</span><span class="no">제 ${Math.floor((d.day - 1) / 5) + 1}호 · ${esc(right)}</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>`;
 const GENRE = { Fiction: ['📖 Fiction', '#ff6f86'], Nonfiction: ['🔎 Nonfiction', '#2f9ee1'], '이야기': ['📖 이야기', '#ff6f86'], '정보글': ['🔎 정보글', '#2f9ee1'], '기사문': ['📰 기사문', '#8a63d2'], '서평': ['📚 서평', '#2fb26b'], '속담': ['📜 속담', '#c98a2b'], '동시': ['🎵 동시', '#e0609a'] };
 
 function studentPage(d, U, lang) {
@@ -41,9 +43,11 @@ function studentPage(d, U, lang) {
   const photos = [U.hero && U.hero.photo, ...U.passage.map(p => p.photo)].filter(Boolean);
   const heroBg = U.hero && U.hero.photo ? `<div class="ph" style="background-image:url(${img(U.hero.photo.src)})"></div>` : U.hero && U.hero.scene ? sceneHTML(U.hero.scene) : '';
   return `<section class="pg ${lang}" style="--g:${gc}">
-  <div class="meta"><span class="unit">${isEn ? 'UNIT' : '단원'} ${d.day}</span><span>${gl.replace(/^\S+ /, '')} · ${esc(U.theme)} · ${esc(U.level)}</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>
-  <div class="hero">${heroBg}<div class="shade"></div><div class="ttl"><h1>${esc(U.title)}</h1>${U.title_ko ? `<div class="sub">${esc(U.title_ko)}</div>` : ''}</div>
-    ${U.hero && U.hero.photo ? `<div class="cap">${esc(U.hero.photo.caption || U.hero.photo.caption_ko)}</div>` : ''}</div>
+  ${mast(d, (isEn ? 'English' : '국어') + ' 면')}
+  <div class="kick"><span class="chip">${gl}</span><span class="th">${esc(U.theme)} · ${esc(U.level)}</span></div>
+  <h1 class="hl">${esc(U.title)}</h1>${U.title_ko ? `<div class="deck">${esc(U.title_ko)}</div>` : ''}
+  <figure class="herof"><div class="hero">${heroBg}</div>${U.hero && U.hero.photo ? `<figcaption class="hc">▲ ${esc(U.hero.photo.caption || '')}${U.hero.photo.caption && U.hero.photo.caption_ko ? ' · ' : ''}${esc(U.hero.photo.caption_ko || '')} <i>${credit(U.hero.photo)}</i></figcaption>` : `<figcaption class="hc">▲ 그림: 아침 리딩 편집부</figcaption>`}</figure>
+  <div class="by">${isEn ? 'By the Morning Reading Desk' : '글 · 아침 리딩 편집부'}</div>
   <div class="body">
     <div class="main">
       <div class="start"><b>${L.start}</b> ${esc(U.lets_start.q)} <span class="opts">${U.lets_start.options.map(o => `<span>☐ ${esc(o)}</span>`).join('')}</span></div>
@@ -67,7 +71,7 @@ function workPage(d, U, lang) {
     ? { comp: 'Comprehension Zone', a: 'Check the main idea.', b: 'Check the correct answers.', c: 'Choose and write the correct answers.', word: 'Word Zone', wz: 'Circle and write the words.', wrap: 'Story Wrap Up', wrapq: 'Choose and write the letters.', talk: 'Talk! Your Turn' }
     : { comp: '내용 확인', a: '중심 내용에 ✔ 하세요.', b: '알맞은 것에 ✔ 하세요.', c: '알맞은 답의 기호를 쓰세요.', word: '낱말 놀이', wz: '알맞은 낱말에 ○ 하고 빈칸에 써 보세요.', wrap: '내용 정리', wrapq: '알맞은 기호를 쓰세요.', talk: '내 생각 말하기' };
   return `<section class="pg ${lang} wb" style="--g:${gc}">
-  <div class="meta"><span class="unit">${isEn ? 'UNIT' : '단원'} ${d.day}</span><span>${esc(U.title)}</span><span class="dt">${isEn ? 'Workbook' : '활동지'}</span></div>
+  ${mast(d, (isEn ? 'English' : '국어') + ' 활동 면')}
   <h2>${L.comp}</h2>
   <div class="it"><div class="h">A. ${L.a}</div><div>${blank(U.main_idea.q)}</div>${U.main_idea.options.map(o => `<div class="cb">☐ ${esc(o)}</div>`).join('')}</div>
   <div class="it"><div class="h">B. ${L.b}</div><div class="bgrid">${U.check.map((c, i) => `<div><div>${i + 1}. ${esc(c.q)}</div>${c.options.map(([e, t]) => `<div class="pic"><span class="e">${e}</span>☐ ${esc(t)}</div>`).join('')}</div>`).join('')}</div></div>
@@ -101,7 +105,7 @@ function enRow(text) {
 function writePage(d) {
   const W = d.write; if (!W) return '';
   return `<section class="pg ko wr" style="--g:#8a63d2">
-  <div class="meta"><span class="unit">단원 ${d.day}</span><span>글쓰기 · 오늘의 말씀 따라 쓰기</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>
+  ${mast(d, '글쓰기 면')}
   <div class="verse"><div class="vk">${esc(W.ko)}</div><div class="ve">${esc(W.en)}</div><div class="vr">${esc(W.ref_ko)} · ${esc(W.ref)}</div></div>
   <h2>한글 또박또박 <small>흐린 글씨를 따라 쓰고, 아래 칸에 혼자 써요</small></h2>
   ${gridRows(W.ko, 'tr')}
@@ -116,11 +120,18 @@ function writePage(d) {
 }
 
 function cover(ls) {
-  const a = ls[0].date, b = ls[ls.length - 1].date;
-  return `<section class="pg cover"><div class="cv-top"><div class="rng">WEEKLY READING PACK</div><h1>아침 리딩</h1><div class="rng2">${a.replace(/-/g, '.')} – ${b.slice(5).replace('-', '.')} · English + 국어 + 글쓰기 · 하루 20~25분</div></div>
+  const a = ls[0].date, b = ls[ls.length - 1].date, no = Math.floor((ls[0].day - 1) / 5) + 1;
+  const lead = ls.find(d => d.en.hero && d.en.hero.photo && img(d.en.hero.photo.src)) || ls[0];
+  const lh = lead.en.hero || {};
+  const leadBg = lh.photo ? `<div class="ph" style="background-image:url(${img(lh.photo.src)})"></div>` : lh.scene ? sceneHTML(lh.scene) : '';
+  return `<section class="pg cover"><div class="cv-mast"><div class="ed"><span>제 ${no}호</span><span>${a.replace(/-/g, '.')} – ${b.slice(5).replace('-', '.')}</span><span>값: 웃음 한 번 😊</span></div>
+  <h1>☀️ 아침 리딩 신문</h1><div class="tag">WEEKLY READING PACK · English + 국어 + 글쓰기 · 하루 20분</div></div>
+  <div class="lead"><figure class="herof"><div class="hero" style="height:62mm">${leadBg}</div><figcaption class="hc">▲ ${lh.photo ? esc(lh.photo.caption || lh.photo.caption_ko) : '이번 주 대표 그림'}</figcaption></figure>
+  <div class="leadtx"><div class="chip">이번 주 1면</div><h2>${esc(lead.en.title)}</h2><div class="deck">${esc(lead.en.title_ko || '')}</div><p>월요일부터 금요일까지, 매일 영어 이야기 하나와 국어 이야기 하나, 그리고 글쓰기 한 장을 읽고 써요. 다 하면 ⭐ 칸에 스티커를 붙여요!</p></div></div>
+  <div class="sect">이번 주 기사 목록</div>
   <table class="plan"><tr><th>날짜</th><th>🔤 English</th><th>📖 국어</th><th>✍️ 글쓰기</th><th>⭐</th></tr>
   ${ls.map(d => `<tr><td><b>${d.date.slice(5).replace('-', '/')}</b><br>(${d.weekday})</td><td><div class="pt">${esc(d.en.title)}</div><div class="pm">${esc((GENRE[d.en.genre] || [d.en.genre])[0])} · ${esc(d.en.level)} · ${esc(d.en.theme)}</div></td><td><div class="pt">${esc(d.ko.title)}</div><div class="pm">${esc((GENRE[d.ko.genre] || [d.ko.genre])[0])} · ${esc(d.ko.theme)}</div></td><td>${d.write ? `<div class="pt">${esc(d.write.ko)}</div><div class="pm">${esc(d.write.en)}</div>` : ''}</td><td><div class="stk"></div></td></tr>`).join('')}</table>
-  <div class="how"><b>하루 순서</b> ① English 2쪽 → ② 국어 2쪽 → ③ 글쓰기 1쪽 · 요일별로 5장씩 묶어 두면 좋아요 · 다 하면 ⭐ 칸에 스티커!</div></section>`;
+  <div class="how"><b>하루 순서</b> ① English 2쪽 → ② 국어 2쪽 → ③ 글쓰기 1쪽 · 요일별로 5장씩 묶어 두면 좋아요</div></section>`;
 }
 function answers(ls) {
   const one = U => `Pop: ${esc(U.pop_quiz.answer)} · A ${U.main_idea.answer + 1} · B ${U.check.map(c => c.answer + 1).join(',')} · C ${U.choose.map(c => ABC[c.answer]).join(',')} · Word: ${U.word_zone.map(w => esc(w.options[w.answer])).join(', ')} · Wrap: ${U.wrap_up.answers.map(i => ABC[i]).join('-')}`;
@@ -130,7 +141,7 @@ function answers(ls) {
 const pages = (lessons.length > 1 ? cover(lessons) : '') + lessons.map(d => studentPage(d, d.en, 'en') + workPage(d, d.en, 'en') + studentPage(d, d.ko, 'ko') + workPage(d, d.ko, 'ko') + writePage(d)).join('') + (lessons.length > 1 ? answers(lessons) : '');
 
 const html = `<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&family=Fredoka:wght@500;600&family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Playfair+Display:wght@700;900&family=Gowun+Batang:wght@400;700&family=Jua&family=Gowun+Dodum&family=Fredoka:wght@500;600&family=Andika:wght@400;700&display=swap" rel="stylesheet">
 <style>${SCENE_CSS}
 .scene .it{filter:none!important;animation:none!important}
 @page{size:A4;margin:10mm}
@@ -217,6 +228,44 @@ footer{font-size:6.5pt;color:#aaa5b4;margin-top:auto;padding-top:2mm;line-height
 .stk{width:10mm;height:10mm;border-radius:50%;border:.4mm solid #ddd;margin:auto}
 .how{margin-top:6mm;font-size:10pt;color:#555;line-height:1.6}
 .key h2{font-family:'Jua';font-weight:400;font-size:16pt}.kd{font-size:8.5pt;border-bottom:.3mm solid #eee;padding:1.8mm 0;line-height:1.5}
+
+/* ===== newspaper look ===== */
+.mast{display:flex;align-items:baseline;gap:3mm;font-family:'Gowun Batang','Playfair Display',serif;font-size:8.5pt;color:#2a2833;border-top:1.1mm solid #2a2833;border-bottom:.3mm solid #2a2833;padding:1mm 0 .8mm;margin-bottom:2mm;position:relative}
+.mast:before{content:"";position:absolute;left:0;right:0;top:-2.2mm;border-top:.3mm solid #2a2833}
+.mast .np{font-family:'Black Han Sans','Jua';font-size:11pt;letter-spacing:.3mm}
+.mast .no{margin-left:auto;color:#6d6a78}
+.mast .dt{font-weight:700;border-left:.3mm solid #2a2833;padding-left:3mm}
+.kick{display:flex;align-items:center;gap:3mm;margin-bottom:1.5mm;font-size:9pt;color:#6d6a78}
+.kick .chip,.lead .chip{background:var(--g,#ff6f86);color:#fff;font-weight:700;padding:.8mm 3mm;border-radius:1mm;font-family:'Gowun Dodum',sans-serif;font-size:9pt;display:inline-block}
+.hl{font-family:'Playfair Display','Black Han Sans',serif;font-weight:900;font-size:25pt;line-height:1.08;margin:0 0 .5mm;color:#1d1b24;letter-spacing:-.2mm}
+.ko .hl{font-family:'Black Han Sans','Jua',sans-serif;font-weight:400;font-size:24pt;letter-spacing:0}
+.deck{font-family:'Gowun Batang',serif;font-size:11.5pt;color:#555;border-bottom:.3mm solid #2a2833;padding-bottom:1.5mm;margin-bottom:2mm}
+.herof{margin:0;flex:none}
+.herof .hero{height:54mm;border-radius:0;border:.3mm solid #2a2833}
+.hc{font-family:'Gowun Batang',serif;font-size:8pt;color:#555;margin:1mm 0 0;line-height:1.35}.hc i{font-style:normal;color:#9a95a6;margin-left:1.5mm}
+.by{font-family:'Gowun Batang',serif;font-size:8.5pt;color:#6d6a78;margin-top:2mm;letter-spacing:.2mm}
+.by:before{content:"";display:inline-block;width:8mm;border-top:.5mm solid var(--g);vertical-align:middle;margin-right:2mm}
+.body{margin-top:1.5mm;grid-template-columns:1fr 52mm}
+.en .passage p:first-of-type:first-letter{float:left;font-family:'Black Han Sans','Playfair Display',serif;font-size:36pt;line-height:.9;padding:1.2mm 2mm 0 0;color:var(--g);font-family:'Playfair Display',serif;font-weight:900}
+.start{background:#faf7ef;border-left:1.2mm solid var(--g);padding:2mm 3mm}
+aside{border-left:0;padding-left:0;border:.4mm solid #2a2833;border-top-width:1.1mm;padding:2.5mm 3mm;background:#fff}
+.sh{font-family:'Gowun Batang',serif!important;font-weight:700!important;color:#2a2833;border-bottom:.3mm solid #2a2833;padding-bottom:.8mm}
+.know{background:#fff6cf;border:.3mm dashed #c9a400}
+.wb h2,.wr h2{font-family:'Gowun Batang','Jua',serif!important;font-weight:700!important;color:#2a2833;border-top:.8mm solid var(--g);border-bottom:.3mm solid #2a2833;padding:.4mm 0;margin-top:1.4mm;margin-bottom:1mm!important}
+.wr h2 small{font-weight:400}
+.verse{background:#faf7ef;border:.4mm solid #2a2833;border-radius:0;border-top-width:1.1mm}
+.vk{font-family:'Black Han Sans','Jua'!important}
+.cv-mast{border-top:1.6mm solid #2a2833;border-bottom:.4mm solid #2a2833;padding:2mm 0 3mm;text-align:center;margin-bottom:4mm;position:relative}
+.cv-mast:before{content:"";position:absolute;left:0;right:0;top:-3.6mm;border-top:.4mm solid #2a2833}
+.cv-mast .ed{display:flex;justify-content:space-between;font-family:'Gowun Batang',serif;font-size:9pt;border-bottom:.3mm solid #2a2833;padding-bottom:1.5mm}
+.cv-mast h1{font-family:'Black Han Sans','Jua';font-weight:400;font-size:54pt;margin:2mm 0 0;line-height:1.1;color:#1d1b24}
+.cv-mast .tag{font-family:'Fredoka';font-weight:600;font-size:9pt;letter-spacing:.8mm;color:#ff6f86}
+.lead{display:grid;grid-template-columns:1.25fr 1fr;gap:6mm;margin-bottom:4mm}
+.lead .leadtx h2{font-family:'Playfair Display','Black Han Sans';font-weight:900;font-size:21pt;line-height:1.1;margin:2mm 0 1mm}
+.lead .leadtx p{font-size:10pt;line-height:1.6;color:#444;font-family:'Gowun Batang',serif}
+.sect{font-family:'Gowun Batang',serif;font-weight:700;font-size:11pt;border-top:.8mm solid #ff6f86;border-bottom:.3mm solid #2a2833;padding:1mm 0;margin-bottom:1mm}
+.plan th{font-family:'Gowun Batang',serif;font-weight:700;color:#2a2833;border-bottom:.4mm solid #2a2833}
+.key h2{font-family:'Black Han Sans','Jua'}
 </style></head><body>${pages}</body></html>`;
 
 (async () => {
