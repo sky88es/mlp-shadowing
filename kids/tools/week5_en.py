@@ -5,11 +5,11 @@ EN["2026-12-07"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Movies", "title": "Meet the K-Pop Demon Hunters", "title_ko": "케이팝 데몬 헌터스를 만나요",
  "lets_start": {"q": "Have you seen KPop Demon Hunters?", "q_ko": "케이팝 데몬 헌터스를 본 적이 있나요?", "options": ["Yes, I have!", "Not yet."]},
  "new_words": [{"word": "movie", "meaning": "영화", "emoji": "🎬"}, {"word": "band", "meaning": "(노래하는) 그룹", "emoji": "🎤"}, {"word": "secret", "meaning": "비밀의", "emoji": "🤫"}, {"word": "hunter", "meaning": "사냥꾼", "emoji": "🏹"}, {"word": "fans", "meaning": "팬, 응원하는 사람들", "emoji": "🙌"}, {"word": "brave", "meaning": "용감한", "emoji": "🦁"}],
- "hero": {"photo": P("photos/2026-12-07-en3.jpg", "aespa, a real K-pop girl group, on stage", "실제 케이팝 걸그룹 에스파의 무대"), "scene": {"bg": "night", "items": [["🎤", 50, 60, 30]]}},
+ "hero": {"photo": {**P("photos/2026-12-07-en3.jpg", "The movie poster: HUNTR/X, with Rumi in the middle", "영화 포스터: 가운데가 루미, 양옆이 미라와 조이"), "fit": "contain", "bg": "#1d1830"}, "scene": {"bg": "night", "items": [["🎤", 50, 60, 30]]}},
  "passage": [
   {"text": "KPop Demon Hunters is a **movie** from 2025. It is about three girls. They are a K-pop **band**, and they are also **secret** demon **hunters**! The story happens in Seoul.", "ko": "케이팝 데몬 헌터스는 2025년 영화예요. 세 소녀의 이야기예요. 이 소녀들은 케이팝 그룹이면서 비밀 악마 사냥꾼이기도 해요! 이야기는 서울에서 펼쳐져요.", "photo": P("photos/2026-12-07-en.jpg", "Seoul at night, where the story happens", "이야기의 무대, 밤의 서울")},
-  {"text": "Rumi, Mira, and Zoey sing for their **fans**. Their music keeps a magic shield strong. The shield keeps the demons away.", "ko": "루미, 미라, 조이는 팬들을 위해 노래해요. 그들의 음악은 마법 방패를 튼튼하게 지켜요. 방패는 악마를 막아 줘요."},
-  {"text": "A rival band of demons wants to steal their fans. The girls must be **brave**. In the end, they sing together, and the demons lose.", "ko": "악마 라이벌 그룹이 팬들을 빼앗으려 해요. 소녀들은 용감해야 해요. 마지막에 함께 노래하고, 악마들은 지고 말아요.", "photo": P("photos/2026-12-07-en2.jpg", "A tiger — the movie has a funny tiger, too!", "영화에도 재미있는 호랑이가 나와요")}
+  {"text": "Rumi, Mira, and Zoey sing for their **fans**. Their music keeps a magic shield strong. The shield keeps the demons away.", "ko": "루미, 미라, 조이는 팬들을 위해 노래해요. 그들의 음악은 마법 방패를 튼튼하게 지켜요. 방패는 악마를 막아 줘요.", "photo": P("photos/2026-12-07-en4.jpg", "A fan dressed as Rumi, with her long purple braid", "긴 보라색 머리를 땋은 루미로 변신한 팬")},
+  {"text": "A rival band of demons wants to steal their fans. The girls must be **brave**. In the end, they sing together, and the demons lose.", "ko": "악마 라이벌 그룹이 팬들을 빼앗으려 해요. 소녀들은 용감해야 해요. 마지막에 함께 노래하고, 악마들은 지고 말아요."}
  ],
  "pop_quiz": {"q": "The girls are a K-pop ___ and secret hunters.", "answer": "band"},
  "you_know": {"emoji": "🐯", "text": "The movie has a tiger and a magpie. In old Korean paintings, tigers and magpies are lucky animals!", "text_ko": "영화에는 호랑이와 까치가 나와요. 옛 우리나라 그림에서 호랑이와 까치는 복을 주는 동물이에요!"},

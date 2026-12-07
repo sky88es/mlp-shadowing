@@ -52,8 +52,10 @@
   "hero": {
    "photo": {
     "src": "photos/2026-12-07-en3.jpg",
-    "caption": "aespa, a real K-pop girl group, on stage",
-    "caption_ko": "실제 케이팝 걸그룹 에스파의 무대"
+    "caption": "The movie poster: HUNTR/X, with Rumi in the middle",
+    "caption_ko": "영화 포스터: 가운데가 루미, 양옆이 미라와 조이",
+    "fit": "contain",
+    "bg": "#1d1830"
    },
    "scene": {
     "bg": "night",
@@ -79,16 +81,16 @@
    },
    {
     "text": "Rumi, Mira, and Zoey sing for their **fans**. Their music keeps a magic shield strong. The shield keeps the demons away.",
-    "ko": "루미, 미라, 조이는 팬들을 위해 노래해요. 그들의 음악은 마법 방패를 튼튼하게 지켜요. 방패는 악마를 막아 줘요."
+    "ko": "루미, 미라, 조이는 팬들을 위해 노래해요. 그들의 음악은 마법 방패를 튼튼하게 지켜요. 방패는 악마를 막아 줘요.",
+    "photo": {
+     "src": "photos/2026-12-07-en4.jpg",
+     "caption": "A fan dressed as Rumi, with her long purple braid",
+     "caption_ko": "긴 보라색 머리를 땋은 루미로 변신한 팬"
+    }
    },
    {
     "text": "A rival band of demons wants to steal their fans. The girls must be **brave**. In the end, they sing together, and the demons lose.",
-    "ko": "악마 라이벌 그룹이 팬들을 빼앗으려 해요. 소녀들은 용감해야 해요. 마지막에 함께 노래하고, 악마들은 지고 말아요.",
-    "photo": {
-     "src": "photos/2026-12-07-en2.jpg",
-     "caption": "A tiger — the movie has a funny tiger, too!",
-     "caption_ko": "영화에도 재미있는 호랑이가 나와요"
-    }
+    "ko": "악마 라이벌 그룹이 팬들을 빼앗으려 해요. 소녀들은 용감해야 해요. 마지막에 함께 노래하고, 악마들은 지고 말아요."
    }
   ],
   "pop_quiz": {
