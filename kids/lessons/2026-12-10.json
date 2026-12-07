@@ -4,17 +4,17 @@
  "day": 26,
  "weekday": "목",
  "en": {
-  "genre": "Fiction",
-  "level": "Bricks 100",
-  "theme": "Adventure",
-  "title": "Kai the Little Ninja",
-  "title_ko": "꼬마 닌자 카이",
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Toys & Shows",
+  "title": "Meet the Ninja of Ninjago",
+  "title_ko": "닌자고의 닌자들을 만나요",
   "lets_start": {
-   "q": "Can you walk without any sound?",
-   "q_ko": "소리 없이 걸을 수 있나요?",
+   "q": "Do you know LEGO Ninjago?",
+   "q_ko": "레고 닌자고를 알고 있나요?",
    "options": [
-    "Yes, I can!",
-    "I will try!"
+    "Yes, I love it!",
+    "Not yet."
    ]
   },
   "new_words": [
@@ -24,36 +24,36 @@
     "emoji": "🥷"
    },
    {
-    "word": "balance",
-    "meaning": "균형을 잡다",
-    "emoji": "⚖️"
+    "word": "team",
+    "meaning": "팀, 한편",
+    "emoji": "🤝"
    },
    {
-    "word": "quiet",
-    "meaning": "조용한",
-    "emoji": "🤫"
+    "word": "power",
+    "meaning": "힘, 특별한 능력",
+    "emoji": "💪"
    },
    {
-    "word": "sneak",
-    "meaning": "살금살금 가다",
-    "emoji": "👣"
+    "word": "fire",
+    "meaning": "불",
+    "emoji": "🔥"
    },
    {
-    "word": "cookie",
-    "meaning": "쿠키",
-    "emoji": "🍪"
+    "word": "lightning",
+    "meaning": "번개",
+    "emoji": "⚡"
    },
    {
-    "word": "whisper",
-    "meaning": "속삭이다",
-    "emoji": "🗣️"
+    "word": "spin",
+    "meaning": "빙글빙글 돌다",
+    "emoji": "🌀"
    }
   ],
   "hero": {
    "photo": {
     "src": "photos/2026-12-10-en.jpg",
-    "caption": "Ninja clothes at a museum in Japan",
-    "caption_ko": "일본 박물관에 전시된 닌자 옷"
+    "caption": "Opening day of Ninjago World at LEGOLAND Billund, Denmark",
+    "caption_ko": "덴마크 레고랜드 닌자고 월드가 문을 연 날"
    },
    "scene": {
     "bg": "night",
@@ -69,65 +69,62 @@
   },
   "passage": [
    {
-    "text": "Kai wants to be a **ninja**. Every day, he trains in the garden. First, he learns to **balance** on one foot.",
-    "ko": "카이는 닌자가 되고 싶어요. 매일 마당에서 훈련해요. 먼저 한 발로 균형 잡는 법을 배워요."
+    "text": "Ninjago is a LEGO world full of **ninja**. It began as LEGO sets in 2011. Then it became a TV show, a movie, and video games."
    },
    {
-    "text": "Next, he learns to be **quiet**. Step, step, step. No sound! Kai **sneaks** past his sleeping dog.",
-    "ko": "다음에는 조용히 하는 법을 배워요. 사뿐, 사뿐, 사뿐. 소리가 안 나요! 카이는 자는 강아지 옆을 살금살금 지나가요.",
+    "text": "The ninja are a **team**. Each ninja has a color and a **power**. Kai is red and uses **fire**. Jay is blue and uses **lightning**. Lloyd is the Green Ninja.",
     "photo": {
      "src": "photos/2026-12-10-en2.jpg",
-     "caption": "Ninja tools called shuriken",
-     "caption_ko": "닌자가 쓰던 도구, 수리검"
+     "caption": "A big LEGO figure of Kai, the red ninja",
+     "caption_ko": "빨간 닌자 카이의 커다란 레고 인형"
     }
    },
    {
-    "text": "At night, Kai tiptoes to the kitchen. He finds one **cookie**. Crunch! \"Who is there?\" asks Mom. \"Just a ninja,\" Kai **whispers**.",
-    "ko": "밤이 되자 카이는 까치발로 부엌에 가요. 쿠키 하나를 찾았어요. 오독! \"거기 누구니?\" 엄마가 물어요. \"그냥 닌자예요.\" 카이가 속삭여요."
+    "text": "Their teacher is Master Wu. He teaches them Spinjitzu. The ninja **spin** fast, like a tornado! They work together to keep Ninjago safe."
    }
   ],
   "pop_quiz": {
-   "q": "Kai learns to ___ on one foot.",
-   "answer": "balance"
+   "q": "Kai is the red ninja. He uses ___.",
+   "answer": "fire"
   },
   "you_know": {
    "emoji": "🏯",
-   "text": "Real ninjas lived in Japan long ago. Many were spies who moved quietly and watched carefully.",
-   "text_ko": "진짜 닌자는 아주 오래전 일본에 살았어요. 조용히 움직이며 살펴보는 정탐꾼이 많았어요."
+   "text": "Some LEGOLAND parks have a Ninjago World. Kids can train like ninja there!",
+   "text_ko": "어떤 레고랜드에는 닌자고 월드가 있어서 아이들이 닌자처럼 훈련해 볼 수 있어요!"
   },
   "main_idea": {
-   "q": "This story is about ___.",
+   "q": "This passage is about ___.",
    "options": [
-    "a boy who trains to be a ninja",
-    "a boy who flies to the moon"
+    "a LEGO world of ninja with special powers",
+    "how to bake cookies"
    ],
    "answer": 0
   },
   "check": [
    {
-    "q": "What does Kai learn first?",
+    "q": "What color is Kai?",
     "options": [
      [
-      "⚖️",
-      "to balance on one foot"
+      "🔴",
+      "red"
      ],
      [
-      "🏊",
-      "to swim"
+      "🟢",
+      "green"
      ]
     ],
     "answer": 0
    },
    {
-    "q": "What does Kai find in the kitchen?",
+    "q": "Who is the ninja's teacher?",
     "options": [
      [
-      "🍪",
-      "a cookie"
+      "🧓",
+      "Master Wu"
      ],
      [
-      "🐍",
-      "a snake"
+      "🎅",
+      "Santa"
      ]
     ],
     "answer": 0
@@ -135,73 +132,73 @@
   ],
   "choose": [
    {
-    "q": "Kai sneaks past his sleeping ___.",
+    "q": "Ninjago began as LEGO sets in ___.",
     "choices": [
-     "dog",
-     "teacher",
-     "robot"
+     "2011",
+     "1911",
+     "2051"
     ],
     "answer": 0
    },
    {
-    "q": "Kai tries to be very ___.",
+    "q": "Jay uses ___.",
     "choices": [
-     "quiet",
-     "loud",
-     "slow"
+     "lightning",
+     "water",
+     "snow"
     ],
     "answer": 0
    },
    {
-    "q": "At the end, Kai says he is just a ___.",
+    "q": "The ninja work ___ to keep Ninjago safe.",
     "choices": [
-     "ninja",
-     "cat",
-     "ghost"
+     "together",
+     "alone",
+     "slowly"
     ],
     "answer": 0
    }
   ],
   "word_zone": [
    {
-    "emoji": "🤫",
-    "sentence": "Please be ___ in the library.",
+    "emoji": "🔥",
+    "sentence": "Don't touch the ___. It is hot!",
     "options": [
-     "quiet",
-     "whisper"
+     "fire",
+     "team"
     ],
     "answer": 0
    },
    {
-    "emoji": "👣",
-    "sentence": "The cat will ___ up to the bird.",
+    "emoji": "⚡",
+    "sentence": "I saw ___ in the dark sky.",
     "options": [
-     "sneak",
-     "balance"
-    ],
-    "answer": 0
-   },
-   {
-    "emoji": "🍪",
-    "sentence": "I ate a chocolate ___.",
-    "options": [
-     "cookie",
+     "lightning",
      "ninja"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🌀",
+    "sentence": "My top can ___ very fast.",
+    "options": [
+     "spin",
+     "power"
     ],
     "answer": 0
    }
   ],
   "wrap_up": {
-   "title": "Story Map",
+   "title": "Ninja Chart",
    "heads": [
-    "Beginning",
-    "Middle",
-    "End"
+    "Kai",
+    "Jay",
+    "Lloyd"
    ],
    "choices": [
-    "Kai trains to balance.",
-    "Kai learns to sneak quietly.",
-    "Kai finds a cookie at night."
+    "the red ninja of fire",
+    "the blue ninja of lightning",
+    "the Green Ninja"
    ],
    "answers": [
     0,
@@ -210,11 +207,11 @@
    ]
   },
   "talk": {
-   "q": "What secret mission would you like to do?",
-   "q_ko": "어떤 비밀 임무를 하고 싶나요?",
-   "frame": "My secret mission is to ___."
+   "q": "If you were a ninja, what color and power would you have?",
+   "q_ko": "내가 닌자라면 어떤 색깔과 힘을 갖고 싶나요?",
+   "frame": "I would be the ___ ninja with ___ power."
   },
-  "sources": "창작 이야기 (닌자 이야기는 Wikipedia 'Ninja' 항목을 확인해 씀)"
+  "sources": "LEGO.com Ninjago, Wikipedia (Ninjago)를 확인해 새로 씀"
  },
  "ko": {
   "genre": "이야기",
@@ -262,8 +259,8 @@
   ],
   "hero": {
    "photo": {
-    "src": "photos/2026-12-10-ko2.jpg",
-    "caption_ko": "우리나라 옛 초가집"
+    "src": "photos/2026-12-10-ko.jpg",
+    "caption_ko": "도깨비 얼굴이 새겨진 신라 시대 기와. 나쁜 기운을 막아 준다고 믿었어요"
    },
    "scene": {
     "bg": "night",
@@ -282,7 +279,11 @@
     "text": "옛날에 마음씨 착한 **나무꾼**이 산에서 **도깨비**들을 만났어요. 도깨비들은 **방망이**를 흔들며 \"**뚝딱!**\" 하고 외치고 있었어요. 그러자 맛있는 음식이 나왔어요."
    },
    {
-    "text": "도깨비들은 나무꾼이 마음에 들어 방망이를 선물했어요. 나무꾼은 집에 와서 \"뚝딱!\" 하고 외쳤어요. 음식이 가득 나왔고, 나무꾼은 **이웃**과 나누어 먹었어요."
+    "text": "도깨비들은 나무꾼이 마음에 들어 방망이를 선물했어요. 나무꾼은 집에 와서 \"뚝딱!\" 하고 외쳤어요. 음식이 가득 나왔고, 나무꾼은 **이웃**과 나누어 먹었어요.",
+    "photo": {
+     "src": "photos/2026-12-10-ko2.jpg",
+     "caption_ko": "나무꾼이 살았을 것 같은 옛 초가집"
+    }
    },
    {
     "text": "그 소문을 들은 **욕심**쟁이가 방망이를 훔치러 갔어요. 하지만 도깨비에게 들켜 혼쭐이 났어요. 나눌 줄 아는 사람에게 복이 와요."
@@ -425,14 +426,14 @@
   "sources": "우리나라 전래동화(공유 저작물)를 초1 눈높이로 새로 씀"
  },
  "write": {
-  "ref_ko": "전도서 3장 1절",
-  "ref": "Ecclesiastes 3:1",
-  "ko": "다 때가 있어요.",
-  "en": "For everything there is a season",
+  "ref_ko": "요한복음 15장 17절",
+  "ref": "John 15:17",
+  "ko": "서로 사랑하라",
+  "en": "Love one another.",
   "words": [
-   "모든",
-   "때"
+   "서로",
+   "사랑"
   ],
-  "prompt": "지금 계절에 하고 싶은 일은?"
+  "prompt": "친구에게 사랑을 보여 줄 수 있는 방법은?"
  }
 }
