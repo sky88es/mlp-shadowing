@@ -1,5 +1,5 @@
 {
- "note": "월~금만 만들어요. 영어는 같은 주제를 Fiction(F)과 Nonfiction(NF)으로 짝지어 읽고, 국어는 영어와 겹치지 않는 완전히 다른 주제로(정보글·이야기·기사문·서평·속담·동시) 돌려요. 사진은 전부 실제 사진(Wikimedia Commons)만 써요.",
+ "note": "월~금만 만들어요. 영어는 같은 주제를 Fiction(F)과 Nonfiction(NF)으로 짝지어 읽고, 국어는 영어와 겹치지 않는 완전히 다른 주제로(정보글·이야기·기사문·서평·속담·동시) 돌려요. 사진은 전부 실제 사진(Wikimedia Commons)만 써요. 영어 Nonfiction 일부는 직업·인물(꿈과 노력)·과일 시리즈로 돌려요. 소재 은행: kids/topic_bank.json(약 200개).",
  "days": [
   {
    "date": "2026-11-09",
@@ -138,7 +138,7 @@
   },
   {
    "date": "2026-12-16",
-   "en": "[NF] How Bells Make Sound",
+   "en": "[NF] What Does a Professor Do?",
    "ko": "[이야기] 호랑이와 곶감"
   },
   {
@@ -148,7 +148,7 @@
   },
   {
    "date": "2026-12-18",
-   "en": "[NF] Winter Holidays Around the World",
+   "en": "[NF] Why Is a Mandarin Orange Sweet? (Fruit)",
    "ko": "[서평] 『구름빵』을 읽고"
   },
   {
@@ -163,7 +163,7 @@
   },
   {
    "date": "2026-12-23",
-   "en": "[NF] Why Do We Give Gifts?",
+   "en": "[NF] What Does an Actor Do?",
    "ko": "[이야기] 흥부와 놀부"
   },
   {
@@ -188,7 +188,7 @@
   },
   {
    "date": "2026-12-30",
-   "en": "[NF] Fireworks and Colors",
+   "en": "[NF] Kim Yuna: A Champion Skater (Person)",
    "ko": "[정보글] 김은 어떻게 만들까?"
   },
   {
@@ -213,7 +213,7 @@
   },
   {
    "date": "2027-01-06",
-   "en": "[NF] Germs and Washing Hands",
+   "en": "[NF] What Does a Doctor Do?",
    "ko": "[이야기] 해와 달이 된 오누이"
   },
   {
@@ -223,7 +223,7 @@
   },
   {
    "date": "2027-01-08",
-   "en": "[NF] Sleep and Your Brain",
+   "en": "[NF] Where Does an Apple Come From? (Fruit)",
    "ko": "[속담] 낮말은 새가 듣고 밤말은 쥐가 듣는다"
   },
   {
@@ -238,7 +238,7 @@
   },
   {
    "date": "2027-01-13",
-   "en": "[NF] How Skis Work",
+   "en": "[NF] Lee Sang-hwa: A Speed Skating Star (Person)",
    "ko": "[이야기] 선녀와 나무꾼"
   },
   {
@@ -248,7 +248,7 @@
   },
   {
    "date": "2027-01-15",
-   "en": "[NF] Why Do Athletes Warm Up?",
+   "en": "[NF] Why Are Strawberries Red? (Fruit)",
    "ko": "[속담] 소 잃고 외양간 고친다"
   },
   {
@@ -263,7 +263,7 @@
   },
   {
    "date": "2027-01-20",
-   "en": "[NF] Why Do We Bow?",
+   "en": "[NF] What Does a Chef Do?",
    "ko": "[이야기] 콩쥐팥쥐"
   },
   {
@@ -288,7 +288,7 @@
   },
   {
    "date": "2027-01-27",
-   "en": "[NF] Why Does the Moon Change Shape?",
+   "en": "[NF] What Does an Astronaut Do?",
    "ko": "[이야기] 은혜 갚은 까치"
   },
   {
@@ -298,7 +298,7 @@
   },
   {
    "date": "2027-01-29",
-   "en": "[NF] How Fast Does Light Travel?",
+   "en": "[NF] Why Is a Banana Yellow? (Fruit)",
    "ko": "[서평] 『강아지똥』을 읽고"
   }
  ]
