@@ -1,0 +1,270 @@
+{
+ "date": "2026.12.08",
+ "sections": [
+  {
+   "section": "Office\n오피스",
+   "items": [
+    {
+     "title": "\"객실 모자란다\"…글로벌 큰손들, 오피스 뜯어고쳐 호텔로 개조",
+     "media": "한국경제",
+     "url": "https://www.hankyung.com/article/2026120748151"
+    },
+    {
+     "title": "DL, 'D타워 효제' 준공 전 엑시트 시동…내년 1월 매각입찰 [fn마켓워치]",
+     "media": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612070902389730"
+    },
+    {
+     "title": "포레스트파트너스-벤처스, 290억에 논현 신사옥 입주",
+     "media": "딜사이트",
+     "url": "https://dealsite.co.kr/articles/174157"
+    },
+    {
+     "title": "신규 분양 멈춰도 공실 여전⋯지식산업센터 '출구 찾기' 난항",
+     "media": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2655880"
+    },
+    {
+     "title": "IMF때 28억 사들인 '양재역 서장훈 빌딩' 450억에 매물로",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04250886645676224&mediaCodeNo=257"
+    }
+   ]
+  },
+  {
+   "section": "Housing\n주택",
+   "items": [
+    {
+     "title": "11월 서울 아파트 매매 상승거래 비중 6개월만에 절반 아래로",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261207024200003"
+    },
+    {
+     "title": "[단독] 서울서만 7만건 토지거래허가⋯ 실거주 조사 구멍 투성",
+     "media": "국민일보",
+     "url": "https://www.kmib.co.kr/article/20261207501813"
+    },
+    {
+     "title": "부동산에 지갑 닫는 부자들…15억 초과 아파트 거래 30% 급감",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03863846645676224&mediaCodeNo=257"
+    },
+    {
+     "title": "경기도, 토허구역 아파트 실거주 조사…카드 내역 등 확인",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261204138000061"
+    }
+   ]
+  },
+  {
+   "section": "Retail\n리테일",
+   "items": [
+    {
+     "title": "대형 유통사, 창고형약국 유치전…지역 약국 먹구름",
+     "media": "데일리팜",
+     "url": "https://www.dailypharm.com/user/news/345420"
+    },
+    {
+     "title": "\"월세만 믿었는데…\" 72억 건물, 두 달 만에 52억 매물로",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01826966645676224&mediaCodeNo=257"
+    },
+    {
+     "title": "[우리동네 부동산] 지하철역 코앞인데 공실에 허우적… 초역세권 상가의 역설",
+     "media": "중부일보",
+     "url": "https://www.joongboo.com/news/articleView.html?idxno=363744710"
+    },
+    {
+     "title": "아워홈 품에 안긴 '벤슨', 30호점 출점…내년 가맹사업 본격화",
+     "media": "아이뉴스24",
+     "url": "http://www.inews24.com/view/2034557"
+    }
+   ]
+  },
+  {
+   "section": "Development, Reits, Fund\n부동산개발 및 리츠,펀드",
+   "items": [
+    {
+     "title": "인천 가정·가좌동 일대 재개발구역 지정…3천400세대 규모",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261207064100065"
+    },
+    {
+     "title": "내방역세권 재개발 사업 통합심의 통과…강남권 첫 신탁방식",
+     "media": "뉴스1",
+     "url": "https://www.news1.kr/realestate/general/6378356"
+    },
+    {
+     "title": "건축물 3동에 발목 잡힌 재개발···‘동후암2구역’ 신통기획 무산 위기",
+     "media": "시사저널e",
+     "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425613"
+    },
+    {
+     "title": "지방 미분양 5만 가구 재돌파…가격 괴리에 CR리츠·LH '공회전'",
+     "media": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/article/Economy/2026/12/202612070821057952d6c92cbcc5_1"
+    },
+    {
+     "title": "'저온 물류센터' 다시 보는 글로벌 큰손…인천 원창 1580억에 인수 [fn마켓워치]",
+     "media": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612071444242282"
+    },
+    {
+     "title": "우리투자증권, 대형사 제치고 8000억 데이터센터 따냈다",
+     "media": "딜사이트",
+     "url": "https://dealsite.co.kr/articles/174213"
+    },
+    {
+     "title": "압구정현대 옆에 데이터센터 짓는다고?…1473억 들인 DB하이텍의 계산",
+     "media": "땅집고",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120401895.html"
+    }
+   ]
+  },
+  {
+   "section": "Real Estate Trend\n부동산트랜드: 경매시장",
+   "items": [
+    {
+     "title": "11월 전국 아파트 경매건수 올해 최다…서울은 경쟁 둔화",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261207062200003"
+    },
+    {
+     "title": "“경매시장은 집값 바로미터…2022년 조정 장세 재연 가능성 커”",
+     "media": "서울경제",
+     "url": "https://www.sedaily.com/article/20123268"
+    },
+    {
+     "title": "11월 대구 아파트 경매물건 25년 만에 최다 ‘무슨일?’",
+     "media": "영남일보",
+     "url": "https://www.yeongnam.com/web/view.php?key=20261207027015153"
+    },
+    {
+     "title": "전남광주 ‘영끌족’ 이자 부담 비상…아파트 경매도 급증",
+     "media": "남도일보",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=931548"
+    },
+    {
+     "title": "서울 고급 실버타운의 처참한 현실…137가구 중 120가구 경매[르포]",
+     "media": "땅집고",
+     "url": "https://realty.chosun.com/site/data/html_dir/2026/12/04/2026120402492.html"
+    }
+   ]
+  },
+  {
+   "section": "Start-up\n스타트업",
+   "items": [
+    {
+     "title": "[VC 캘린더] [11월30~12월6] 콘텐츠 기업 강세…뮤즈엠·채널톡·로커스 수백억 벤처자금",
+     "media": "딜사이트",
+     "url": "https://dealsite.co.kr/articles/174193"
+    },
+    {
+     "title": "세종시, 405억원 규모 ‘행정수도 완성 펀드’ 출범…벤처투자 생태계 키운다",
+     "media": "동양일보",
+     "url": "https://www.dynews.co.kr/news/articleView.html?idxno=877271"
+    },
+    {
+     "title": "트러스테이, 일신건영 휴먼빌에 주거플랫폼 ‘노크타운’ 도입 협약",
+     "media": "지디넷코리아",
+     "url": "https://zdnet.co.kr/view/?no=20261207145713"
+    }
+   ]
+  },
+  {
+   "section": "Global News\n해외뉴스",
+   "items": [
+    {
+     "title": "中, 내년 경제정책 최우선에 내수·고용…증시 떠받치고 부동산 침체 막는다",
+     "media": "한국경제",
+     "url": "https://www.hankyung.com/article/202612074923i"
+    },
+    {
+     "title": "[중국 특징주] 中 완커, 2400억원대 채권 만기 또 연장…2029년까지 유예",
+     "media": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261207000388"
+    },
+    {
+     "title": "日 우정그룹, 우편 줄자 아파트 분양시장 기웃",
+     "media": "한국경제",
+     "url": "https://www.hankyung.com/article/2026120749341"
+    },
+    {
+     "title": "[르포]한국 '닮은꼴' 일본 부동산, AI로 새 길 '성큼'",
+     "media": "비즈워치",
+     "url": "https://news.bizwatch.co.kr/article/real_estate/2026/12/04/0024"
+    },
+    {
+     "title": "중남미는 데이터센터 '두 팔 벌려 환영'…\"美와 정반대\"",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02115606645676224&mediaCodeNo=257"
+    }
+   ]
+  },
+  {
+   "section": "Economic Trend & etc\n경제동향 및 기타",
+   "items": [
+    {
+     "title": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261207083700008"
+    },
+    {
+     "title": "여전채 금리 상승에…은행, 2금융권 대출액 첫 100조",
+     "media": "서울경제",
+     "url": "https://www.sedaily.com/article/20123691"
+    },
+    {
+     "title": "원/달러 환율 1,314.4원…장중 2년 2개월 만에 최저",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261207127400002"
+    },
+    {
+     "title": "정책대출로 내 집 마련도 첩첩산중…보금자리론 판매액 ‘뚝’",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03050406645676224&mediaCodeNo=257"
+    },
+    {
+     "title": "“고신용자도 퇴짜”…野, 가계대출 총량규제 법제화 추진",
+     "media": "서울경제",
+     "url": "https://www.sedaily.com/article/20123791"
+    },
+    {
+     "title": "공사비 기록행진 일단 꺾였지만… \"내년이 더 문제\"",
+     "media": "머니투데이",
+     "url": "https://www.mt.co.kr/estate/2026/12/07/2026120715053976042"
+    }
+   ]
+  },
+  {
+   "section": "Today’s Local Issues\n오늘의 지역 이슈: 제주특별자치도",
+   "items": [
+    {
+     "title": "제주 가구 평균 자산 전국 4위…부동산 비중 80%",
+     "media": "KBS",
+     "url": "https://news.kbs.co.kr/news/view.do?ncd=8731665"
+    },
+    {
+     "title": "역대 최대규모 제주 도시재생, 탑동에 지상 15층 신축 확정",
+     "media": "제주의소리",
+     "url": "https://www.jejusori.net/news/articleView.html?idxno=509038"
+    },
+    {
+     "title": "11일 만에 10억 팔았다…무신사·유니클로가 제주로 몰리는 이유",
+     "media": "세계일보",
+     "url": "https://www.segye.com/newsView/20261207502582"
+    },
+    {
+     "title": "\"제주도의회, 환경영향평가 중 건축물 철거 하원테크노캠퍼스 예산 전액 삭감하라\"",
+     "media": "헤드라인제주",
+     "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603355"
+    },
+    {
+     "title": "제주형 공공주택 미래 방향 모색…22일 'JPDC 공간복지포럼'",
+     "media": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261207_0003898173"
+    }
+   ]
+  }
+ ]
+}
