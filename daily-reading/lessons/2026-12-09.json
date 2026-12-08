@@ -1,0 +1,237 @@
+{
+ "day": 32,
+ "date": "2026-12-09 (Wed)",
+ "category": "K-CULTURE · SEOUL",
+ "level": "Intermediate",
+ "title": "Seoul's Sunday Treasure Hunt",
+ "title_ko": "서울의 일요일 보물찾기",
+ "source": {
+  "outlet": "CNN",
+  "title": "For Seoul's greatest shopping experience, head to the streets",
+  "url": "https://www.cnn.com/travel/seoul-sunday-street-market-intl-hnk"
+ },
+ "background_ko": "서울 동대문구 신설동과 종로구 동묘 일대에서는 거의 매주 일요일 거대한 길거리 벼룩시장이 열립니다. 빈티지 옷부터 오래된 전자제품까지 없는 게 없지요. CNN이 이 시장을 '서울 최고의 쇼핑 경험'으로 소개했습니다. (올봄 기사)",
+ "warmup_q": "벼룩시장이나 중고 가게에서 '보물'을 찾아본 적이 있나요?",
+ "lines": [
+  {
+   "en": "Every Sunday, / a huge street market / **appears** in Seoul.",
+   "ko": "매주 일요일, 서울에는 거대한 길거리 시장이 나타난다."
+  },
+  {
+   "en": "It **stretches** / for more than three miles / of streets and alleys.",
+   "ko": "그 시장은 5킬로미터가 넘는 길과 골목으로 뻗어 있다."
+  },
+  {
+   "en": "That's about 30 city blocks, / plus many small side streets.",
+   "ko": "그것은 도시 블록 약 30개에, 수많은 작은 골목이 더해진 규모다."
+  },
+  {
+   "en": "The market / is open almost every weekend, / all year **round**.",
+   "ko": "이 시장은 일 년 내내 거의 주말마다 열린다."
+  },
+  {
+   "en": "It **began** / with a flea market in Sinseol-dong.",
+   "ko": "그것은 신설동의 한 벼룩시장에서 시작되었다."
+  },
+  {
+   "en": "Then, / sellers on nearby streets / started opening their own sidewalk shops.",
+   "ko": "그 후 근처 거리의 상인들이 자신만의 노점을 열기 시작했다."
+  },
+  {
+   "en": "Little by little, / the market **spread** / into other neighborhoods.",
+   "ko": "조금씩, 시장은 다른 동네로 퍼져 나갔다."
+  },
+  {
+   "en": "The Dongmyo area / is famous for / its **vintage** clothes.",
+   "ko": "동묘 일대는 빈티지 옷으로 유명하다."
+  },
+  {
+   "en": "It's more **chaotic** / than Sinseol-dong, / but that's part of the fun.",
+   "ko": "그곳은 신설동보다 더 혼잡하지만, 그것도 재미의 일부다."
+  },
+  {
+   "en": "Young people and grandparents / shop **side by side**.",
+   "ko": "젊은이들과 할머니, 할아버지들이 나란히 쇼핑한다."
+  },
+  {
+   "en": "You might find / old cameras, / used books, / or a jacket from the 1990s.",
+   "ko": "오래된 카메라, 헌책, 혹은 1990년대 재킷을 발견할지도 모른다."
+  },
+  {
+   "en": "Officials sometimes try / to clear away sellers / without **permits**.",
+   "ko": "당국은 때때로 허가 없는 상인들을 정리하려고 한다."
+  },
+  {
+   "en": "But the market is so popular / that it always **comes back**.",
+   "ko": "하지만 시장은 너무 인기가 많아서 늘 다시 돌아온다."
+  },
+  {
+   "en": "For many visitors, / it's not just shopping / — it's a Sunday treasure hunt.",
+   "ko": "많은 방문객들에게 그것은 그저 쇼핑이 아니라 일요일의 보물찾기다."
+  },
+  {
+   "en": "Bring some cash, / wear comfortable shoes, / and enjoy getting lost.",
+   "ko": "현금을 조금 챙기고, 편한 신발을 신고, 길을 잃는 즐거움을 누려 보자."
+  }
+ ],
+ "words": [
+  {
+   "word": "appear",
+   "ipa": "/əˈpɪr/",
+   "pos": "v.",
+   "meaning": "나타나다",
+   "synonym": "show up",
+   "example": "A rainbow **appeared** after the rain."
+  },
+  {
+   "word": "stretch",
+   "ipa": "/stretʃ/",
+   "pos": "v.",
+   "meaning": "뻗어 있다, 이어지다",
+   "synonym": "extend",
+   "example": "The beach **stretches** for miles."
+  },
+  {
+   "word": "spread",
+   "ipa": "/spred/",
+   "pos": "v.",
+   "meaning": "퍼지다",
+   "synonym": "expand",
+   "example": "The news **spread** quickly."
+  },
+  {
+   "word": "vintage",
+   "ipa": "/ˈvɪntɪdʒ/",
+   "pos": "adj.",
+   "meaning": "빈티지의, 오래되고 멋스러운",
+   "synonym": "retro",
+   "example": "She loves **vintage** dresses."
+  },
+  {
+   "word": "chaotic",
+   "ipa": "/keɪˈɑːtɪk/",
+   "pos": "adj.",
+   "meaning": "혼란스러운, 어수선한",
+   "synonym": "messy",
+   "example": "The station was **chaotic** this morning."
+  },
+  {
+   "word": "permit",
+   "ipa": "/ˈpɜːrmɪt/",
+   "pos": "n.",
+   "meaning": "허가(증)",
+   "synonym": "license",
+   "example": "You need a **permit** to park here."
+  },
+  {
+   "word": "flea market",
+   "ipa": "/ˈfliː ˌmɑːrkɪt/",
+   "pos": "n.",
+   "meaning": "벼룩시장",
+   "synonym": "",
+   "example": "I bought this lamp at a **flea market**."
+  },
+  {
+   "word": "comfortable",
+   "ipa": "/ˈkʌmftəbl/",
+   "pos": "adj.",
+   "meaning": "편안한",
+   "synonym": "cozy",
+   "example": "Wear **comfortable** shoes for the trip."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "all year round",
+   "meaning": "일 년 내내",
+   "example": "This shop is open **all year round**."
+  },
+  {
+   "phrase": "little by little",
+   "meaning": "조금씩",
+   "example": "**Little by little**, my English got better."
+  },
+  {
+   "phrase": "side by side",
+   "meaning": "나란히",
+   "example": "We walked **side by side**."
+  },
+  {
+   "phrase": "come back",
+   "meaning": "돌아오다",
+   "example": "The old trend has **come back**."
+  },
+  {
+   "phrase": "get lost",
+   "meaning": "길을 잃다",
+   "example": "I always **get lost** in big markets."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "It's more chaotic than Sinseol-dong, **but that's part of the fun**.",
+   "note": "part of the fun: '재미의 일부'. 단점처럼 보이는 것을 긍정적으로 말할 때 자주 쓰는 표현."
+  },
+  {
+   "en": "The market is **so** popular **that** it always comes back.",
+   "note": "so + 형용사 + that: '너무 ~해서 …하다'. 결과를 나타냅니다."
+  },
+  {
+   "en": "Enjoy **getting lost**.",
+   "note": "enjoy + 동명사: enjoy 뒤에는 to부정사가 아니라 -ing가 옵니다."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the passage mainly about?",
+   "options": [
+    "A new shopping mall in Seoul",
+    "A huge Sunday street market in Seoul",
+    "How to start a business",
+    "A clothing factory"
+   ],
+   "answer": "ⓑ 서울의 거대한 일요일 길거리 시장"
+  },
+  {
+   "q": "How long is the market?",
+   "options": [
+    "About 1 mile",
+    "More than 3 miles",
+    "About 30 miles",
+    "Only 3 blocks"
+   ],
+   "answer": "ⓑ 3마일(약 5km) 이상 (2번 문장)"
+  },
+  {
+   "q": "What is the Dongmyo area famous for?",
+   "answer": "빈티지 옷 (8번 문장)"
+  },
+  {
+   "q": "T / F : The market is open only in summer.",
+   "answer": "F — 일 년 내내 거의 주말마다 (4번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "This café is busy all year ________.",
+   "answer": "round"
+  },
+  {
+   "sentence": "Little ________ little, the snow melted.",
+   "answer": "by"
+  },
+  {
+   "sentence": "Long skirts have come ________ this winter.",
+   "answer": "back"
+  },
+  {
+   "sentence": "You need a ________ to sell food on the street.",
+   "answer": "permit"
+  },
+  {
+   "sentence": "I found a cool ________ jacket at the market.",
+   "answer": "vintage"
+  }
+ ],
+ "output_task": "🗣 Speak: 8~15번 문장 쉐도잉 3회.\n✍️ Write: What would you look for at a flea market? (2문장, little by little 또는 side by side 사용)"
+}
