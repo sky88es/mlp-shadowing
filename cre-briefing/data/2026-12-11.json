@@ -1,0 +1,915 @@
+{
+ "date": "2026.12.11",
+ "weekday": "금",
+ "issue": 24,
+ "brief": {
+  "tag": "Development",
+  "headline": "코람코신탁, 제너시스BBQ 서울역 인근 신사옥 부지 1,700억대 인수 계약",
+  "lead": "코람코자산신탁이 제너시스BBQ가 신사옥용으로 2년 전 사들인 서울역 인근 오피스 개발 부지를 1,700억원대에 인수하는 매매계약을 맺었습니다. 앞서 MOU 단계에서는 연면적 1만평 미만 규모이며, 지방행정공제회가 투자를 검토하고 연내 클로징을 목표로 한다는 보도가 나왔습니다.",
+  "src": "조선비즈 · 12/9",
+  "url": "https://biz.chosun.com/stock/market_trend/2026/12/09/DGHVRLYARBBVNI2QBHHAPVCXVA/",
+  "points": [
+   {
+    "tag": "Rates",
+    "text": "미 연준이 12/9 기준금리를 0.25%p 올려 4.00~4.25%가 됐습니다(만장일치). 12/10 국고채 3년물은 3.628%, 10년물은 3.730%로 마감했지만, 지표물 교체 영향을 빼면 소폭 올랐습니다.",
+    "ref": "02"
+   },
+   {
+    "tag": "Office",
+    "text": "금리가 뛰자 오피스 투자자들이 자산을 까다롭게 고르고 있습니다. 공간을 '쓴 만큼 내는' 방식으로 이용 형태도 바뀌고 있습니다.",
+    "ref": "05"
+   },
+   {
+    "tag": "REITs",
+    "text": "상장리츠는 자산이 두 배가 될 때 시가총액은 35% 느는 데 그쳤고, 두 번째 금리 인상기에 차환이 몰립니다. 신한은행은 코람코라이프인프라리츠 최대주주에 올랐습니다.",
+    "ref": "05"
+   },
+   {
+    "tag": "Retail",
+    "text": "신축 단지 상가는 1년 렌트비 지원에도 공실이 이어지고, 이대 상권은 월세까지 낮아졌습니다. 스타벅스 광화문점은 임대차 만료로 24년 만에 문을 닫습니다.",
+    "ref": "05"
+   },
+   {
+    "tag": "Policy",
+    "text": "정부가 석문산단·AI 데이터센터 등 16.4조원 규모 기업투자 규제를 풀고, 개정세법으로 5년간 종부세 10.5조원 등 세수가 11.7조원 늘어납니다.",
+    "ref": "06"
+   }
+  ]
+ },
+ "indicators": {
+  "rates": [
+   {
+    "name": "기준금리",
+    "value": "3.25%",
+    "chg": "11/26 +25bp 인상",
+    "dir": "up",
+    "asof": "11/26",
+    "src": "한국금융신문",
+    "url": "https://www.fntimes.com/html/view.php?ud=202611261110132637179ad43907_18"
+   },
+   {
+    "name": "국고채 3년",
+    "value": "3.628%",
+    "chg": "-1.2bp · 지표물 교체",
+    "dir": "down",
+    "asof": "12/10",
+    "src": "재경일보(연합)",
+    "url": "https://news.jkn.co.kr/post/1156578"
+   },
+   {
+    "name": "국고채 10년",
+    "value": "3.730%",
+    "chg": "-4.6bp · 지표물 교체",
+    "dir": "down",
+    "asof": "12/10",
+    "src": "재경일보(연합)",
+    "url": "https://news.jkn.co.kr/post/1156578"
+   },
+   {
+    "name": "회사채 AA- 3년",
+    "value": "4.294%",
+    "chg": "+2.8bp (11/26) · 12/10 미확인",
+    "dir": "up",
+    "asof": "11/26",
+    "src": "베타뉴스",
+    "url": "https://www.betanews.net/article/view/beta202611260142"
+   },
+   {
+    "name": "CD 91일",
+    "value": "3.400%",
+    "chg": "+1.0bp (11/26) · 12/10 미확인",
+    "dir": "up",
+    "asof": "11/26",
+    "src": "베타뉴스",
+    "url": "https://www.betanews.net/article/view/beta202611260142"
+   },
+   {
+    "name": "은행채 5년",
+    "value": "4.656%",
+    "chg": "2년10개월 최고",
+    "dir": "up",
+    "asof": "10/15",
+    "src": "더팩트",
+    "url": "https://news.tf.co.kr/read/economy/2367462.htm"
+   }
+  ],
+  "note": "12/10 국고채 3년물은 3.628%(-1.2bp), 10년물은 3.730%(-4.6bp)로 마감했습니다. 다만 이날 지표물이 교체돼, 새 지표물 기준으로는 3년(26-12) 3.626%(+3.1bp), 10년(26-13) 3.731%(+3.6bp)로 올랐습니다. 간밤 미 연준이 기준금리를 0.25%p 올려 4.00~4.25%로 만든 영향입니다(12-0 만장일치, 2027년 말 점도표 중간값 4.6%). 회사채 AA- 3년과 CD 91일은 금통위 당일(11/26) 값이고, 신규 COFIX는 3.62%입니다.",
+  "chart": {
+   "title": "조달 금리 vs 오피스 캡레이트",
+   "sub": "진한 막대는 실제 딜 기준 선순위 조달 금리, 점선 화살표는 A급 오피스 캡레이트입니다. 막대가 캡레이트를 넘으면 네거티브 레버리지입니다.",
+   "max": 7.0,
+   "bars": [
+    {
+     "name": "국고채 3년",
+     "value": 3.628,
+     "note": "12/10"
+    },
+    {
+     "name": "회사채 AA- 3년",
+     "value": 4.294,
+     "note": "11/26"
+    },
+    {
+     "name": "오피스 선순위 (실제 딜)",
+     "value": 4.5,
+     "hl": true,
+     "note": "두산건설 사옥"
+    },
+    {
+     "name": "물류 선순위 (실제 딜)",
+     "value": 5.0,
+     "hl": true,
+     "note": "롯데 덕평 (변동)"
+    }
+   ],
+   "ref": {
+    "name": "A급 오피스 캡레이트",
+    "value": 4.3
+   }
+  },
+  "valuation": [
+   {
+    "name": "A급 오피스 캡레이트 (3Q)",
+    "value": "4.3%",
+    "note": "CBRE · 2Q 4.2%",
+    "url": "https://landvalueup.hankyung.com/valueupguide-20261110-0700"
+   },
+   {
+    "name": "A급 공실률 (3Q)",
+    "value": "3.1%",
+    "note": "CBRE · CBD 5.1 / GBD 1.0 / YBD 1.7",
+    "url": "https://www.fnnews.com/news/202610210939527638"
+   },
+   {
+    "name": "3Q 오피스 거래액",
+    "value": "6.2조원",
+    "note": "Savills",
+    "url": "https://en.fnnews.com/news/202610281136379610"
+   }
+  ]
+ },
+ "deals": [
+  {
+   "type": "Development",
+   "asset": "제너시스BBQ 신사옥 부지 (서울역 인근)",
+   "detail": "코람코자산신탁이 제너시스BBQ가 2년 전 사들인 서울역 인근 오피스 개발 부지를 1,700억원대에 인수하는 매매계약을 맺었습니다. 앞서 MOU 단계에서는 지방행정공제회가 투자를 검토하며 연내 클로징을 노린다는 보도가 있었습니다.",
+   "amount": "1,700억대",
+   "rate": "—",
+   "stage": "매매계약",
+   "src": "조선비즈 · 서울PI",
+   "url": "https://biz.chosun.com/stock/market_trend/2026/12/09/DGHVRLYARBBVNI2QBHHAPVCXVA/"
+  },
+  {
+   "type": "REITs",
+   "asset": "코람코라이프인프라리츠",
+   "detail": "신한은행이 코람코라이프인프라리츠의 최대주주에 올랐습니다.",
+   "amount": "—",
+   "rate": "—",
+   "stage": "최대주주 변경",
+   "src": "딜사이트",
+   "url": "https://dealsite.co.kr/articles/174393"
+  },
+  {
+   "type": "Retail",
+   "asset": "스타벅스 광화문점",
+   "detail": "임대차 계약이 끝나 24년 만에 문을 닫습니다.",
+   "amount": "—",
+   "rate": "—",
+   "stage": "임차 종료",
+   "src": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612090949537169"
+  }
+ ],
+ "levels": [
+  {
+   "asset": "오피스",
+   "level": "4% 중반",
+   "basis": "두산건설 사옥 4.5% · 평균 4.03% (2Q, 기존 대출 기준)"
+  },
+  {
+   "asset": "물류",
+   "level": "5% ~ 6%",
+   "basis": "롯데 덕평 인수 5.0% 변동(12/4) · NIC 6% 목표"
+  },
+  {
+   "asset": "호텔",
+   "level": "4%대 초반",
+   "basis": "호텔 리츠 선순위 전환 4.2% (삼성증권)"
+  },
+  {
+   "asset": "바이아웃",
+   "level": "선순위 5~6% · 중순위 7~9%",
+   "basis": "IB토마토"
+  }
+ ],
+ "research": {
+  "intro": "자문사·리서치센터·증권사·상장리츠의 최신 발표를 모았습니다. 하우스마다 조사 대상과 정의가 달라 수치를 그대로 비교할 수 없습니다. 원문 링크를 확인하세요.",
+  "chart": {
+   "title": "하우스별 서울 A급 오피스 공실률",
+   "sub": "진한 막대는 3Q26 발표, 연한 막대는 2Q26 최신치입니다. 조사 대상(프라임·A급·전체)과 권역 정의가 달라 단순 비교는 어렵습니다.",
+   "max": 8.0,
+   "bars": [
+    {
+     "name": "CBRE (3Q)",
+     "value": 3.1,
+     "hl": true,
+     "note": "A급 3대 권역"
+    },
+    {
+     "name": "Newmark (3Q)",
+     "value": 4.5,
+     "hl": true,
+     "note": "A급"
+    },
+    {
+     "name": "Savills (3Q)",
+     "value": 4.6,
+     "hl": true,
+     "note": "프라임"
+    },
+    {
+     "name": "Cushman (3Q)",
+     "value": 5.0,
+     "hl": true,
+     "note": "A급"
+    },
+    {
+     "name": "Colliers (2Q)",
+     "value": 4.9,
+     "note": "전체"
+    },
+    {
+     "name": "알스퀘어 (2Q)",
+     "value": 6.5,
+     "note": "서울 평균"
+    },
+    {
+     "name": "JLL (2Q)",
+     "value": 6.6,
+     "note": "전체 · CBD 12.3%"
+    }
+   ]
+  },
+  "reports": [
+   {
+    "house": "JLL",
+    "kind": "물류",
+    "period": "3Q26",
+    "title": "수도권 물류 공실률 13.1%로 하락, 4Q 신규 준공은 2개뿐",
+    "metrics": [
+     [
+      "수도권 물류 공실률",
+      "13.1% (-2.47%p)"
+     ],
+     [
+      "4Q 신규 준공",
+      "2개 (2019년 4Q 이후 최저)"
+     ]
+    ],
+    "note": "공급 절벽이 다가오면서 공실이 줄고 거래가 재개되고 있습니다.",
+    "src": "대한경제",
+    "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611111203159910568",
+    "ref": true
+   },
+   {
+    "house": "한국부동산원",
+    "kind": "상업용 임대동향",
+    "period": "3Q26",
+    "title": "전국 오피스 공실률 8.2%, 상가 공실 장기화",
+    "metrics": [
+     [
+      "오피스 공실률",
+      "8.2%"
+     ],
+     [
+      "일반 상가 공실률",
+      "13.7%"
+     ],
+     [
+      "중대형 / 소규모 상가",
+      "14.7% / 8.7%"
+     ],
+     [
+      "오피스 임대가격지수",
+      "+0.16%"
+     ]
+    ],
+    "note": "상가 임대가격지수는 0.02% 내려 전국적으로 하락세가 이어졌습니다.",
+    "src": "국제뉴스",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3736953",
+    "ref": true
+   },
+   {
+    "house": "CBRE",
+    "kind": "Hotel Report",
+    "period": "11/9",
+    "title": "서울 호텔 객실당 매매가 중위값 2배, 2027년까지 공급 공백",
+    "metrics": [
+     [
+      "객실당 중위가 (22~23 → 24~26)",
+      "2.5억 → 5억"
+     ],
+     [
+      "객실 공급 (~2032)",
+      "+7%"
+     ],
+     [
+      "보코 명동 객실당",
+      "약 6.4억"
+     ]
+    ],
+    "note": "2027년까지 기존 호텔을 사서 브랜드를 바꾸고, 2028~29년에 파는 밸류애드 전략을 제시했습니다.",
+    "src": "아시아경제",
+    "url": "https://view.asiae.co.kr/article/2026111012042993235",
+    "ref": true
+   },
+   {
+    "house": "야놀자리서치",
+    "kind": "숙박업 동향",
+    "period": "3Q26",
+    "title": "3분기 숙박업 전 부문 성장, 객실단가가 실적을 견인",
+    "metrics": [
+     [
+      "호텔·리조트 RevPAR (YoY)",
+      "+10.1%"
+     ],
+     [
+      "ADR / OCC (YoY)",
+      "+9.0% / +1.0%"
+     ],
+     [
+      "리조트 RevPAR",
+      "+25.2%"
+     ],
+     [
+      "4Q 호텔 OCC 전망지수",
+      "97.5"
+     ]
+    ],
+    "note": "외국인 수요는 서울과 부산 호텔에 집중됐습니다(체감 비율 서울 63%, 부산 81%). 서울 모텔은 RevPAR가 8.2% 줄었습니다.",
+    "src": "호텔앤레스토랑",
+    "url": "https://www.hotelrestaurant.co.kr/news/articleView.html?idxno=22433",
+    "ref": true
+   },
+   {
+    "house": "CBRE",
+    "kind": "Seoul Figures",
+    "period": "3Q26",
+    "title": "A급 공실률 3.1%, 캡레이트 4.3%로 2년 만에 상승 전환",
+    "metrics": [
+     [
+      "A급 공실률",
+      "3.1% (-1.1%p)"
+     ],
+     [
+      "명목 임대료",
+      "㎡당 41,671원 (+0.4%)"
+     ],
+     [
+      "캡레이트",
+      "4.3% (2Q 4.2%)"
+     ],
+     [
+      "오피스 투자액",
+      "7조원+"
+     ]
+    ],
+    "src": "이투데이",
+    "url": "https://www.etoday.co.kr/news/view/2638185",
+    "ref": true
+   },
+   {
+    "house": "Cushman & Wakefield",
+    "kind": "MarketBeat",
+    "period": "3Q26",
+    "title": "A급 공실률 5.0%, 서울 상업용 거래 5.3조원",
+    "metrics": [
+     [
+      "A급 공실률",
+      "5.0% (-0.8%p)"
+     ],
+     [
+      "임대료 (YoY)",
+      "+4.3%"
+     ],
+     [
+      "상업용 거래",
+      "5.3조원"
+     ],
+     [
+      "6대 상권 공실률",
+      "7.1% (-1.4%p)"
+     ]
+    ],
+    "note": "물류는 상온·코어 자산 중심으로 선별 투자가 이어졌습니다.",
+    "src": "코리아스프린트",
+    "url": "https://www.koreasprint.com/news/articleView.html?idxno=22250",
+    "ref": true
+   },
+   {
+    "house": "Savills",
+    "kind": "Seoul Prime Office",
+    "period": "3Q26",
+    "title": "오피스 거래 6.2조원, 캡레이트는 4% 초중반",
+    "metrics": [
+     [
+      "오피스 거래액",
+      "약 6.2조원"
+     ],
+     [
+      "프라임 공실률",
+      "4.6%"
+     ],
+     [
+      "명목 임대료 (YoY)",
+      "+5.5%"
+     ],
+     [
+      "프라임 캡레이트",
+      "4% 초중반"
+     ]
+    ],
+    "src": "Real Estate Asia",
+    "url": "https://realestateasia.com/commercial-office/news/seoul-prime-office-vacancy-rises-46-in-q3-district-performance-diverges",
+    "ref": true
+   },
+   {
+    "house": "Newmark",
+    "kind": "Office Leasing",
+    "period": "3Q26",
+    "title": "A급 공실률 4.5%, CBD는 임차인 이동으로 7.0%",
+    "metrics": [
+     [
+      "A급 공실률",
+      "4.5% (+0.2%p)"
+     ],
+     [
+      "CBD 공실률",
+      "7.0%"
+     ],
+     [
+      "임대료 (YoY)",
+      "+4.9%"
+     ]
+    ],
+    "src": "Newmark",
+    "url": "https://www.nmrk.com/insights/market-report/3q26-korea-office-leasing-market-conditions-trend",
+    "ref": true
+   },
+   {
+    "house": "JLL",
+    "kind": "Office · Logistics",
+    "period": "2Q26",
+    "ref": true,
+    "title": "서울 공실률 6.6%로 자연공실 5%를 넘어섬, 수도권 물류 공실 15.5%",
+    "metrics": [
+     [
+      "서울 오피스 공실률",
+      "6.6% (+2.3%p)"
+     ],
+     [
+      "CBD 공실률",
+      "12.3%"
+     ],
+     [
+      "수도권 물류 공실률",
+      "15.5%"
+     ],
+     [
+      "물류 캡레이트 전망",
+      "연말까지 +10bp"
+     ]
+    ],
+    "src": "Retalk Asia",
+    "url": "https://www.retalkasia.com/news/2026/07/29/selective-seoul-office-investment-intensifies-amid-full-scale-new-supply-q2-2026-jll"
+   },
+   {
+    "house": "알스퀘어",
+    "kind": "CRE 마켓 리포트",
+    "period": "2Q26",
+    "ref": true,
+    "title": "공급의 시대: 서울 공실률 6.5%, 선순위 대출 4.03%",
+    "metrics": [
+     [
+      "서울 오피스 공실률",
+      "6.5% (+0.4%p)"
+     ],
+     [
+      "신규 공급",
+      "11개 동 · 9.9만평"
+     ],
+     [
+      "선순위 대출 (올인)",
+      "4.03% (4.43%)"
+     ]
+    ],
+    "src": "벤처스퀘어",
+    "url": "https://www.venturesquare.net/1105438/"
+   },
+   {
+    "house": "젠스타메이트",
+    "kind": "투자자 서베이",
+    "period": "1H26",
+    "ref": true,
+    "title": "오피스 긍정 63%, 리테일 부정 83%. 서울 오피스 월간 리뷰 발간",
+    "metrics": [
+     [
+      "오피스 회복·호황 전망",
+      "63%"
+     ],
+     [
+      "리테일 후퇴·침체 전망",
+      "83%"
+     ]
+    ],
+    "note": "2026년 3월부터 '서울 오피스 마켓 리뷰'를 월간으로 냅니다.",
+    "src": "이데일리",
+    "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04552646645383976"
+   },
+   {
+    "house": "상장리츠 · 증권사",
+    "kind": "배당 · 전망",
+    "period": "11월",
+    "title": "SK리츠 3Q 배당 주당 72원. NH증권 \"오피스 펀더멘털은 방어력 견고\"",
+    "metrics": [
+     [
+      "SK리츠 3Q 배당",
+      "72원/주 · 217억"
+     ],
+     [
+      "리츠 업계 이슈",
+      "제이알글로벌리츠 회생"
+     ]
+    ],
+    "note": "NH투자증권 하반기 리츠 전망: 크레딧 리스크와 금리 상승으로 심리는 위축됐지만, 국내 오피스 자산의 펀더멘털은 우호적입니다.",
+    "src": "치킨스탁(DART) · NH투자증권",
+    "url": "https://www.chickstockfi.com/disclosures/20261104800457",
+    "ref": true
+   }
+  ]
+ },
+ "sectors": [],
+ "regulation": [
+  {
+   "tag": "자본시장법",
+   "name": "펀드 · 일반사모집합투자기구",
+   "items": [
+    {
+     "status": "시행",
+     "title": "자본시장법 시행령 개정 시행 (대통령령 제36756호)",
+     "text": "2026.10.13 시행. 부동산펀드·일반사모집합투자기구와 관련된 조문 변경 여부는 원문을 확인해야 합니다. 일반사모 운용방법 관련 조항은 6/30 시행분에서 개정됐습니다.",
+     "date": "10.13",
+     "src": "국가법령정보센터",
+     "url": "https://www.law.go.kr/lumLsLinkPop.do?lspttninfSeq=171407&chrClsCd=010202"
+    },
+    {
+     "status": "검토",
+     "title": "집합투자기구 관련 자본시장법 개정 동향",
+     "text": "비시장성 자산 비중이 높은 공모·일반투자자 대상 일반사모펀드를 환매금지형으로 설정하는 방안이 입법예고안에 담겼습니다. 부동산펀드에 직접 영향이 있으며, 최종 비율은 확정 전입니다.",
+     "date": "",
+     "src": "김앤장 리걸 업데이트",
+     "url": "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=32883"
+    }
+   ]
+  },
+  {
+   "tag": "부동산투자회사법",
+   "name": "리츠 · 프로젝트리츠",
+   "items": [
+    {
+     "status": "이슈",
+     "title": "리츠 출자로 공제회가 대기업집단 편입…교공 이어 행공도 사정권",
+     "src": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04457526645676880&mediaCodeNo=257",
+     "text": "리츠 지분을 담은 공제회가 공정거래법상 대기업집단으로 지정될 수 있다는 이슈입니다. 교직원공제회에 이어 행정공제회도 거론돼, 공제회의 리츠 출자 전략에 영향을 줄 수 있습니다."
+    },
+    {
+     "status": "건의",
+     "title": "리츠협회, 미분양 연립·오피스텔에도 CR리츠 세제 특례 요청",
+     "text": "현재 아파트 중심인 기업구조조정(CR)리츠의 세제 특례를 비아파트 미분양까지 넓혀 달라는 요청입니다.",
+     "date": "11/17",
+     "src": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261117074800003"
+    },
+    {
+     "status": "건의",
+     "title": "부동산경제연합회, 소형 오피스텔 주택 수 제외·리츠 규제 완화 촉구",
+     "text": "소형 오피스텔을 주택 수에서 빼고 리츠 규제를 완화해 달라는 업계 건의입니다.",
+     "date": "11/19",
+     "src": "건설타임즈",
+     "url": "https://www.constimes.co.kr/news/articleView.html?idxno=314991"
+    },
+    {
+     "status": "시행",
+     "title": "프로젝트리츠 제도 시행 중 (2025.11.28~)",
+     "text": "영업인가 없이 설립신고만으로 개발이 가능하고, 최소 자본금은 50억원입니다. 차입은 자기자본의 2배까지, 주총 특별결의를 거치면 10배까지 허용됩니다. 개발 단계에서는 공모 의무와 1인 주식 한도가 완화되고, 기존 PFV는 요건을 갖추면 전환할 수 있습니다.",
+     "date": "",
+     "src": "김앤장 리걸 업데이트",
+     "url": "https://www.kimchang.com/ko/insights/detail.kc?sch_section=4&idx=32172"
+    },
+    {
+     "status": "검토",
+     "title": "국토부, 상장리츠 유상증자 제도 개선 검토",
+     "text": "두 달 걸리는 유상증자 관행을 손보고, 연금저축·IRP 계좌의 유증 참여 자율화와 코스피200 편입을 검토 중입니다. 리츠주가 52주 신저가를 기록하는 국면이라 실제 개선 여부를 주목할 만합니다.",
+     "date": "02.24",
+     "src": "인베스트조선",
+     "url": "https://www.investchosun.com/site/data/html_dir/2026/02/24/2026022480103.html"
+    }
+   ]
+  },
+  {
+   "tag": "금융규제",
+   "name": "금융 · PF · 대출 규제",
+   "items": [
+    {
+     "status": "추진",
+     "title": "장기고정금리 주담대, 5대 은행부터 출시",
+     "src": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10962260",
+     "text": "장기고정금리 주택담보대출을 5대 은행부터 내놓고 금리 인하 방안도 가닥을 잡았다는 단독 보도입니다. 주거용 대상이지만 은행 장기 조달 구조 변화의 신호입니다."
+    },
+    {
+     "status": "추진",
+     "title": "野, 가계대출 총량규제 법제화 추진",
+     "text": "그동안 행정지도로 운영된 가계대출 총량규제를 법에 명시하려는 움직임입니다. 주로 가계대출 대상이지만, 은행 대출 여력 배분을 통해 비주택·PF 대출에도 간접 영향을 줄 수 있습니다.",
+     "src": "서울경제",
+     "url": "https://www.sedaily.com/article/20123791"
+    },
+    {
+     "status": "연장",
+     "title": "회사채·CP 시장안정프로그램 내년에도 연장",
+     "text": "시장안정프로그램이 내년에도 운영됩니다. 올해 회사채·CP를 20조원어치 매입했습니다.",
+     "src": "한국일보",
+     "url": "https://www.hankookilbo.com/news/article/A2026120214150004242"
+    },
+    {
+     "status": "시행",
+     "title": "기준금리 3.25%로 인상 (11/26 금통위)",
+     "text": "0.25%p 인상(찬성 5, 동결 2)입니다. 점도표는 추가 인상을 시사합니다(3.75%에 7개, 3.50%에 8개).",
+     "date": "11/26",
+     "src": "한국금융신문",
+     "url": "https://www.fntimes.com/html/view.php?ud=202611261110132637179ad43907_18"
+    },
+    {
+     "status": "시행",
+     "title": "HUG, PF 보증 심사기간 2개월 단축 (인허가와 동시 진행)",
+     "text": "인허가 단계에서 PF 보증 심사를 함께 진행해 착공까지 걸리는 기간을 줄입니다.",
+     "date": "11/11",
+     "src": "뉴시스",
+     "url": "https://nwww.newsis.com/view/NISX20261111_0003863973"
+    },
+    {
+     "status": "추진",
+     "title": "은행 부동산PF 신용공여 한도 20% (2027.1.1 시행)",
+     "text": "은행의 부동산PF 신용공여를 총여신의 20% 이내로 제한합니다. 시행 때 한도를 넘는 은행은 3년 유예(2029년 말까지)를 받습니다. 별도로 PF 사업장 자기자본비율에 따라 위험가중치를 차등하는 제도가 2027년 5%에서 2030년 20%로 단계 적용됩니다. 상호금융 PF 한도는 내년 4월, 여전사 건설·부동산업 한도는 2027년 4월 시행 예정입니다.",
+     "date": "2027.01",
+     "src": "비즈니스포스트",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453128"
+    },
+    {
+     "status": "검토",
+     "title": "은행 주담대 위험가중치 하한 20%에서 25%로 상향 검토",
+     "text": "2026.1월에 15%에서 20%로 올렸고, 10월 국감에서 추가 상향 가능성이 언급됐습니다. 은행 자본 여력이 줄면 비주택 부동산 대출에도 간접적으로 영향을 줄 수 있습니다.",
+     "date": "10월 국감",
+     "src": "한국금융신문",
+     "url": "https://www.fntimes.com/html/view.php?ud=2026101121044130055e6e69892f_18"
+    },
+    {
+     "status": "시행",
+     "title": "보험사 주담대 위험계수 상향 (K-ICS)",
+     "text": "LTV 60~80% 구간 위험계수가 3.5%에서 4.0%로 올랐고, 일부 보험사는 신규 취급을 중단했습니다.",
+     "date": "",
+     "src": "데일리안",
+     "url": "https://www.dailian.co.kr/news/view/1667537/%EB%8C%80%EC%B6%9C-%EA%B7%9C%EC%A0%9C-%EC%97%AD%EC%84%A4-%EB%B3%B4%ED%97%98%EC%82%AC-%EB%B2%88%EC%A7%84-%EC%A1%B0%EC%9D%B4%EA%B8%B0%EC%8B%A4-2026"
+    }
+   ]
+  },
+  {
+   "tag": "부동산 일반",
+   "name": "개발 · 거래 · 감독",
+   "items": [
+    {
+     "status": "발표",
+     "title": "기업투자 16.4조 규제 완화: 석문산단·AI 데이터센터",
+     "src": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=01846646645676880&mediaCodeNo=257",
+     "text": "막혀 있던 기업투자 16.4조원의 걸림돌을 푸는 방안으로, 석문산단과 AI 데이터센터 관련 규제 완화가 포함됐습니다."
+    },
+    {
+     "status": "통과",
+     "title": "개정세법: 종부세 5년간 10.5조, 세수 11.7조 증가",
+     "src": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10963637",
+     "text": "개정세법으로 5년간 세수가 11.7조원 늘고, 이 중 종부세가 10.5조원입니다. 보유세 부담 증가는 법인 보유 부동산의 보유 비용에도 영향을 줄 수 있어 세부 과세 대상은 원문 확인이 필요합니다."
+    },
+    {
+     "status": "발표",
+     "title": "광역교통 5년 계획: 180개 사업·149조원, GTX-D·E·F 포함",
+     "src": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612081819147726",
+     "text": "광역교통 5년 청사진이 나왔습니다. GTX 신규 노선 역세권의 오피스·리테일·물류 입지 가치에 영향을 줄 수 있습니다."
+    },
+    {
+     "status": "통과",
+     "title": "129조 미래대응기금, 부동산 매입 허용",
+     "text": "국회를 통과한 129조원 규모 미래대응기금이 부동산도 매입할 수 있게 됐습니다. 구체적인 투자 대상과 한도는 원문을 확인해야 합니다.",
+     "src": "서울경제",
+     "url": "https://www.sedaily.com/article/20123301"
+    },
+    {
+     "status": "추진",
+     "title": "위반건축물 1년6개월 양성화 기회",
+     "text": "무단 용도변경 등 법을 위반한 건축물을 1년 6개월 동안 양성화할 수 있는 기회가 주어집니다. 매입 실사 때 위반건축물 여부와 양성화 가능성을 함께 확인할 필요가 있습니다.",
+     "src": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261201036700003"
+    },
+    {
+     "status": "입법예고",
+     "title": "AI 데이터센터 인정 기준 입법예고",
+     "text": "AI 데이터센터로 인정받는 기준을 정하는 하위법령 입법예고입니다. 인정 시 받을 지원 범위는 원문을 확인해야 합니다.",
+     "src": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306026"
+    },
+    {
+     "status": "시행",
+     "title": "부동산개발사업관리법 개정 시행 (11/13~)",
+     "text": "인허가를 신속히 지원하는 전문기관을 지정할 근거가 생깁니다. 지정 요건은 대통령령으로 정합니다.",
+     "date": "11.13",
+     "src": "국가법령정보센터",
+     "url": "https://www.law.go.kr/LSW/lsRvsDocListP.do?lsId=014887&chrClsCd=010202&lsRvsGubun=all"
+    },
+    {
+     "status": "시행",
+     "title": "부동산거래신고법 시행령 개정 (10/1 시행)",
+     "text": "조정대상지역 관련 기간 요건이 11/10부터 적용됩니다(2025.10.16 지정분). 주로 주거용에 해당합니다.",
+     "date": "10.01",
+     "src": "국가법령정보센터",
+     "url": "https://law.go.kr/LSW/lsRvsDocListP.do?lsId=012790&chrClsCd=010202&lsRvsGubun=all"
+    },
+    {
+     "status": "추진",
+     "title": "국무총리 소속 '부동산감독원(가칭)' 설립 추진",
+     "text": "시장 교란 행위에 대한 대응을 강화하고 주택임대관리업 관리 기준을 강화합니다.",
+     "date": "",
+     "src": "정책브리핑",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958747"
+    }
+   ]
+  }
+ ],
+ "insights": [
+  {
+   "title": "도심 개발부지, 리츠·공제회 자금이 받아준다",
+   "text": "BBQ가 2년 전 산 서울역 인근 부지를 코람코신탁이 1,700억원대에 인수합니다. 개발 부담을 덜려는 실사용 기업과, 프로젝트리츠 등으로 개발 단계부터 들어가려는 리츠·공제회 수요가 맞물린 거래입니다."
+  },
+  {
+   "title": "미국 인상, 한국 장기금리 하락세에 제동",
+   "text": "연준이 4.00~4.25%로 올리고 내년 점도표도 높였습니다. 국내 국고채는 지표물 교체 효과를 빼면 상승했고, 금리선물시장은 2029년까지 지금보다 높은 기준금리에 베팅하고 있어 조달 금리 하락을 전제로 한 리파이낸싱 계획은 보수적으로 볼 필요가 있습니다."
+  },
+  {
+   "title": "상장리츠, 차환 시즌의 변별력",
+   "text": "상장리츠는 자산이 두 배가 되는 동안 시가총액은 35% 느는 데 그쳤습니다. 두 번째 금리 인상기에 차환이 몰리는 만큼 스폰서 신용도와 고정금리 비중이 리츠별 성과를 가를 것입니다."
+  },
+  {
+   "title": "리테일 공실, 임대인이 먼저 양보한다",
+   "text": "신축 단지 상가의 렌트프리 제공, 이대 상권 월세 인하, 광화문 대형 임차인 이탈이 동시에 나타납니다. 핵심 상권 밖 리테일은 임대료보다 임차 유지가 우선인 국면입니다."
+  }
+ ],
+ "digest": [
+  {
+   "tag": "Office",
+   "name": "오피스",
+   "icon": "🏢",
+   "items": [
+    {
+     "title": "\"아무 건물이나 안 산다\"...금리 뛰자 오피스 투자 '매의 눈'",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=04437846645676880&mediaCodeNo=257"
+    },
+    {
+     "title": "부동산도 '쓴 만큼 낸다'…공간 이용 방식 바뀐다",
+     "media": "아시아타임즈",
+     "url": "https://www.asiatime.co.kr/article/20261209500126"
+    }
+   ]
+  },
+  {
+   "tag": "Retail",
+   "name": "리테일",
+   "icon": "🛍️",
+   "items": [
+    {
+     "title": "\"1년 렌트비 지원해주겠다\"…신축 단지 상가 여전히 공실",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02614166645676880&mediaCodeNo=257"
+    },
+    {
+     "title": "[현장POP] 골목마다 '임대 문의'…월세까지 낮아진 '이대 상권'의 달라진 풍경",
+     "media": "데일리팝",
+     "url": "http://www.dailypop.kr/news/articleView.html?idxno=105546"
+    },
+    {
+     "title": "[이슈체크]1층 고집할 이유 없다…대구 도심 상가 바꾸는 공간대여업",
+     "media": "대구일보",
+     "url": "https://www.idaegu.com/news/articleView.html?idxno=667621"
+    },
+    {
+     "title": "신세계·롯데 레이스, 첫 4조 백화점 나온다",
+     "media": "시대신문",
+     "url": "https://www.sidae.com/article/2026120910592353352"
+    },
+    {
+     "title": "건설 한파에 한샘·현대리바트 대리점 1000곳 이하로 '뚝'…대형 거점·우량 매장 중심 재편",
+     "media": "소비자가만드는신문",
+     "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=770029"
+    }
+   ]
+  },
+  {
+   "tag": "Development",
+   "name": "개발 · 리츠 · 펀드",
+   "icon": "🏗️",
+   "items": [
+    {
+     "title": "‘서울 최대어’ 한남3구역, 총 공사비 3조 시대 여나…갈등 불가피",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=03893366645676880&mediaCodeNo=257"
+    },
+    {
+     "title": "자산 두 배 될 때 시총은 35%…상장리츠, 두 번째 금리 인상기에 차환 몰린다[마켓프리즘]",
+     "media": "조세일보",
+     "url": "https://www.joseilbo.com/news/htmls/2026/12/20261209581425.html"
+    }
+   ]
+  },
+  {
+   "tag": "Global",
+   "name": "해외",
+   "icon": "🌏",
+   "items": [
+    {
+     "title": "FT \"AI 전력난에 자가발전 늘어…위험 분담이 과제\"",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261209074900009"
+    },
+    {
+     "title": "뉴욕 증세안에 월가·부동산 시장 촉각…공공투자 수혜 업종은?",
+     "media": "핀포인트뉴스",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512284"
+    },
+    {
+     "title": "中 부동산 위기설에도…인민일보 \"선제적 규제는 모범사례\" 자찬",
+     "media": "아주경제",
+     "url": "https://www.ajunews.com/view/20261209153244404"
+    },
+    {
+     "title": "베트남 남부 산업용부동산, 기성공장·창고 ‘인기’…입주율 90% 웃돌아",
+     "media": "인사이드비나",
+     "url": "https://www.insidevina.com/news/articleView.html?idxno=44702"
+    },
+    {
+     "title": "벨기에, 구글 데이터센터 잇단 제동…2주만에 또 허가 거부",
+     "media": "뉴스1",
+     "url": "https://www.news1.kr/world/europe/6381795"
+    }
+   ]
+  },
+  {
+   "tag": "Macro",
+   "name": "금리 · 경제",
+   "icon": "📈",
+   "items": [
+    {
+     "title": "美FOMC 0.25%p 인상 확실…내년 점도표 '1~2회 추가 인상' 주목",
+     "media": "뉴스1",
+     "url": "https://www.news1.kr/world/international-economy/6381194"
+    },
+    {
+     "title": "[마켓인]다시 찾아온 고금리…금융권 부실·자금조달 부담 커진다",
+     "media": "이데일리",
+     "url": "https://www.edaily.co.kr/News/Read?newsId=02804406645676880&mediaCodeNo=257"
+    },
+    {
+     "title": "\"금리선물시장, 2029년까지 지금보다 높은 기준금리에 베팅\"",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261209126200009"
+    },
+    {
+     "title": "국고채 금리 하락…FOMC 대기 속 한은 직접 매입 등 영향(종합)",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261209151551008"
+    },
+    {
+     "title": "3분기 명목GDP 성장률 47년만 최고…\"올해 1인당 4만5천달러\"(종합)",
+     "media": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261209019551002"
+    }
+   ]
+  }
+ ],
+ "digest_via": {
+  "name": "부동산플래닛 간추린 뉴스",
+  "date": "2026.12.10",
+  "url": "https://inside.bdsplanet.com/news"
+ }
+}
