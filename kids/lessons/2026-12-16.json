@@ -1,0 +1,442 @@
+{
+ "version": 2,
+ "date": "2026-12-16",
+ "day": 30,
+ "weekday": "수",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Jobs & People",
+  "title": "What Does a Baseball Player Do? Meet Shohei Ohtani",
+  "title_ko": "야구 선수는 무슨 일을 할까? 오타니 쇼헤이",
+  "lets_start": {
+   "q": "Have you ever played baseball?",
+   "q_ko": "야구를 해 본 적이 있나요?",
+   "options": [
+    "Yes, I have!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "baseball",
+    "meaning": "야구",
+    "emoji": "⚾"
+   },
+   {
+    "word": "pitch",
+    "meaning": "(공을) 던지다",
+    "emoji": "🥎"
+   },
+   {
+    "word": "hit",
+    "meaning": "(공을) 치다",
+    "emoji": "🏏"
+   },
+   {
+    "word": "goal",
+    "meaning": "목표",
+    "emoji": "🎯"
+   },
+   {
+    "word": "luck",
+    "meaning": "행운",
+    "emoji": "🍀"
+   },
+   {
+    "word": "trash",
+    "meaning": "쓰레기",
+    "emoji": "🗑️"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-16-en.jpg",
+    "caption": "Shohei Ohtani hits the ball for the Los Angeles Dodgers",
+    "caption_ko": "LA 다저스 유니폼을 입고 공을 치는 오타니"
+   },
+   "scene": {
+    "bg": "park",
+    "items": [
+     [
+      "⚾",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Some **baseball** players **pitch** the ball. Others **hit** it. Shohei Ohtani can do both! He plays for the Los Angeles Dodgers.",
+    "ko": "어떤 야구 선수는 공을 던지고, 어떤 선수는 공을 쳐요. 오타니 쇼헤이는 둘 다 할 수 있어요! 오타니는 LA 다저스에서 뛰어요."
+   },
+   {
+    "text": "In high school, Ohtani made a chart of his **goals**. One goal was good **luck**. So he picks up **trash** on the field. He thinks it brings luck!",
+    "ko": "고등학생 때 오타니는 자기 목표를 적은 표를 만들었어요. 그중 하나가 '행운'이었어요. 그래서 오타니는 경기장의 쓰레기를 주워요. 쓰레기를 주우면 행운이 온다고 생각하거든요!",
+    "photo": {
+     "src": "photos/2026-12-16-en2.jpg",
+     "caption": "Ohtani at bat in Seoul, Korea, in 2024",
+     "caption_ko": "2024년 서울 고척스카이돔 경기에서 타석에 선 오타니"
+    }
+   },
+   {
+    "text": "Ohtani has a dog named Decoy. In 2024, Decoy did the first pitch at a game. He ran the ball to Ohtani in his mouth!",
+    "ko": "오타니에게는 데코이라는 강아지가 있어요. 2024년, 데코이가 경기의 시구를 했어요. 공을 입에 물고 오타니에게 달려갔지요!"
+   }
+  ],
+  "pop_quiz": {
+   "q": "Ohtani can pitch and ___ the ball.",
+   "answer": "hit"
+  },
+  "you_know": {
+   "emoji": "🏆",
+   "text": "MVP means \"Most Valuable Player.\" Ohtani has won the MVP award many times!",
+   "text_ko": "MVP는 '가장 가치 있는 선수'라는 뜻이에요. 오타니는 이 상을 여러 번 받았어요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "a baseball player who pitches and hits",
+    "a chef who makes noodles"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What team does Ohtani play for?",
+    "options": [
+     [
+      "⚾",
+      "the Los Angeles Dodgers"
+     ],
+     [
+      "⚽",
+      "a soccer team"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why does Ohtani pick up trash?",
+    "options": [
+     [
+      "🍀",
+      "He thinks it brings luck."
+     ],
+     [
+      "🍔",
+      "He is hungry."
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "Ohtani can pitch and ___.",
+    "choices": [
+     "hit",
+     "swim",
+     "sing"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In high school, he made a chart of his ___.",
+    "choices": [
+     "goals",
+     "songs",
+     "cakes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ohtani's dog is named ___.",
+    "choices": [
+     "Decoy",
+     "Pikachu",
+     "Mimi"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🎯",
+    "sentence": "My ___ is to read ten books.",
+    "options": [
+     "goal",
+     "trash"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🗑️",
+    "sentence": "Put the ___ in the can.",
+    "options": [
+     "trash",
+     "luck"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🍀",
+    "sentence": "Good ___ on your test!",
+    "options": [
+     "luck",
+     "pitch"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Ohtani Chart",
+   "heads": [
+    "On the field",
+    "In high school",
+    "His dog"
+   ],
+   "choices": [
+    "He pitches and hits.",
+    "He made a chart of goals.",
+    "Decoy did a first pitch."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "What goal do you want to put on your chart?",
+   "q_ko": "나의 목표 표에 어떤 목표를 쓰고 싶나요?",
+   "frame": "My goal is to ___."
+  },
+  "sources": "MLB.com(오타니 고교 시절 목표 표, 2026 시즌), NPR 2024.8.29(데코이 시구), Harvard Gazette를 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "이야기",
+  "level": "초1~2",
+  "theme": "옛이야기",
+  "title": "호랑이와 곶감",
+  "lets_start": {
+   "q": "곶감을 먹어 본 적이 있나요?",
+   "options": [
+    "먹어 봤어요",
+    "아직이요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "곶감",
+    "meaning": "껍질을 벗겨 말린 감",
+    "emoji": "🟠"
+   },
+   {
+    "word": "울음",
+    "meaning": "우는 소리",
+    "emoji": "😭"
+   },
+   {
+    "word": "무섭다",
+    "meaning": "겁이 나고 두렵다",
+    "emoji": "😱"
+   },
+   {
+    "word": "소도둑",
+    "meaning": "남의 소를 훔치는 사람",
+    "emoji": "🐄"
+   },
+   {
+    "word": "허겁지겁",
+    "meaning": "몹시 서두르는 모양",
+    "emoji": "🏃"
+   },
+   {
+    "word": "도망",
+    "meaning": "피해서 달아남",
+    "emoji": "💨"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-16-ko.jpg",
+    "caption_ko": "까치와 함께 그린 옛 호랑이 그림 (조선 시대 판화)"
+   },
+   "scene": {
+    "bg": "house",
+    "items": [
+     [
+      "🐯",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "추운 겨울밤, 배고픈 호랑이가 마을로 내려왔어요. 어느 집에서 아기가 \"앙앙\" **울음**을 터뜨리고 있었어요."
+   },
+   {
+    "text": "엄마가 \"호랑이가 온다!\" 해도 아기는 계속 울었어요. 그런데 \"**곶감** 줄게.\" 하자 울음을 뚝 그쳤어요. 문밖에서 듣던 호랑이는 깜짝 놀랐어요. \"곶감은 나보다 더 **무서운** 놈이구나!\"",
+    "photo": {
+     "src": "photos/2026-12-16-ko3.jpg",
+     "caption_ko": "하얀 가루가 살짝 핀 곶감"
+    }
+   },
+   {
+    "text": "그때 **소도둑**이 어둠 속에서 호랑이를 소인 줄 알고 등에 올라탔어요. 호랑이는 곶감이 덮친 줄 알고 **허겁지겁** 산으로 **도망**쳤대요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "아기는 ___을 준다는 말에 울음을 그쳤어요.",
+   "answer": "곶감"
+  },
+  "you_know": {
+   "emoji": "🍂",
+   "text": "곶감 겉에 생기는 하얀 가루는 곰팡이가 아니에요. 감이 마르면서 밖으로 나온 달콤한 당분이에요!"
+  },
+  "main_idea": {
+   "q": "이 이야기는 무엇에 대한 이야기인가요?",
+   "options": [
+    "곶감을 무서운 동물로 착각한 호랑이",
+    "곶감을 만드는 호랑이"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "아기는 무슨 말에 울음을 그쳤나요?",
+    "options": [
+     [
+      "🟠",
+      "곶감 줄게"
+     ],
+     [
+      "🐯",
+      "호랑이가 온다"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "호랑이 등에 올라탄 사람은?",
+    "options": [
+     [
+      "🐄",
+      "소도둑"
+     ],
+     [
+      "👮",
+      "경찰관"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "호랑이는 곶감을 무엇이라고 생각했나요?",
+    "choices": [
+     "자기보다 무서운 놈",
+     "맛있는 떡",
+     "착한 친구"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "이야기는 어느 계절에 일어났나요?",
+    "choices": [
+     "겨울",
+     "여름",
+     "봄"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "호랑이는 어디로 도망쳤나요?",
+    "choices": [
+     "산",
+     "바다",
+     "학교"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🏃",
+    "sentence": "늦어서 ___ 뛰어갔어요.",
+    "options": [
+     "허겁지겁",
+     "곶감"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "👶",
+    "sentence": "아기의 ___ 소리가 들려요.",
+    "options": [
+     "울음",
+     "도망"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "👵",
+    "sentence": "할머니가 달콤한 ___을 주셨어요.",
+    "options": [
+     "곶감",
+     "소도둑"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "이야기 지도",
+   "heads": [
+    "처음",
+    "가운데",
+    "끝"
+   ],
+   "choices": [
+    "배고픈 호랑이가 마을에 내려와요.",
+    "곶감 소리에 아기가 울음을 그쳐요.",
+    "호랑이가 놀라서 산으로 도망쳐요."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "호랑이에게 곶감이 무엇인지 알려 준다면 뭐라고 말할까요?",
+   "frame": "호랑이야, 곶감은 ___이야."
+  },
+  "dictation": [
+   "호랑이",
+   "곶감",
+   "울음",
+   "도망",
+   "허겁지겁"
+  ],
+  "copy": "호랑이가 산으로 도망쳤어요.",
+  "sources": "전래동화 「호랑이와 곶감」(한국민족문화대백과사전 '호랑이와 곶감' 설화)을 바탕으로 새로 씀"
+ },
+ "write": {
+  "ref_ko": "출애굽기 20장 12절",
+  "ref": "Exodus 20:12",
+  "ko": "네 부모를 공경하라",
+  "en": "Honor your father and your mother",
+  "words": [
+   "부모",
+   "공경"
+  ],
+  "prompt": "엄마 아빠께 고마운 점을 한 가지 써 보세요."
+ }
+}
