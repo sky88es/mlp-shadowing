@@ -1,0 +1,434 @@
+{
+ "version": 2,
+ "date": "2026-12-17",
+ "day": 31,
+ "weekday": "목",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "Movies",
+  "title": "Do My Toys Move at Night?",
+  "title_ko": "내 장난감은 밤에 움직일까?",
+  "lets_start": {
+   "q": "Have you seen Toy Story?",
+   "q_ko": "토이 스토리를 본 적이 있나요?",
+   "options": [
+    "Yes, I have!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "alive",
+    "meaning": "살아 있는",
+    "emoji": "💫"
+   },
+   {
+    "word": "cowboy",
+    "meaning": "카우보이",
+    "emoji": "🤠"
+   },
+   {
+    "word": "shelf",
+    "meaning": "선반",
+    "emoji": "📚"
+   },
+   {
+    "word": "morning",
+    "meaning": "아침",
+    "emoji": "🌅"
+   },
+   {
+    "word": "floor",
+    "meaning": "바닥",
+    "emoji": "🟫"
+   },
+   {
+    "word": "borrow",
+    "meaning": "빌리다",
+    "emoji": "🤲"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-17-en.jpg",
+    "caption": "Woody, Jessie, and Buzz from Toy Story skate in an ice show",
+    "caption_ko": "아이스쇼에서 스케이트를 타는 토이 스토리의 우디·제시·버즈"
+   },
+   "scene": {
+    "bg": "house",
+    "items": [
+     [
+      "🤠",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Lila loves Toy Story. In the movie, toys come **alive** when no one is looking. \"Do my toys move, too?\" Lila wonders.",
+    "ko": "릴라는 토이 스토리를 정말 좋아해요. 영화에서 장난감들은 아무도 안 볼 때 살아 움직여요. \"내 장난감들도 움직일까?\" 릴라는 궁금해요."
+   },
+   {
+    "text": "At night, she puts her **cowboy** doll on the **shelf**. In the **morning**, the cowboy is on the **floor**! \"He moved!\" Lila shouts.",
+    "ko": "밤에 릴라는 카우보이 인형을 선반 위에 올려 둬요. 아침이 되자 카우보이가 바닥에 있어요! \"움직였다!\" 릴라가 소리쳐요.",
+    "photo": {
+     "src": "photos/2026-12-17-en2.jpg",
+     "caption": "A giant Woody at Toy Story Land in Hong Kong",
+     "caption_ko": "홍콩 디즈니랜드 토이 스토리 랜드의 커다란 우디"
+    }
+   },
+   {
+    "text": "Then her little brother Ben laughs. \"I **borrowed** him last night!\" Lila laughs, too. \"Maybe next time, he will really move!\"",
+    "ko": "그때 남동생 벤이 웃어요. \"어젯밤에 내가 빌려 갔어!\" 릴라도 웃어요. \"다음번엔 진짜로 움직일지도 몰라!\""
+   }
+  ],
+  "pop_quiz": {
+   "q": "In the morning, the cowboy is on the ___.",
+   "answer": "floor"
+  },
+  "you_know": {
+   "emoji": "🎬",
+   "text": "Toy Story (1995) was the first movie made all on computers. Toy Story 5 came out in 2026!",
+   "text_ko": "토이 스토리(1995)는 처음으로 모두 컴퓨터로 만든 영화예요. 2026년에는 토이 스토리 5가 나왔어요!"
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "Lila wondering if her toys move at night",
+    "Lila going to the beach"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "Where is the cowboy in the morning?",
+    "options": [
+     [
+      "⬇️",
+      "on the floor"
+     ],
+     [
+      "🛁",
+      "in the bath"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who moved the cowboy?",
+    "options": [
+     [
+      "👦",
+      "Ben, her brother"
+     ],
+     [
+      "🐱",
+      "a cat"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "In the movie, toys come ___.",
+    "choices": [
+     "alive",
+     "home",
+     "late"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Lila puts her cowboy doll on the ___.",
+    "choices": [
+     "shelf",
+     "roof",
+     "car"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Ben ___ the cowboy last night.",
+    "choices": [
+     "borrowed",
+     "cooked",
+     "painted"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "📚",
+    "sentence": "Put the books on the ___.",
+    "options": [
+     "shelf",
+     "alive"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🤲",
+    "sentence": "Can I ___ your pencil?",
+    "options": [
+     "borrow",
+     "floor"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🌅",
+    "sentence": "I eat breakfast in the ___.",
+    "options": [
+     "morning",
+     "cowboy"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "Lila wonders if her toys move.",
+    "The cowboy is on the floor!",
+    "Ben borrowed the cowboy."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "If your toys came alive, which toy would you talk to first?",
+   "q_ko": "장난감이 살아난다면 누구와 제일 먼저 이야기하고 싶나요?",
+   "frame": "I would talk to my ___ first."
+  },
+  "sources": "창작 이야기 · 토이 스토리 사실은 Pixar, Wikipedia (Toy Story, Toy Story 5)에서 확인"
+ },
+ "ko": {
+  "genre": "기사문",
+  "level": "초1~2",
+  "theme": "12월 소식",
+  "title": "여름 수영장이 겨울 눈놀이터로 변신!",
+  "lets_start": {
+   "q": "눈썰매를 타 본 적이 있나요?",
+   "options": [
+    "타 봤어요",
+    "타 보고 싶어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "수영장",
+    "meaning": "헤엄치며 놀 수 있게 만든 곳",
+    "emoji": "🏊"
+   },
+   {
+    "word": "변신",
+    "meaning": "모습이 바뀜",
+    "emoji": "🦋"
+   },
+   {
+    "word": "눈썰매",
+    "meaning": "눈 위에서 미끄러져 타는 썰매",
+    "emoji": "🛷"
+   },
+   {
+    "word": "얼음썰매",
+    "meaning": "얼음 위에서 타는 썰매",
+    "emoji": "🧊"
+   },
+   {
+    "word": "컬링",
+    "meaning": "얼음 위에서 둥근 돌을 미끄러뜨려 과녁에 넣는 경기",
+    "emoji": "🥌"
+   },
+   {
+    "word": "개장",
+    "meaning": "처음 문을 엶",
+    "emoji": "🎉"
+   }
+  ],
+  "hero": {
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🛷",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "서울 서초구의 양재천 **수영장**이 겨울 놀이터로 **변신**했어요. 12월 12일, '겨울눈놀이터'가 **개장**했어요."
+   },
+   {
+    "text": "여름에 물놀이를 하던 곳에 하얀 눈이 깔렸어요. 커다란 미끄럼 언덕은 **눈썰매**장이 되었고, **얼음썰매**장도 생겼어요."
+   },
+   {
+    "text": "눈놀이 동산에서는 눈을 뭉치며 놀 수 있어요. 얼음 위에서 돌을 미끄러뜨리는 **컬링**도 해 보고, 꼬마기차도 탈 수 있대요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "여름 수영장이 겨울 ___로 변신했어요.",
+   "answer": "놀이터"
+  },
+  "you_know": {
+   "emoji": "🥌",
+   "text": "컬링 선수들은 돌 앞의 얼음을 솔로 쓱쓱 문질러요. 그러면 돌이 더 멀리, 더 똑바로 미끄러져요."
+  },
+  "main_idea": {
+   "q": "이 기사는 무엇을 알려 주나요?",
+   "options": [
+    "수영장이 겨울 눈놀이터로 바뀐 소식",
+    "새 수영장을 짓는 소식"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "겨울눈놀이터는 언제 개장했나요?",
+    "options": [
+     [
+      "📅",
+      "12월 12일"
+     ],
+     [
+      "🌸",
+      "4월 5일"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "얼음 위에서 돌을 미끄러뜨리는 놀이는?",
+    "options": [
+     [
+      "🥌",
+      "컬링"
+     ],
+     [
+      "⚽",
+      "축구"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "겨울눈놀이터는 원래 무엇이었나요?",
+    "choices": [
+     "수영장",
+     "도서관",
+     "학교"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "커다란 미끄럼 언덕은 무엇이 되었나요?",
+    "choices": [
+     "눈썰매장",
+     "주차장",
+     "꽃밭"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "놀이터에서 탈 수 있는 것은?",
+    "choices": [
+     "꼬마기차",
+     "비행기",
+     "배"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🐛",
+    "sentence": "애벌레가 나비로 ___했어요.",
+    "options": [
+     "변신",
+     "컬링"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "⛰️",
+    "sentence": "눈 덮인 언덕에서 ___를 탔어요.",
+    "options": [
+     "눈썰매",
+     "수영장"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "📚",
+    "sentence": "새 도서관이 오늘 ___했어요.",
+    "options": [
+     "개장",
+     "눈썰매"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "기사 정리하기",
+   "heads": [
+    "언제",
+    "어디서",
+    "무엇을"
+   ],
+   "choices": [
+    "12월 12일부터",
+    "서울 양재천 수영장에서",
+    "겨울눈놀이터를 열었어요"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "겨울눈놀이터에 가면 무엇을 제일 먼저 하고 싶나요?",
+   "frame": "나는 ___을 제일 먼저 하고 싶어요."
+  },
+  "dictation": [
+   "수영장",
+   "눈썰매",
+   "얼음썰매",
+   "컬링",
+   "놀이터"
+  ],
+  "copy": "수영장이 눈썰매장이 되었어요.",
+  "sources": "소년한국일보 「양재천 '겨울 눈놀이터' 12일 개장」(2026.12.10)을 바탕으로 새로 씀 · 컬링 빗질은 World Curling 자료 확인"
+ },
+ "write": {
+  "ref_ko": "이사야 41장 10절",
+  "ref": "Isaiah 41:10",
+  "ko": "두려워 말라",
+  "en": "Don’t you be afraid",
+  "words": [
+   "두려워",
+   "말라"
+  ],
+  "prompt": "무서울 때 나에게 힘이 되는 것은 무엇인가요?"
+ }
+}

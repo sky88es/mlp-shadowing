@@ -1,0 +1,434 @@
+{
+ "version": 2,
+ "date": "2026-12-18",
+ "day": 32,
+ "weekday": "금",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Animals & Christmas",
+  "title": "Are Santa's Reindeer Girls?",
+  "title_ko": "산타의 순록은 여자일까?",
+  "lets_start": {
+   "q": "Can you name one of Santa's reindeer?",
+   "q_ko": "산타 할아버지 순록의 이름을 하나 말할 수 있나요?",
+   "options": [
+    "Yes, Rudolph!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "reindeer",
+    "meaning": "순록",
+    "emoji": "🦌"
+   },
+   {
+    "word": "antlers",
+    "meaning": "(사슴의) 뿔",
+    "emoji": "🌳"
+   },
+   {
+    "word": "drop",
+    "meaning": "떨어뜨리다",
+    "emoji": "⬇️"
+   },
+   {
+    "word": "spring",
+    "meaning": "봄",
+    "emoji": "🌸"
+   },
+   {
+    "word": "gold",
+    "meaning": "금색의",
+    "emoji": "🟡"
+   },
+   {
+    "word": "blue",
+    "meaning": "파란색의",
+    "emoji": "🔵"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-18-en.jpg",
+    "caption": "A reindeer pulls a sleigh in snowy Lapland",
+    "caption_ko": "눈 덮인 라플란드에서 썰매를 끄는 순록"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🦌",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "In pictures, Santa's **reindeer** have big **antlers**. Did you know? Both boy and girl reindeer grow antlers!",
+    "ko": "그림 속 산타의 순록은 커다란 뿔이 있어요. 그거 알아요? 순록은 수컷도 암컷도 뿔이 자라요!"
+   },
+   {
+    "text": "Boy reindeer **drop** their antlers in early winter. Many girl reindeer keep theirs until **spring**. So reindeer with antlers at Christmas may be girls!",
+    "ko": "수컷 순록은 초겨울에 뿔이 떨어져요. 많은 암컷 순록은 봄까지 뿔을 지녀요. 그러니까 크리스마스에 뿔이 있는 순록은 암컷일지도 몰라요!",
+    "photo": {
+     "src": "photos/2026-12-18-en2.jpg",
+     "caption": "A reindeer with big antlers rests in the snow",
+     "caption_ko": "눈 위에서 쉬는 커다란 뿔의 순록"
+    }
+   },
+   {
+    "text": "Here is another surprise. Reindeer eyes change color! They look **gold** in summer and **blue** in winter. Blue eyes help them see in the dark.",
+    "ko": "놀라운 사실이 또 있어요. 순록의 눈은 색이 바뀌어요! 여름에는 금색, 겨울에는 파란색으로 보여요. 파란 눈은 어두울 때 잘 보게 도와줘요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "Boy reindeer drop their ___ in early winter.",
+   "answer": "antlers"
+  },
+  "you_know": {
+   "emoji": "🦶",
+   "text": "Reindeer knees make a clicking sound when they walk. The clicks help the herd stay together!",
+   "text_ko": "순록은 걸을 때 무릎에서 딸깍딸깍 소리가 나요. 이 소리 덕분에 무리가 서로를 놓치지 않아요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "surprising facts about reindeer",
+    "how to build a snowman"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "Who grows antlers?",
+    "options": [
+     [
+      "🦌",
+      "boy and girl reindeer"
+     ],
+     [
+      "🐟",
+      "fish"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What color are reindeer eyes in winter?",
+    "options": [
+     [
+      "🔵",
+      "blue"
+     ],
+     [
+      "🔴",
+      "red"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "Many girl reindeer keep their antlers until ___.",
+    "choices": [
+     "spring",
+     "lunch",
+     "Monday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In summer, reindeer eyes look ___.",
+    "choices": [
+     "gold",
+     "pink",
+     "green"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Blue eyes help them see in the ___.",
+    "choices": [
+     "dark",
+     "water",
+     "sun"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🌸",
+    "sentence": "Flowers bloom in ___.",
+    "options": [
+     "spring",
+     "antlers"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "⬇️",
+    "sentence": "Don't ___ the eggs!",
+    "options": [
+     "drop",
+     "blue"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🟡",
+    "sentence": "The king's crown is ___.",
+    "options": [
+     "gold",
+     "reindeer"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Reindeer Facts",
+   "heads": [
+    "Antlers",
+    "At Christmas",
+    "Eyes"
+   ],
+   "choices": [
+    "Boys and girls grow them.",
+    "Reindeer with antlers may be girls.",
+    "Gold in summer, blue in winter."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "If you were Santa, what would you name your reindeer?",
+   "q_ko": "내가 산타라면 순록에게 어떤 이름을 붙여 줄까요?",
+   "frame": "I would name my reindeer ___."
+  },
+  "sources": "National Geographic(순록 눈 색), Discover Wildlife·Johns Hopkins University Press(암컷 순록의 뿔), PBS(무릎 소리)를 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "서평",
+  "level": "초1~2",
+  "theme": "재미있는 책",
+  "title": "『구름빵』을 읽고",
+  "lets_start": {
+   "q": "구름을 먹으면 어떤 맛일까요?",
+   "options": [
+    "달콤할 것 같아요",
+    "아무 맛도 없을 것 같아요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "그림책",
+    "meaning": "그림이 많이 들어 있는 책",
+    "emoji": "📖"
+   },
+   {
+    "word": "작가",
+    "meaning": "책을 쓰거나 그린 사람",
+    "emoji": "✍️"
+   },
+   {
+    "word": "남매",
+    "meaning": "오빠와 여동생, 누나와 남동생",
+    "emoji": "👫"
+   },
+   {
+    "word": "두둥실",
+    "meaning": "가볍게 떠오르는 모양",
+    "emoji": "🎈"
+   },
+   {
+    "word": "출근",
+    "meaning": "일하러 회사에 감",
+    "emoji": "💼"
+   },
+   {
+    "word": "장면",
+    "meaning": "책이나 영화의 한 부분",
+    "emoji": "🎬"
+   }
+  ],
+  "hero": {
+   "scene": {
+    "bg": "sky",
+    "items": [
+     [
+      "☁️",
+      50,
+      50,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "내가 읽은 책은 백희나 **작가**의 **그림책** 『구름빵』이에요. 비 오는 아침, 고양이 **남매**가 나뭇가지에 걸린 작은 구름을 발견해요."
+   },
+   {
+    "text": "엄마가 그 구름으로 빵을 구웠는데, 빵을 먹은 남매가 **두둥실** 떠올랐어요! 남매는 아침도 못 먹고 **출근**한 아빠에게 구름빵을 갖다주러 날아가요."
+   },
+   {
+    "text": "나는 남매가 하늘을 나는 **장면**이 가장 신기했어요. 나도 구름빵을 먹고 친구들과 하늘을 날아 보고 싶어요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "구름빵을 먹은 남매는 ___ 떠올랐어요.",
+   "answer": "두둥실"
+  },
+  "you_know": {
+   "emoji": "🏆",
+   "text": "백희나 작가는 2020년에 '어린이책의 노벨상'이라고 불리는 아스트리드 린드그렌 상을 받았어요."
+  },
+  "main_idea": {
+   "q": "이 글은 어떤 글인가요?",
+   "options": [
+    "『구름빵』을 읽고 쓴 서평",
+    "빵 만드는 방법을 알려 주는 글"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "남매는 구름을 어디에서 발견했나요?",
+    "options": [
+     [
+      "🌳",
+      "나뭇가지"
+     ],
+     [
+      "🌊",
+      "바다"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "구름빵을 먹으면 어떻게 되나요?",
+    "options": [
+     [
+      "🎈",
+      "두둥실 떠올라요"
+     ],
+     [
+      "😴",
+      "잠이 들어요"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "『구름빵』을 쓴 작가는?",
+    "choices": [
+     "백희나",
+     "권정생",
+     "방정환"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "남매는 구름빵을 누구에게 갖다주나요?",
+    "choices": [
+     "아빠",
+     "선생님",
+     "강아지"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "글쓴이가 가장 신기했던 장면은?",
+    "choices": [
+     "하늘을 나는 장면",
+     "잠자는 장면",
+     "청소하는 장면"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🎈",
+    "sentence": "풍선이 하늘로 ___ 날아가요.",
+    "options": [
+     "두둥실",
+     "출근"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🌅",
+    "sentence": "아빠는 아침 일찍 ___해요.",
+    "options": [
+     "출근",
+     "장면"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🎬",
+    "sentence": "이 책에서 가장 좋아하는 ___은 무엇인가요?",
+    "options": [
+     "장면",
+     "남매"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "서평 정리하기",
+   "heads": [
+    "책 소개",
+    "줄거리",
+    "느낀 점"
+   ],
+   "choices": [
+    "백희나 작가의 그림책 『구름빵』",
+    "구름빵을 먹고 하늘을 날아요",
+    "나도 하늘을 날아 보고 싶어요"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "구름빵을 먹고 하늘을 날 수 있다면 어디에 가고 싶나요?",
+   "frame": "나는 ___에 가고 싶어요."
+  },
+  "dictation": [
+   "구름빵",
+   "그림책",
+   "두둥실",
+   "출근",
+   "장면"
+  ],
+  "copy": "구름빵을 먹고 하늘을 날아요.",
+  "sources": "백희나 『구름빵』(한솔수북, 2004) · 2020 아스트리드 린드그렌 기념상 수상 소식을 확인해 새로 씀 (책 표지·그림은 쓰지 않았어요)"
+ },
+ "write": {
+  "ref_ko": "마태복음 5장 14절",
+  "ref": "Matthew 5:14",
+  "ko": "너희는 세상의 빛이라",
+  "en": "You are the light of the world.",
+  "words": [
+   "너희",
+   "빛이라"
+  ],
+  "prompt": "내가 친구에게 빛이 되어 줄 수 있는 방법은?"
+ }
+}

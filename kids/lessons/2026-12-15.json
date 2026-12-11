@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2026-12-15",
+ "day": 29,
+ "weekday": "화",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "Christmas",
+  "title": "The Jingle Bell Mystery",
+  "title_ko": "딸랑딸랑 방울 소리의 비밀",
+  "lets_start": {
+   "q": "Do you have a Christmas tree at home?",
+   "q_ko": "집에 크리스마스 트리가 있나요?",
+   "options": [
+    "Yes, we do!",
+    "Not this year."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "jingle",
+    "meaning": "딸랑딸랑 (방울 소리)",
+    "emoji": "🔔"
+   },
+   {
+    "word": "sleigh",
+    "meaning": "썰매",
+    "emoji": "🛷"
+   },
+   {
+    "word": "tiptoe",
+    "meaning": "살금살금 걷다",
+    "emoji": "🦶"
+   },
+   {
+    "word": "peek",
+    "meaning": "살짝 엿보다",
+    "emoji": "👀"
+   },
+   {
+    "word": "ornament",
+    "meaning": "(트리) 장식",
+    "emoji": "🎄"
+   },
+   {
+    "word": "giggle",
+    "meaning": "킥킥 웃다",
+    "emoji": "🤭"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-15-en.jpg",
+    "caption": "A gold jingle bell on a Christmas tree",
+    "caption_ko": "크리스마스 트리에 달린 금빛 방울"
+   },
+   "scene": {
+    "bg": "night",
+    "items": [
+     [
+      "🔔",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "One night in December, Jun hears a sound. **Jingle**, jingle! \"Is it Santa's **sleigh**?\" he whispers.",
+    "ko": "12월의 어느 밤, 준이는 무슨 소리를 들어요. 딸랑, 딸랑! \"산타 할아버지 썰매인가?\" 준이가 속삭여요."
+   },
+   {
+    "text": "Jun **tiptoes** to the living room. He **peeks** at the Christmas tree. The tree is shaking! Jingle, jingle!",
+    "ko": "준이는 살금살금 거실로 가요. 크리스마스 트리를 살짝 엿봐요. 트리가 흔들흔들해요! 딸랑, 딸랑!"
+   },
+   {
+    "text": "Then a furry face pops out. It is Mimi the cat! She is playing with a bell **ornament**. Jun **giggles**. \"You are not Santa, Mimi!\"",
+    "ko": "그때 털복숭이 얼굴이 쏙 나와요. 고양이 미미예요! 미미가 방울 장식을 가지고 놀고 있어요. 준이가 킥킥 웃어요. \"미미, 넌 산타가 아니잖아!\"",
+    "photo": {
+     "src": "photos/2026-12-15-en2.jpg",
+     "caption": "A cat hiding in a Christmas tree",
+     "caption_ko": "크리스마스 트리 속에 숨은 고양이"
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "Jun ___ to the living room.",
+   "answer": "tiptoes"
+  },
+  "you_know": {
+   "emoji": "🚀",
+   "text": "\"Jingle Bells\" was the first song played in space! In 1965, two astronauts played it with a tiny harmonica and little bells.",
+   "text_ko": "'징글벨'은 우주에서 처음 연주된 노래예요! 1965년에 우주비행사 두 명이 작은 하모니카와 방울로 연주했어요."
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "Jun finding out what makes the jingle sound",
+    "Jun baking cookies for Santa"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What does Jun hear?",
+    "options": [
+     [
+      "🔔",
+      "jingle, jingle"
+     ],
+     [
+      "🐶",
+      "woof, woof"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is in the tree?",
+    "options": [
+     [
+      "🐱",
+      "Mimi the cat"
+     ],
+     [
+      "🎅",
+      "Santa"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "Jun thinks it is Santa's ___.",
+    "choices": [
+     "sleigh",
+     "car",
+     "bike"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jun ___ at the Christmas tree.",
+    "choices": [
+     "peeks",
+     "sleeps",
+     "swims"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Mimi is playing with a bell ___.",
+    "choices": [
+     "ornament",
+     "sandwich",
+     "shoe"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🛷",
+    "sentence": "We ride a ___ on the snow.",
+    "options": [
+     "sleigh",
+     "giggle"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🦶",
+    "sentence": "Shh! ___ so the baby can sleep.",
+    "options": [
+     "Tiptoe",
+     "Jingle"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🤭",
+    "sentence": "The funny show makes me ___.",
+    "options": [
+     "giggle",
+     "peek"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "Jun hears a jingle sound.",
+    "Jun peeks at the shaking tree.",
+    "Mimi the cat is playing with a bell."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "What would you do if you heard a jingle at night?",
+   "q_ko": "밤에 딸랑딸랑 소리가 들리면 어떻게 할 거예요?",
+   "frame": "I would ___."
+  },
+  "sources": "창작 이야기 · 우주에서 연주된 'Jingle Bells'(제미니 6호, 1965.12.16)는 Smithsonian National Air and Space Museum, Guinness World Records에서 확인"
+ },
+ "ko": {
+  "genre": "동시",
+  "level": "초1~2",
+  "theme": "흉내 내는 말 동시",
+  "title": "군고구마",
+  "lets_start": {
+   "q": "군고구마를 먹어 본 적이 있나요?",
+   "options": [
+    "좋아해요",
+    "아직이요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "드럼통",
+    "meaning": "둥글고 커다란 쇠로 된 통",
+    "emoji": "🛢️"
+   },
+   {
+    "word": "모락모락",
+    "meaning": "김이나 연기가 조금씩 피어오르는 모양",
+    "emoji": "♨️"
+   },
+   {
+    "word": "호호",
+    "meaning": "입김을 부는 소리",
+    "emoji": "🌬️"
+   },
+   {
+    "word": "속살",
+    "meaning": "껍질 안의 부드러운 부분",
+    "emoji": "🍠"
+   },
+   {
+    "word": "솔솔",
+    "meaning": "냄새가 조금씩 풍기는 모양",
+    "emoji": "👃"
+   },
+   {
+    "word": "따끈따끈",
+    "meaning": "기분 좋게 따뜻한 느낌",
+    "emoji": "🔥"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-15-ko.jpg",
+    "caption_ko": "뜨거운 돌 위에서 익어 가는 군고구마 (대구)"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🍠",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "골목 끝 **드럼통**에서\n김이 **모락모락** 피어나요.\n까맣게 탄 껍질 속에\n무엇이 숨어 있을까?"
+   },
+   {
+    "text": "**호호** 불며 반으로 뚝 자르니\n노란 **속살**이 반짝!\n달콤한 냄새가 **솔솔**.",
+    "photo": {
+     "src": "photos/2026-12-15-ko2.jpg",
+     "caption_ko": "반으로 가르니 노란 속살이 보여요"
+    }
+   },
+   {
+    "text": "손은 **따끈따끈**, 볼은 발그레.\n추운 겨울 저녁이\n고구마처럼 달콤해요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "김이 피어오르는 모양을 흉내 낸 말은 ___이에요.",
+   "answer": "모락모락"
+  },
+  "you_know": {
+   "emoji": "🍠",
+   "text": "고구마는 천천히 오래 구울수록 더 달콤해져요. 굽는 동안 고구마 속 녹말이 단맛 나는 당으로 바뀌기 때문이에요."
+  },
+  "main_idea": {
+   "q": "이 시에서 말하는 것은 무엇인가요?",
+   "options": [
+    "추운 겨울에 먹는 군고구마의 따뜻하고 달콤한 맛",
+    "여름에 먹는 시원한 수박"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "군고구마의 속살은 무슨 색인가요?",
+    "options": [
+     [
+      "💛",
+      "노란색"
+     ],
+     [
+      "💙",
+      "파란색"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "달콤한 냄새가 나는 모양을 흉내 낸 말은?",
+    "options": [
+     [
+      "👃",
+      "솔솔"
+     ],
+     [
+      "🌧️",
+      "주룩주룩"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "김은 어디에서 피어나나요?",
+    "choices": [
+     "드럼통",
+     "냉장고",
+     "우산"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "고구마를 자르기 전에 어떻게 하나요?",
+    "choices": [
+     "호호 불어요",
+     "꽁꽁 얼려요",
+     "물에 씻어요"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "고구마를 든 손은 어떤 느낌인가요?",
+    "choices": [
+     "따끈따끈",
+     "꽁꽁",
+     "축축"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🍜",
+    "sentence": "라면에서 김이 ___ 나요.",
+    "options": [
+     "모락모락",
+     "따끈따끈"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🍞",
+    "sentence": "빵 굽는 냄새가 ___ 풍겨요.",
+    "options": [
+     "솔솔",
+     "호호"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🛁",
+    "sentence": "___한 물로 목욕을 해요.",
+    "options": [
+     "따끈따끈",
+     "솔솔"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "시의 장면",
+   "heads": [
+    "첫째 연",
+    "둘째 연",
+    "셋째 연"
+   ],
+   "choices": [
+    "드럼통에서 김이 모락모락 나요.",
+    "고구마를 자르니 노란 속살이 보여요.",
+    "손이 따끈따끈, 겨울 저녁이 달콤해요."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "겨울에 좋아하는 간식을 흉내 내는 말로 써 보세요.",
+   "frame": "___이 ___ 맛있어요."
+  },
+  "dictation": [
+   "군고구마",
+   "모락모락",
+   "따끈따끈",
+   "속살",
+   "달콤해요"
+  ],
+  "copy": "군고구마가 따끈따끈해요.",
+  "parent_tip": "집에서 고구마를 반으로 갈라 보며 '모락모락', '솔솔'을 함께 흉내 내 보세요.",
+  "sources": "직접 쓴 동시(소년한국일보 「시를 읽읍시다」 코너의 동시 형식을 참고) · 고구마가 구울수록 달아지는 까닭(녹말→당)은 Wikipedia(Sweet potato) 확인"
+ },
+ "write": {
+  "ref_ko": "요한복음 8장 12절",
+  "ref": "John 8:12",
+  "ko": "나는 세상의 빛이니",
+  "en": "I am the light of the world.",
+  "words": [
+   "세상",
+   "빛"
+  ],
+  "prompt": "크리스마스 불빛을 보면 어떤 기분이 드나요?"
+ }
+}

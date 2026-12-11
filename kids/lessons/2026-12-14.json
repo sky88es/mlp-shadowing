@@ -1,0 +1,447 @@
+{
+ "version": 2,
+ "date": "2026-12-14",
+ "day": 28,
+ "weekday": "월",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Games & Shows",
+  "title": "Pikachu and the World of Pokémon",
+  "title_ko": "피카츄와 포켓몬 세상",
+  "lets_start": {
+   "q": "Do you know Pikachu?",
+   "q_ko": "피카츄를 알고 있나요?",
+   "options": [
+    "Yes, pika pika!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "game",
+    "meaning": "게임",
+    "emoji": "🎮"
+   },
+   {
+    "word": "catch",
+    "meaning": "잡다",
+    "emoji": "🫴"
+   },
+   {
+    "word": "electric",
+    "meaning": "전기의",
+    "emoji": "⚡"
+   },
+   {
+    "word": "cheeks",
+    "meaning": "볼, 뺨",
+    "emoji": "😊"
+   },
+   {
+    "word": "sparkle",
+    "meaning": "반짝반짝 빛나다",
+    "emoji": "✨"
+   },
+   {
+    "word": "squeak",
+    "meaning": "찍찍 우는 소리",
+    "emoji": "🐭"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-14-en.jpg",
+    "caption": "Pikachus march in a parade in Yokohama, Japan",
+    "caption_ko": "일본 요코하마의 피카츄 퍼레이드"
+   },
+   "scene": {
+    "bg": "park",
+    "items": [
+     [
+      "⚡",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Pokémon began as a video **game** in Japan in 1996. In the game, you **catch** cute monsters and make friends with them. Now there are more than 1,000 Pokémon!",
+    "ko": "포켓몬은 1996년 일본에서 비디오 게임으로 시작했어요. 게임에서는 귀여운 몬스터를 잡아서 친구가 돼요. 지금은 포켓몬이 1,000마리가 넘어요!",
+    "photo": {
+     "src": "photos/2026-12-14-en2.jpg",
+     "caption": "A Pokémon Center store in Tokyo, Japan",
+     "caption_ko": "일본 도쿄의 포켓몬 센터"
+    }
+   },
+   {
+    "text": "The most famous Pokémon is Pikachu. Pikachu is a yellow **electric** mouse. Its red **cheeks** hold electricity. Zap!",
+    "ko": "가장 유명한 포켓몬은 피카츄예요. 피카츄는 노란 전기 쥐예요. 빨간 볼에 전기를 모아 둬요. 찌릿!",
+    "photo": {
+     "src": "photos/2026-12-14-en3.jpg",
+     "caption": "Pikachu figures on a rooftop garden in Seoul",
+     "caption_ko": "서울의 한 옥상 정원에 놓인 피카츄"
+    }
+   },
+   {
+    "text": "In Japanese, \"pika pika\" is the sound of a **sparkle**, and \"chu\" is a mouse's **squeak**. Put them together, and you get Pikachu!",
+    "ko": "일본어로 '피카피카'는 반짝반짝 빛나는 소리이고, '츄'는 쥐가 찍찍 우는 소리예요. 둘을 합치면 피카츄!"
+   }
+  ],
+  "pop_quiz": {
+   "q": "Pikachu's red ___ hold electricity.",
+   "answer": "cheeks"
+  },
+  "you_know": {
+   "emoji": "🎂",
+   "text": "Pokémon turned 30 years old in 2026! That is older than you, but Pikachu still looks young.",
+   "text_ko": "포켓몬은 2026년에 30살이 되었어요! 여러분보다 나이가 많지만 피카츄는 여전히 어려 보여요."
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "Pokémon and Pikachu",
+    "how to bake a cake"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What color is Pikachu?",
+    "options": [
+     [
+      "💛",
+      "yellow"
+     ],
+     [
+      "💜",
+      "purple"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where did Pokémon begin?",
+    "options": [
+     [
+      "🇯🇵",
+      "in Japan"
+     ],
+     [
+      "🇫🇷",
+      "in France"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "Pokémon began as a video ___.",
+    "choices": [
+     "game",
+     "book",
+     "song"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Pikachu is an electric ___.",
+    "choices": [
+     "mouse",
+     "fish",
+     "bird"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "There are more than ___ Pokémon.",
+    "choices": [
+     "1,000",
+     "10",
+     "5"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "⚡",
+    "sentence": "An ___ car runs on batteries.",
+    "options": [
+     "electric",
+     "squeak"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🫴",
+    "sentence": "Can you ___ the ball?",
+    "options": [
+     "catch",
+     "cheeks"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "✨",
+    "sentence": "The stars ___ in the night sky.",
+    "options": [
+     "sparkle",
+     "game"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Pokémon Facts",
+   "heads": [
+    "Began",
+    "Pikachu",
+    "The name"
+   ],
+   "choices": [
+    "as a game in Japan in 1996",
+    "a yellow electric mouse",
+    "pika pika + chu"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "Which Pokémon do you like best? Why?",
+   "q_ko": "어떤 포켓몬을 제일 좋아하나요? 왜요?",
+   "frame": "I like ___ because ___."
+  },
+  "sources": "The Pokémon Company(pokemon.com), Wikipedia (Pokémon, Pikachu)를 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "정보글",
+  "level": "초1~2",
+  "theme": "과학 궁금증",
+  "title": "물고기도 잠을 잘까?",
+  "lets_start": {
+   "q": "물고기는 잠을 잘까요?",
+   "options": [
+    "잘 것 같아요",
+    "안 잘 것 같아요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "눈꺼풀",
+    "meaning": "눈을 덮었다 열었다 하는 살갗",
+    "emoji": "👁️"
+   },
+   {
+    "word": "바위틈",
+    "meaning": "바위와 바위 사이의 좁은 곳",
+    "emoji": "🪨"
+   },
+   {
+    "word": "주머니",
+    "meaning": "무엇을 넣을 수 있게 만든 작은 자루",
+    "emoji": "👝"
+   },
+   {
+    "word": "참치",
+    "meaning": "바다에 사는 크고 빠른 물고기",
+    "emoji": "🐟"
+   },
+   {
+    "word": "헤엄",
+    "meaning": "물속에서 몸을 움직여 나아가는 것",
+    "emoji": "🏊"
+   },
+   {
+    "word": "숨",
+    "meaning": "공기를 들이쉬고 내쉬는 것",
+    "emoji": "💨"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-14-ko.jpg",
+    "caption_ko": "밤바다 바위틈에 숨어 잠자는 비늘돔"
+   },
+   "scene": {
+    "bg": "sea",
+    "items": [
+     [
+      "🐟",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "물고기도 밤이 되면 잠을 잘까요? 네, 물고기도 잠을 자요. 그런데 물고기는 **눈꺼풀**이 없어서 눈을 뜬 채로 자요."
+   },
+   {
+    "text": "많은 물고기는 **바위틈**이나 물풀 사이에 숨어 가만히 쉬어요. 비늘돔은 잘 때 몸에서 끈끈한 물을 내어 투명한 **주머니**를 만들고 그 안에 쏙 들어가요.",
+    "photo": {
+     "src": "photos/2026-12-14-ko2.jpg",
+     "caption_ko": "투명한 주머니 안에서 잠자는 비늘돔 (브라질 바다)"
+    }
+   },
+   {
+    "text": "**참치**는 **헤엄**을 멈추면 **숨**을 쉬기 어려워요. 그래서 참치는 헤엄을 치면서 잠을 자요. 정말 신기하지요?"
+   }
+  ],
+  "pop_quiz": {
+   "q": "물고기는 ___이 없어서 눈을 뜨고 자요.",
+   "answer": "눈꺼풀"
+  },
+  "you_know": {
+   "emoji": "🐬",
+   "text": "돌고래는 뇌를 반쪽씩 번갈아 재워요. 그래서 자면서도 물 위로 올라가 숨을 쉴 수 있어요."
+  },
+  "main_idea": {
+   "q": "이 글은 무엇을 알려 주나요?",
+   "options": [
+    "물고기가 잠자는 여러 가지 방법",
+    "물고기를 요리하는 방법"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "물고기는 어떻게 자나요?",
+    "options": [
+     [
+      "👀",
+      "눈을 뜬 채로"
+     ],
+     [
+      "🛏️",
+      "침대에 누워서"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "헤엄치면서 자는 물고기는?",
+    "options": [
+     [
+      "🐟",
+      "참치"
+     ],
+     [
+      "🐢",
+      "거북"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "많은 물고기는 어디에 숨어서 쉬나요?",
+    "choices": [
+     "바위틈",
+     "나무 위",
+     "모래성"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "비늘돔은 잘 때 무엇을 만드나요?",
+    "choices": [
+     "투명한 주머니",
+     "나뭇잎 집",
+     "눈사람"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "참치가 헤엄을 멈추면 무엇이 어려워요?",
+    "choices": [
+     "숨쉬기",
+     "노래하기",
+     "날기"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🏊",
+    "sentence": "여름에 바다에서 ___을 쳐요.",
+    "options": [
+     "헤엄",
+     "눈꺼풀"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🎈",
+    "sentence": "풍선을 불려고 ___을 크게 들이쉬어요.",
+    "options": [
+     "숨",
+     "바위틈"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🍬",
+    "sentence": "___에 사탕을 넣었어요.",
+    "options": [
+     "주머니",
+     "참치"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "물고기의 잠",
+   "heads": [
+    "눈",
+    "비늘돔",
+    "참치"
+   ],
+   "choices": [
+    "눈을 뜬 채로 자요.",
+    "투명한 주머니 안에서 자요.",
+    "헤엄치면서 자요."
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ]
+  },
+  "talk": {
+   "q": "내가 물고기라면 어디에서 잠을 자고 싶나요?",
+   "frame": "나는 ___에서 자고 싶어요."
+  },
+  "dictation": [
+   "물고기",
+   "눈꺼풀",
+   "바위틈",
+   "참치",
+   "헤엄"
+  ],
+  "copy": "물고기는 눈을 뜨고 자요.",
+  "sources": "소년한국일보 「과학백과 100 - 물고기도 잠을 잘까?」(2026.12)를 바탕으로 새로 씀 · 비늘돔의 잠주머니, 돌고래의 잠은 Wikipedia(Parrotfish, Unihemispheric slow-wave sleep) 확인"
+ },
+ "write": {
+  "ref_ko": "고린도전서 13장 4절",
+  "ref": "1 Corinthians 13:4",
+  "ko": "사랑은 오래 참고",
+  "en": "Love is patient",
+  "words": [
+   "사랑",
+   "참고"
+  ],
+  "prompt": "꾹 참고 기다려 본 적이 있나요?"
+ }
+}
