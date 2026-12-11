@@ -30,9 +30,11 @@ function figure(f, cls) {
   return '';
 }
 const WK = ['일','월','화','수','목','금','토'];
-const mast = (d, right) => `<div class="mast"><span class="np">☀️ 아침 리딩 신문</span><span class="no">제 ${Math.floor((d.day - 1) / 5) + 1}호 · ${esc(right)}</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>`;
+// issue number = week count since the first Monday (2026-11-09), so all five days of a week share one number
+const issueNo = date => Math.floor((Date.parse(date) - Date.parse('2026-11-09')) / (7 * 864e5)) + 1;
+const mast = (d, right) => `<div class="mast"><span class="np">☀️ 아침 리딩 신문</span><span class="no">제 ${issueNo(d.date)}호 · ${esc(right)}</span><span class="dt">${d.date.slice(5).replace('-', '/')} (${d.weekday})</span></div>`;
 const enDate = d => new Date(d.date + 'T00:00:00Z').toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).toUpperCase();
-const enMast = (d, right) => `<div class="emast"><div class="eline"><span>VOL. 1 · NO. ${Math.floor((d.day - 1) / 5) + 1}</span><span>${enDate(d)}</span><span>${right}</span></div><div class="enp">The Morning Reader</div><div class="eline2"><span>ENGLISH EDITION</span><span>“All the news that’s fun to read”</span><span>PRICE: ONE SMILE</span></div></div>`;
+const enMast = (d, right) => `<div class="emast"><div class="eline"><span>VOL. 1 · NO. ${issueNo(d.date)}</span><span>${enDate(d)}</span><span>${right}</span></div><div class="enp">The Morning Reader</div><div class="eline2"><span>ENGLISH EDITION</span><span>“All the news that’s fun to read”</span><span>PRICE: ONE SMILE</span></div></div>`;
 const GENRE = { Fiction: ['📖 Fiction', '#ff6f86'], Nonfiction: ['🔎 Nonfiction', '#2f9ee1'], '이야기': ['📖 이야기', '#ff6f86'], '정보글': ['🔎 정보글', '#2f9ee1'], '기사문': ['📰 기사문', '#8a63d2'], '서평': ['📚 서평', '#2fb26b'], '속담': ['📜 속담', '#c98a2b'], '동시': ['🎵 동시', '#e0609a'] };
 
 function studentPage(d, U, lang) {
@@ -138,7 +140,7 @@ function writePage(d) {
 }
 
 function cover(ls) {
-  const a = ls[0].date, b = ls[ls.length - 1].date, no = Math.floor((ls[0].day - 1) / 5) + 1;
+  const a = ls[0].date, b = ls[ls.length - 1].date, no = issueNo(a);
   const lead = ls.find(d => d.en.hero && d.en.hero.photo && img(d.en.hero.photo.src)) || ls[0];
   const lh = lead.en.hero || {};
   const leadBg = lh.photo ? `<div class="ph" style="${phStyle(lh.photo)}"></div>` : lh.scene ? sceneHTML(lh.scene) : '';
@@ -346,12 +348,20 @@ footer{font-size:6.5pt;color:#aaa5b4;margin-top:auto;padding-top:2mm;line-height
 
 (async () => {
   const b = await chromium.launch();
-  const p = await b.newPage();
+  // lay out at the printed content width (A4 210mm - 2x10mm margins = 190mm ≈ 718px) so the overflow check sees the real line breaks
+  const p = await b.newPage({ viewport: { width: 718, height: 1000 } });
   await p.setContent(html, { waitUntil: 'networkidle' });
   await p.evaluate(() => document.fonts.ready);
   // report any page whose content overflows (so the daily job can shorten text)
-  const over = await p.evaluate(() => [...document.querySelectorAll('.pg')].map((s, i) => s.scrollHeight > s.clientHeight + 2 ? i + 1 : 0).filter(Boolean));
-  if (over.length) console.error('OVERFLOW pages:', over.join(','), await p.evaluate(() => [...document.querySelectorAll('.pg')].map(s => s.scrollHeight - s.clientHeight).filter(x => x > 2).join(',')));
+  // .pg is a fixed-height flex column with overflow:hidden, so children can spill past its bottom without
+  // changing its scrollHeight: also measure how far any descendant reaches below the page box (px).
+  const spill = await p.evaluate(() => [...document.querySelectorAll('.pg')].map(s => {
+    const B = s.getBoundingClientRect().bottom; let m = s.scrollHeight - s.clientHeight;
+    for (const e of s.querySelectorAll('*')) { const r = e.getBoundingClientRect(); if (r.height) m = Math.max(m, r.bottom - B); }
+    return Math.round(m);
+  }));
+  const over = spill.map((x, i) => x > 12 ? i + 1 : 0).filter(Boolean);
+  if (over.length) console.error('OVERFLOW pages:', over.join(','), over.map(i => spill[i - 1]).join(','));
   await p.pdf({ path: outPath, format: 'A4', printBackground: true, preferCSSPageSize: true });
   await b.close();
   console.log('wrote', outPath);
