@@ -1,5 +1,6 @@
 // Usage: node daily-reading/make_email.js <lesson.json>  -> prints HTML email body
 const fs = require('fs');
+const speaking = require('./speaking');
 const d = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const date = require('path').basename(process.argv[2], '.json');
 const attached = process.argv.includes('--attached');
@@ -31,4 +32,5 @@ ${d.key_sentences.map(k => `<p style="border-left:4px solid #c8102e;padding:4px 
 <p style="font-size:13px;white-space:pre-line">${esc(d.output_task)}</p>
 <details><summary style="color:#0b3d91;font-weight:bold;cursor:pointer">정답 보기</summary>
 <p style="font-size:13px">${d.questions.map((q, i) => `${i + 1}. ${esc(q.answer)}`).join('<br>')}<br><br>빈칸: ${d.blanks.map((b, i) => `${i + 1}. ${esc(b.answer)}`).join(' / ')}</p></details>
+${speaking.html(d)}
 <p style="font-size:12px;color:#888;margin-top:20px">Source: ${esc(d.source.outlet)} — <a href="${esc(d.source.url)}">${esc(d.source.title)}</a><br>원문 기사를 바탕으로 학습용으로 새로 쓴 글입니다. </p></div>`);

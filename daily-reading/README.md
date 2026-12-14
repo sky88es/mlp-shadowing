@@ -10,6 +10,7 @@
   - 매체 풀: CNBC, CNN, The Korea Herald, BBC, NPR, AP News, The Guardian, Reuters, Smithsonian Magazine, Atlas Obscura 등. **한 주 7편에서 같은 매체는 최대 2번**, 직전 편과 같은 매체 금지.
   - 주제: 테크, 음식, 여행, 과학, 동물, 우주, 스포츠, 건강, 역사, 환경, 예술·음악, 언어, 일·돈, 사람 이야기, 신기한 뉴스 등. **한 주 7편이 모두 다른 분야**, 최근 14편과도 겹치지 않게.
   - 글 형식을 섞는다(JSON에 `format` 필드): `News`(기사), `Interview`(Q/A 문답), `Dialogue`(두 사람 대화 A:/B:), `Column`(의견 칼럼), `Story`(사람 이야기·내러티브), `Explainer`(Why/How 설명). **한 주에 최소 4가지 형식.** 형식이 달라도 사실은 기사에 근거하고, 대화·인터뷰 형식이면 '기사 내용을 바탕으로 재구성'임을 background_ko에 밝힌다.
+- **James 말하기 챗용 스크립트**(사용자 요청 12-15): 모든 메일 본문 끝에 붙여 넣기용 스크립트가 자동으로 들어간다(`speaking.js`, make_email.js·make_week_email.js가 사용). JSON에 `discussion`[3](영어 토론 질문, 그 글에 맞게)을 꼭 쓴다.
   - 정치·선거·주가 시황·전쟁·사건사고 제외, 수준 Intermediate, 15줄·단어 8·숙어 5·핵심 문장 3·문제 4·빈칸 5는 유지.
 
 

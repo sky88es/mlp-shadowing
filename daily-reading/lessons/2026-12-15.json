@@ -1,52 +1,242 @@
-{"day":38,"date":"2026-12-15 (Tue)","category":"TRAVEL · FOOD","level":"Intermediate",
-"title":"Hit the Log, Get a Gift!","title_ko":"통나무를 두드리면 선물이 나온다고?",
-"source":{"outlet":"CNN","title":"Saunas, giant piñata logs and twinkling medieval squares: The world's best Christmas markets for 2026","url":"https://edition.cnn.com/travel/world-best-christmas-markets"},
-"background_ko":"CNN 트래블이 2026년 세계 최고의 크리스마스 마켓을 소개했습니다. 바르셀로나의 오래된 마켓에는 막대기로 두드리면 사탕과 선물이 쏟아지는 커다란 통나무가 있고, 헬싱키 마켓에서는 올해 전통 크리스마스 사우나를 체험할 수 있다고 하네요.",
-"warmup_q":"크리스마스 마켓에 간다면 가장 먼저 먹어 보고 싶은 음식은?",
-"lines":[
-{"en":"Every winter, / Christmas markets / light up cities / around the world.","ko":"매년 겨울, 크리스마스 마켓이 전 세계 도시를 밝힌다."},
-{"en":"CNN Travel / recently **picked** / some of the best ones / for 2026.","ko":"CNN 트래블은 최근 2026년 최고의 마켓 몇 곳을 골랐다."},
-{"en":"Its top pick / is an old market / in Barcelona, Spain.","ko":"1위로 뽑힌 곳은 스페인 바르셀로나의 오래된 마켓이다."},
-{"en":"It **began** / as a one-day event / for Santa Llúcia's feast day / on December 13.","ko":"그것은 12월 13일 성녀 루치아 축일을 기리는 하루짜리 행사로 시작했다."},
-{"en":"Now / it lasts / about three weeks.","ko":"지금은 약 3주 동안 열린다."},
-{"en":"One of its most famous **traditions** / is a big wooden log / called Caga Tió.","ko":"가장 유명한 전통 중 하나는 '카가 티오'라는 커다란 나무 통나무다."},
-{"en":"Children **hit** the log / with a stick, / just like a piñata.","ko":"아이들은 피냐타처럼 막대기로 통나무를 두드린다."},
-{"en":"Then / candy and small gifts / come out of it!","ko":"그러면 사탕과 작은 선물이 쏟아져 나온다!"},
-{"en":"Visitors can also **enjoy** / stories / and a Christmas parade.","ko":"방문객들은 이야기 공연과 크리스마스 퍼레이드도 즐길 수 있다."},
-{"en":"Far to the north, / Helsinki's market / **offers** something different.","ko":"저 멀리 북쪽, 헬싱키의 마켓은 색다른 것을 내놓는다."},
-{"en":"This year, / you can try / a traditional Christmas sauna.","ko":"올해는 전통 크리스마스 사우나를 체험할 수 있다."},
-{"en":"In Budapest, / people line up / for hot snacks / like chimney cake.","ko":"부다페스트에서는 사람들이 굴뚝빵 같은 따뜻한 간식을 사려고 줄을 선다."},
-{"en":"The list also **includes** / markets / in Prague, Copenhagen, and even Singapore.","ko":"목록에는 프라하, 코펜하겐, 심지어 싱가포르의 마켓도 있다."},
-{"en":"Each market / has its own food, / music, and **customs**.","ko":"마켓마다 고유의 음식, 음악, 풍습이 있다."},
-{"en":"Maybe / the best gift / is simply / walking through one / on a cold night.","ko":"어쩌면 최고의 선물은 추운 밤 그런 마켓을 그저 걸어 보는 일일지도 모른다."}],
-"words":[
-{"word":"pick","ipa":"/pɪk/","pos":"v.","meaning":"고르다, 선택하다","synonym":"choose","example":"**Pick** any card you like."},
-{"word":"begin","ipa":"/bɪˈɡɪn/","pos":"v.","meaning":"시작하다 (began-begun)","synonym":"start","example":"The movie **began** at seven."},
-{"word":"tradition","ipa":"/trəˈdɪʃən/","pos":"n.","meaning":"전통","synonym":"custom","example":"Eating tteokguk is a New Year **tradition**."},
-{"word":"hit","ipa":"/hɪt/","pos":"v.","meaning":"치다, 두드리다","synonym":"strike","example":"He **hit** the ball hard."},
-{"word":"enjoy","ipa":"/ɪnˈdʒɔɪ/","pos":"v.","meaning":"즐기다","synonym":"like","example":"We **enjoyed** the concert."},
-{"word":"offer","ipa":"/ˈɔːfər/","pos":"v.","meaning":"제공하다, 내놓다","synonym":"provide","example":"The hotel **offers** free breakfast."},
-{"word":"include","ipa":"/ɪnˈkluːd/","pos":"v.","meaning":"포함하다","synonym":"contain","example":"The price **includes** tax."},
-{"word":"custom","ipa":"/ˈkʌstəm/","pos":"n.","meaning":"풍습, 관습","synonym":"practice","example":"Bowing is a Korean **custom**."}],
-"idioms":[
-{"phrase":"light up","meaning":"환하게 밝히다","example":"Fireworks **lit up** the sky."},
-{"phrase":"just like","meaning":"꼭 ~처럼","example":"She sings **just like** her mom."},
-{"phrase":"come out of","meaning":"~에서 나오다","example":"A cat **came out of** the box."},
-{"phrase":"line up","meaning":"줄을 서다","example":"People **lined up** for the new phone."},
-{"phrase":"something different","meaning":"색다른 것","example":"Let's eat **something different** tonight."}],
-"key_sentences":[
-{"en":"It began **as a one-day event**.","note":"as + 명사: '~로서'. 처음 시작할 때의 모습을 말할 때 begin as ~ 를 쓴다."},
-{"en":"One of its most famous traditions **is** a big wooden log.","note":"one of the 최상급 + 복수명사: '가장 ~한 것들 중 하나'. 주어는 One이므로 동사는 단수 is."},
-{"en":"Maybe the best gift is **simply walking** through one.","note":"be동사 + 동명사(walking): '~하는 것이다'. 보어 자리에 동명사가 와서 '걷는 일'이라는 뜻."}],
-"questions":[
-{"q":"What is the passage mainly about?","options":["How to bake chimney cake","Some of the world's best Christmas markets","Why saunas are healthy","A new airline in Spain"],"answer":"ⓑ 세계 최고의 크리스마스 마켓들"},
-{"q":"What happens when children hit the Caga Tió?","options":["It sings a song","Candy and small gifts come out","It turns into a tree","It lights up"],"answer":"ⓑ 사탕과 작은 선물이 나온다 (7~8번 문장)"},
-{"q":"What new experience can visitors try in Helsinki this year?","answer":"전통 크리스마스 사우나 (10~11번 문장)"},
-{"q":"T / F : The Barcelona market has always lasted three weeks.","answer":"F — 하루짜리 행사로 시작했다 (4~5번 문장)"}],
-"blanks":[
-{"sentence":"The kids ________ up in front of the ice cream truck.","answer":"lined"},
-{"sentence":"She looks just ________ her older sister.","answer":"like"},
-{"sentence":"Making kimchi together is a family ________.","answer":"tradition"},
-{"sentence":"Does the ticket ________ lunch?","answer":"include"},
-{"sentence":"The café ________ free Wi-Fi to customers.","answer":"offers"}],
-"output_task":"🗣 Speak: 6~11번 문장 쉐도잉 3회.\n✍️ Write: Describe a winter tradition in your family or country. (2문장, one of the most ~ 사용)"}
+{
+ "day": 38,
+ "date": "2026-12-15 (Tue)",
+ "category": "TRAVEL · FOOD",
+ "level": "Intermediate",
+ "title": "Hit the Log, Get a Gift!",
+ "title_ko": "통나무를 두드리면 선물이 나온다고?",
+ "source": {
+  "outlet": "CNN",
+  "title": "Saunas, giant piñata logs and twinkling medieval squares: The world's best Christmas markets for 2026",
+  "url": "https://edition.cnn.com/travel/world-best-christmas-markets"
+ },
+ "background_ko": "CNN 트래블이 2026년 세계 최고의 크리스마스 마켓을 소개했습니다. 바르셀로나의 오래된 마켓에는 막대기로 두드리면 사탕과 선물이 쏟아지는 커다란 통나무가 있고, 헬싱키 마켓에서는 올해 전통 크리스마스 사우나를 체험할 수 있다고 하네요.",
+ "warmup_q": "크리스마스 마켓에 간다면 가장 먼저 먹어 보고 싶은 음식은?",
+ "lines": [
+  {
+   "en": "Every winter, / Christmas markets / light up cities / around the world.",
+   "ko": "매년 겨울, 크리스마스 마켓이 전 세계 도시를 밝힌다."
+  },
+  {
+   "en": "CNN Travel / recently **picked** / some of the best ones / for 2026.",
+   "ko": "CNN 트래블은 최근 2026년 최고의 마켓 몇 곳을 골랐다."
+  },
+  {
+   "en": "Its top pick / is an old market / in Barcelona, Spain.",
+   "ko": "1위로 뽑힌 곳은 스페인 바르셀로나의 오래된 마켓이다."
+  },
+  {
+   "en": "It **began** / as a one-day event / for Santa Llúcia's feast day / on December 13.",
+   "ko": "그것은 12월 13일 성녀 루치아 축일을 기리는 하루짜리 행사로 시작했다."
+  },
+  {
+   "en": "Now / it lasts / about three weeks.",
+   "ko": "지금은 약 3주 동안 열린다."
+  },
+  {
+   "en": "One of its most famous **traditions** / is a big wooden log / called Caga Tió.",
+   "ko": "가장 유명한 전통 중 하나는 '카가 티오'라는 커다란 나무 통나무다."
+  },
+  {
+   "en": "Children **hit** the log / with a stick, / just like a piñata.",
+   "ko": "아이들은 피냐타처럼 막대기로 통나무를 두드린다."
+  },
+  {
+   "en": "Then / candy and small gifts / come out of it!",
+   "ko": "그러면 사탕과 작은 선물이 쏟아져 나온다!"
+  },
+  {
+   "en": "Visitors can also **enjoy** / stories / and a Christmas parade.",
+   "ko": "방문객들은 이야기 공연과 크리스마스 퍼레이드도 즐길 수 있다."
+  },
+  {
+   "en": "Far to the north, / Helsinki's market / **offers** something different.",
+   "ko": "저 멀리 북쪽, 헬싱키의 마켓은 색다른 것을 내놓는다."
+  },
+  {
+   "en": "This year, / you can try / a traditional Christmas sauna.",
+   "ko": "올해는 전통 크리스마스 사우나를 체험할 수 있다."
+  },
+  {
+   "en": "In Budapest, / people line up / for hot snacks / like chimney cake.",
+   "ko": "부다페스트에서는 사람들이 굴뚝빵 같은 따뜻한 간식을 사려고 줄을 선다."
+  },
+  {
+   "en": "The list also **includes** / markets / in Prague, Copenhagen, and even Singapore.",
+   "ko": "목록에는 프라하, 코펜하겐, 심지어 싱가포르의 마켓도 있다."
+  },
+  {
+   "en": "Each market / has its own food, / music, and **customs**.",
+   "ko": "마켓마다 고유의 음식, 음악, 풍습이 있다."
+  },
+  {
+   "en": "Maybe / the best gift / is simply / walking through one / on a cold night.",
+   "ko": "어쩌면 최고의 선물은 추운 밤 그런 마켓을 그저 걸어 보는 일일지도 모른다."
+  }
+ ],
+ "words": [
+  {
+   "word": "pick",
+   "ipa": "/pɪk/",
+   "pos": "v.",
+   "meaning": "고르다, 선택하다",
+   "synonym": "choose",
+   "example": "**Pick** any card you like."
+  },
+  {
+   "word": "begin",
+   "ipa": "/bɪˈɡɪn/",
+   "pos": "v.",
+   "meaning": "시작하다 (began-begun)",
+   "synonym": "start",
+   "example": "The movie **began** at seven."
+  },
+  {
+   "word": "tradition",
+   "ipa": "/trəˈdɪʃən/",
+   "pos": "n.",
+   "meaning": "전통",
+   "synonym": "custom",
+   "example": "Eating tteokguk is a New Year **tradition**."
+  },
+  {
+   "word": "hit",
+   "ipa": "/hɪt/",
+   "pos": "v.",
+   "meaning": "치다, 두드리다",
+   "synonym": "strike",
+   "example": "He **hit** the ball hard."
+  },
+  {
+   "word": "enjoy",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "pos": "v.",
+   "meaning": "즐기다",
+   "synonym": "like",
+   "example": "We **enjoyed** the concert."
+  },
+  {
+   "word": "offer",
+   "ipa": "/ˈɔːfər/",
+   "pos": "v.",
+   "meaning": "제공하다, 내놓다",
+   "synonym": "provide",
+   "example": "The hotel **offers** free breakfast."
+  },
+  {
+   "word": "include",
+   "ipa": "/ɪnˈkluːd/",
+   "pos": "v.",
+   "meaning": "포함하다",
+   "synonym": "contain",
+   "example": "The price **includes** tax."
+  },
+  {
+   "word": "custom",
+   "ipa": "/ˈkʌstəm/",
+   "pos": "n.",
+   "meaning": "풍습, 관습",
+   "synonym": "practice",
+   "example": "Bowing is a Korean **custom**."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "light up",
+   "meaning": "환하게 밝히다",
+   "example": "Fireworks **lit up** the sky."
+  },
+  {
+   "phrase": "just like",
+   "meaning": "꼭 ~처럼",
+   "example": "She sings **just like** her mom."
+  },
+  {
+   "phrase": "come out of",
+   "meaning": "~에서 나오다",
+   "example": "A cat **came out of** the box."
+  },
+  {
+   "phrase": "line up",
+   "meaning": "줄을 서다",
+   "example": "People **lined up** for the new phone."
+  },
+  {
+   "phrase": "something different",
+   "meaning": "색다른 것",
+   "example": "Let's eat **something different** tonight."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "It began **as a one-day event**.",
+   "note": "as + 명사: '~로서'. 처음 시작할 때의 모습을 말할 때 begin as ~ 를 쓴다."
+  },
+  {
+   "en": "One of its most famous traditions **is** a big wooden log.",
+   "note": "one of the 최상급 + 복수명사: '가장 ~한 것들 중 하나'. 주어는 One이므로 동사는 단수 is."
+  },
+  {
+   "en": "Maybe the best gift is **simply walking** through one.",
+   "note": "be동사 + 동명사(walking): '~하는 것이다'. 보어 자리에 동명사가 와서 '걷는 일'이라는 뜻."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the passage mainly about?",
+   "options": [
+    "How to bake chimney cake",
+    "Some of the world's best Christmas markets",
+    "Why saunas are healthy",
+    "A new airline in Spain"
+   ],
+   "answer": "ⓑ 세계 최고의 크리스마스 마켓들"
+  },
+  {
+   "q": "What happens when children hit the Caga Tió?",
+   "options": [
+    "It sings a song",
+    "Candy and small gifts come out",
+    "It turns into a tree",
+    "It lights up"
+   ],
+   "answer": "ⓑ 사탕과 작은 선물이 나온다 (7~8번 문장)"
+  },
+  {
+   "q": "What new experience can visitors try in Helsinki this year?",
+   "answer": "전통 크리스마스 사우나 (10~11번 문장)"
+  },
+  {
+   "q": "T / F : The Barcelona market has always lasted three weeks.",
+   "answer": "F — 하루짜리 행사로 시작했다 (4~5번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "The kids ________ up in front of the ice cream truck.",
+   "answer": "lined"
+  },
+  {
+   "sentence": "She looks just ________ her older sister.",
+   "answer": "like"
+  },
+  {
+   "sentence": "Making kimchi together is a family ________.",
+   "answer": "tradition"
+  },
+  {
+   "sentence": "Does the ticket ________ lunch?",
+   "answer": "include"
+  },
+  {
+   "sentence": "The café ________ free Wi-Fi to customers.",
+   "answer": "offers"
+  }
+ ],
+ "output_task": "🗣 Speak: 6~11번 문장 쉐도잉 3회.\n✍️ Write: Describe a winter tradition in your family or country. (2문장, one of the most ~ 사용)",
+ "discussion": [
+  "What's a winter tradition in your family?",
+  "Which market would you visit and why?",
+  "Do you prefer saunas or hot snacks on a cold day?"
+ ]
+}

@@ -1,6 +1,7 @@
 // Usage: node make_week_email.js <pdf filename> <lesson1.json> ... <lesson7.json>
 // Prints the weekly email HTML (index of the week's lessons; full content is in the attached PDF).
 const fs = require('fs');
+const speaking = require('./speaking');
 const [pdfName, ...files] = process.argv.slice(2);
 const L = files.map(f => JSON.parse(fs.readFileSync(f, 'utf8')));
 const esc = s => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -20,4 +21,5 @@ console.log(`<div style="font-family:Arial,'Malgun Gothic',sans-serif;max-width:
 <div style="font-size:13px">DAY ${L[0].day} – DAY ${L[L.length - 1].day}</div></div>
 <p style="text-align:center;margin:16px 0;font-weight:bold;color:#c8102e">📎 7편을 합친 인쇄용 PDF(${esc(pdfName)})가 첨부되어 있습니다.<br><span style="font-weight:normal;font-size:13px;color:#5d6678">하루 한 편(약 4쪽)씩, 각 편 마지막 쪽에 정답이 있습니다.</span></p>
 <table style="border-collapse:collapse;width:100%">${rows}</table>
+${L.map(speaking.html).join('\n')}
 <p style="font-size:12px;color:#888;margin-top:20px">모든 지문은 원문 기사를 바탕으로 학습용으로 새로 쓴 글입니다.</p></div>`);
