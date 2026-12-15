@@ -2,14 +2,14 @@
 
 ## ⚠️ 2026-12-15 사용자 요청으로 변경 (최우선 규칙)
 - **국문 메일은 더 이상 보내지 않는다.** (아래 국문 섹션은 기록용)
-- **발송은 주 1회: 매주 금요일 아침(KST)** 에 **다음 주 월~일 7편**을 한 번에 보낸다.
-  - 7편 lesson JSON(`lessons/<각 날짜>.json`)과 각 PDF를 만든 뒤 `pdfunite`로 합쳐 `pdf/week-<월요일 날짜>.pdf` 1개로 만든다.
-  - 메일 1통: 제목 `[Weekly English] <월 날짜>~<일 날짜> · DAY a–b`, 본문은 `node daily-reading/make_week_email.js <pdf 파일명> <json 7개>` 출력, 합친 PDF를 파일 참조로 첨부(filename `WeeklyEnglish_<월>_<일>.pdf`).
-  - 전환기: 2026-12-16(수)~12-20(일)은 기존처럼 매일 영어 1편만 발송, 12-18(금)부터 주간 발송 시작(12-21~27분).
+- **발송은 주 1회: 매주 금요일 아침(KST)** 에 **다음 주 월~금 5편**을 한 번에 보낸다(12-15 사용자: '월-금 할 거 미리 보내줘 뽑게' → 주말분 없음).
+  - 5편 lesson JSON(`lessons/<각 날짜>.json`)과 각 PDF를 만든 뒤 `pdfunite`로 합쳐 `pdf/week-<월요일 날짜>.pdf` 1개로 만든다.
+  - 메일 1통: 제목 `[Weekly English] <월 날짜>~<일 날짜> · DAY a–b`, 본문은 `node daily-reading/make_week_email.js <pdf 파일명> <json 5개>` 출력, 합친 PDF를 파일 참조로 첨부(filename `WeeklyEnglish_<월>_<일>.pdf`).
+  - 12-15(화) 저녁에 이번 주 월~금(DAY 37~41) 묶음을 미리 발송 완료 → 매일 발송 예약은 종료. 12-18(금)부터 주간 발송(12-21~25분).
 - **더 다양하게** (요일별 분야표·3개 매체 순환은 폐지):
-  - 매체 풀: CNBC, CNN, The Korea Herald, BBC, NPR, AP News, The Guardian, Reuters, Smithsonian Magazine, Atlas Obscura 등. **한 주 7편에서 같은 매체는 최대 2번**, 직전 편과 같은 매체 금지.
-  - 주제: 테크, 음식, 여행, 과학, 동물, 우주, 스포츠, 건강, 역사, 환경, 예술·음악, 언어, 일·돈, 사람 이야기, 신기한 뉴스 등. **한 주 7편이 모두 다른 분야**, 최근 14편과도 겹치지 않게.
-  - 글 형식을 섞는다(JSON에 `format` 필드): `News`(기사), `Interview`(Q/A 문답), `Dialogue`(두 사람 대화 A:/B:), `Column`(의견 칼럼), `Story`(사람 이야기·내러티브), `Explainer`(Why/How 설명). **한 주에 최소 4가지 형식.** 형식이 달라도 사실은 기사에 근거하고, 대화·인터뷰 형식이면 '기사 내용을 바탕으로 재구성'임을 background_ko에 밝힌다.
+  - 매체 풀: CNBC, CNN, The Korea Herald, NPR, Smithsonian Magazine, Atlas Obscura 등(BBC·AP·Guardian은 WebSearch가 막혀 사용 불가). **한 주 5편에서 같은 매체는 최대 2번**, 직전 편과 같은 매체 금지.
+  - 주제: 테크, 음식, 여행, 과학, 동물, 우주, 스포츠, 건강, 역사, 환경, 예술·음악, 언어, 일·돈, 사람 이야기, 신기한 뉴스 등. **한 주 5편이 모두 다른 분야**, 최근 14편과도 겹치지 않게.
+  - 글 형식을 섞는다(JSON에 `format` 필드): `News`(기사), `Interview`(Q/A 문답), `Dialogue`(두 사람 대화 A:/B:), `Column`(의견 칼럼), `Story`(사람 이야기·내러티브), `Explainer`(Why/How 설명). **한 주에 최소 3가지 형식.** 형식이 달라도 사실은 기사에 근거하고, 대화·인터뷰 형식이면 '기사 내용을 바탕으로 재구성'임을 background_ko에 밝힌다.
 - **James 말하기 챗용 스크립트**(사용자 요청 12-15): 모든 메일 본문 끝에 붙여 넣기용 스크립트가 자동으로 들어간다(`speaking.js`, make_email.js·make_week_email.js가 사용). JSON에 `discussion`[3](영어 토론 질문, 그 글에 맞게)을 꼭 쓴다.
   - 정치·선거·주가 시황·전쟁·사건사고 제외, 수준 Intermediate, 15줄·단어 8·숙어 5·핵심 문장 3·문제 4·빈칸 5는 유지.
 

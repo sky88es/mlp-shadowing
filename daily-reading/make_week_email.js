@@ -17,9 +17,9 @@ const rows = L.map(d => `<tr>
 console.log(`<div style="font-family:Arial,'Malgun Gothic',sans-serif;max-width:640px;color:#1d2433;line-height:1.6">
 <div style="background:#0b3d91;color:#fff;padding:16px 18px;border-radius:8px">
 <div style="font-size:12px;opacity:.85">Weekly English Reading · Intermediate</div>
-<div style="font-size:21px;font-weight:bold;margin:6px 0">다음 주 7편 (${first} ~ ${last})</div>
+<div style="font-size:21px;font-weight:bold;margin:6px 0">영어 읽기 ${L.length}편 (${first} ~ ${last})</div>
 <div style="font-size:13px">DAY ${L[0].day} – DAY ${L[L.length - 1].day}</div></div>
-<p style="text-align:center;margin:16px 0;font-weight:bold;color:#c8102e">📎 7편을 합친 인쇄용 PDF(${esc(pdfName)})가 첨부되어 있습니다.<br><span style="font-weight:normal;font-size:13px;color:#5d6678">하루 한 편(약 4쪽)씩, 각 편 마지막 쪽에 정답이 있습니다.</span></p>
+<p style="text-align:center;margin:16px 0;font-weight:bold;color:#c8102e">📎 ${L.length}편을 합친 인쇄용 PDF(${esc(pdfName)})가 첨부되어 있습니다.<br><span style="font-weight:normal;font-size:13px;color:#5d6678">하루 한 편(약 4쪽)씩, 각 편 마지막 쪽에 정답이 있습니다.</span></p>
 <table style="border-collapse:collapse;width:100%">${rows}</table>
 ${L.map(speaking.html).join('\n')}
 <p style="font-size:12px;color:#888;margin-top:20px">모든 지문은 원문 기사를 바탕으로 학습용으로 새로 쓴 글입니다.</p></div>`);
