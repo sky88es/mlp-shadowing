@@ -58,6 +58,14 @@ ol.q{padding-left:20px}ol.q li{margin-bottom:8px;break-inside:avoid}
 .routine table td{border:none;padding:3px 6px}
 .ck{width:14px;height:14px;border:1.5px solid var(--sub);border-radius:3px;display:inline-block}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.talk{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px;break-inside:avoid}
+.talk .tt{font-weight:700;color:var(--acc2);font-size:10.5pt}
+.talk .sit{font-size:8.5pt;color:var(--sub);margin-bottom:4px}
+.talk .ln{display:grid;grid-template-columns:18px 1fr;gap:0 6px;padding:2px 0}
+.talk .sp{font-weight:700;color:var(--acc);font-size:9pt}
+.talk .en{font-family:'Source Serif 4',serif;font-size:10.5pt}
+.talk .ko{grid-column:2;color:var(--sub);font-size:8.5pt}
+.talk .xp{margin-top:5px;font-size:8.5pt;background:var(--soft);border-radius:6px;padding:5px 8px}
 </style></head><body>
 
 <div class="cover">
@@ -109,6 +117,11 @@ ${d.key_sentences.map(k => `<div class="key"><div class="en">${hl(k.en)}</div><d
 
 <h2><span class="n">9</span>Speak & Write · 말하기 · 쓰기</h2>
 <div class="box pre">${esc(d.output_task)}</div>
+
+${d.daily_talk && d.daily_talk.length ? `<h2 class="page"><span class="n">10</span>Daily Talk · 미국인 일상 대화 ${d.daily_talk.length}개</h2>
+${d.daily_talk.map((t, i) => `<div class="talk"><div class="tt">Talk ${i + 1}. ${esc(t.title)}</div><div class="sit">${esc(t.situation_ko)}</div>
+${t.lines.map(l => `<div class="ln"><span class="sp">${esc(l.s)}</span><span class="en">${hl(l.en)}</span><span class="ko">${esc(l.ko)}</span></div>`).join('')}
+<div class="xp">${(t.expressions || []).map(x => `<b>${esc(x.phrase)}</b> ${esc(x.meaning)}`).join(' &nbsp;·&nbsp; ')}</div></div>`).join('')}` : ''}
 
 <h2><span class="n">✓</span>Answer Key · 정답</h2>
 <div class="two"><div><b>확인 문제</b><ol class="ans">${d.questions.map(q => `<li>${esc(q.answer)}</li>`).join('')}</ol></div>
