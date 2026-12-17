@@ -1,0 +1,405 @@
+{
+ "day": 46,
+ "date": "2026-12-25 (Fri)",
+ "category": "HISTORY · BOOKS",
+ "format": "Story",
+ "level": "Intermediate",
+ "title": "A Christmas Story Written in a Rush",
+ "title_ko": "급하게 쓴 크리스마스 이야기",
+ "source": {
+  "outlet": "Smithsonian Magazine",
+  "title": "The History of O. Henry's 'The Gift of the Magi'",
+  "url": "https://www.smithsonianmag.com/history/history-o-henrys-gift-magi-180973840/"
+ },
+ "background_ko": "메리 크리스마스! 오늘은 오 헨리의 단편 「크리스마스 선물(The Gift of the Magi)」이 어떻게 탄생했는지에 관한 이야기입니다. 스미스소니언 매거진에 따르면 이 이야기는 1905년 신문에 처음 실렸고, 마감에 쫓겨 몇 시간 만에 쓰였다고 전해집니다(2시간이라는 말도, 3시간이라는 말도 있어요).",
+ "warmup_q": "마감에 쫓겨 급하게 했는데 오히려 결과가 좋았던 일이 있나요?",
+ "lines": [
+  {
+   "en": "In December 1905, / a New York newspaper / **needed** a Christmas story / — fast.",
+   "ko": "1905년 12월, 뉴욕의 한 신문사는 크리스마스 이야기가 필요했다. 그것도 급하게."
+  },
+  {
+   "en": "The writer was O. Henry, / famous for stories / with surprise endings.",
+   "ko": "작가는 반전 결말로 유명한 오 헨리였다."
+  },
+  {
+   "en": "But he / had not written / a single word.",
+   "ko": "하지만 그는 단 한 단어도 쓰지 않은 상태였다."
+  },
+  {
+   "en": "Someone from the paper / came to his door / to pick up the story.",
+   "ko": "신문사의 누군가가 원고를 받으러 그의 집 문 앞에 왔다."
+  },
+  {
+   "en": "So O. Henry / sat down / and wrote it / in just a few hours.",
+   "ko": "그래서 오 헨리는 앉아서 단 몇 시간 만에 그것을 썼다."
+  },
+  {
+   "en": "Some say / it took two hours; / others say three.",
+   "ko": "2시간 걸렸다는 사람도 있고, 3시간이라는 사람도 있다."
+  },
+  {
+   "en": "The story is about / a young couple, / Della and Jim, / who have very little money.",
+   "ko": "이야기는 돈이 거의 없는 젊은 부부 델라와 짐에 관한 것이다."
+  },
+  {
+   "en": "Della **sells** her beautiful long hair / to buy Jim a chain / for his watch.",
+   "ko": "델라는 짐의 시계줄을 사려고 아름다운 긴 머리카락을 판다."
+  },
+  {
+   "en": "But Jim / has sold his watch / to buy her combs / for her hair.",
+   "ko": "그런데 짐은 그녀의 머리빗을 사려고 시계를 팔았다."
+  },
+  {
+   "en": "In the end, / neither gift / is **useful**.",
+   "ko": "결국 두 선물 모두 쓸모가 없다."
+  },
+  {
+   "en": "But / they show / how much / the two **love** each other.",
+   "ko": "하지만 그 선물들은 두 사람이 얼마나 서로 사랑하는지 보여 준다."
+  },
+  {
+   "en": "The story came out / in 1905 / and later appeared / in a book in 1906.",
+   "ko": "이야기는 1905년에 실렸고, 나중에 1906년 책에 수록되었다."
+  },
+  {
+   "en": "More than 120 years later, / people still read it / every Christmas.",
+   "ko": "120년이 넘게 지난 지금도 사람들은 매년 크리스마스에 그것을 읽는다."
+  },
+  {
+   "en": "Not bad / for a story / written in a **rush**!",
+   "ko": "급하게 쓴 이야기치고는 나쁘지 않다!"
+  },
+  {
+   "en": "Maybe / the best gifts / are not things, / but the love / behind them.",
+   "ko": "어쩌면 최고의 선물은 물건이 아니라, 그 뒤에 담긴 사랑일 것이다."
+  }
+ ],
+ "words": [
+  {
+   "word": "need",
+   "ipa": "/niːd/",
+   "pos": "v.",
+   "meaning": "필요로 하다",
+   "synonym": "require",
+   "example": "I **need** a new laptop."
+  },
+  {
+   "word": "ending",
+   "ipa": "/ˈendɪŋ/",
+   "pos": "n.",
+   "meaning": "결말",
+   "synonym": "finish",
+   "example": "The movie had a happy **ending**."
+  },
+  {
+   "word": "single",
+   "ipa": "/ˈsɪŋɡl/",
+   "pos": "adj.",
+   "meaning": "단 하나의",
+   "synonym": "one",
+   "example": "He didn't say a **single** word."
+  },
+  {
+   "word": "sell",
+   "ipa": "/sel/",
+   "pos": "v.",
+   "meaning": "팔다 (sold-sold)",
+   "synonym": "trade",
+   "example": "They **sold** their old car."
+  },
+  {
+   "word": "comb",
+   "ipa": "/koʊm/",
+   "pos": "n.",
+   "meaning": "빗, 머리빗",
+   "synonym": "—",
+   "example": "She bought a silver **comb**."
+  },
+  {
+   "word": "useful",
+   "ipa": "/ˈjuːsfl/",
+   "pos": "adj.",
+   "meaning": "쓸모 있는",
+   "synonym": "helpful",
+   "example": "This app is really **useful**."
+  },
+  {
+   "word": "each other",
+   "ipa": "/iːtʃ ˈʌðər/",
+   "pos": "pron.",
+   "meaning": "서로",
+   "synonym": "one another",
+   "example": "They help **each other**."
+  },
+  {
+   "word": "rush",
+   "ipa": "/rʌʃ/",
+   "pos": "n.",
+   "meaning": "서두름, 급함",
+   "synonym": "hurry",
+   "example": "I'm in a **rush** this morning."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "pick up",
+   "meaning": "가지러 가다, 받아 오다",
+   "example": "I'll **pick up** the kids at 3."
+  },
+  {
+   "phrase": "sit down",
+   "meaning": "앉다",
+   "example": "Please **sit down** and relax."
+  },
+  {
+   "phrase": "in the end",
+   "meaning": "결국",
+   "example": "**In the end**, we stayed home."
+  },
+  {
+   "phrase": "Not bad!",
+   "meaning": "나쁘지 않네!, 괜찮네!",
+   "example": "\"I got 85 points.\" \"**Not bad!**\""
+  },
+  {
+   "phrase": "in a rush",
+   "meaning": "급하게, 서둘러",
+   "example": "Sorry, I'm **in a rush** today."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "But he **had not written** a single word.",
+   "note": "과거완료(had + p.p.): 과거 어느 시점(신문사가 원고를 기다릴 때)까지 아직 ~하지 않은 상태."
+  },
+  {
+   "en": "Della sells her hair **to buy** Jim a chain for his watch.",
+   "note": "to부정사의 목적 '~하기 위해'. buy A B = A에게 B를 사 주다(4형식)."
+  },
+  {
+   "en": "**Neither** gift is useful.",
+   "note": "neither + 단수명사 + 단수동사: '둘 다 ~아니다'."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the passage mainly about?",
+   "options": [
+    "How to write a novel",
+    "How O. Henry wrote 'The Gift of the Magi' and what it is about",
+    "The history of newspapers",
+    "Why watches were expensive in 1905"
+   ],
+   "answer": "ⓑ 「크리스마스 선물」의 탄생과 줄거리"
+  },
+  {
+   "q": "What did Della sell?",
+   "options": [
+    "Her watch",
+    "Her hair",
+    "Her combs",
+    "Her book"
+   ],
+   "answer": "ⓑ 머리카락 (8번 문장)"
+  },
+  {
+   "q": "Why is neither gift useful in the end?",
+   "answer": "델라는 머리카락을, 짐은 시계를 팔았기 때문 (8~10번 문장)"
+  },
+  {
+   "q": "T / F : O. Henry spent weeks writing the story.",
+   "answer": "F — 단 몇 시간 (5~6번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "Can you pick ________ some milk on the way home?",
+   "answer": "up"
+  },
+  {
+   "sentence": "________ the end, everything worked out fine.",
+   "answer": "In"
+  },
+  {
+   "sentence": "Sorry, I can't talk now. I'm in a ________.",
+   "answer": "rush"
+  },
+  {
+   "sentence": "My brother and I always help each ________.",
+   "answer": "other"
+  },
+  {
+   "sentence": "This map is very ________ for tourists.",
+   "answer": "useful"
+  }
+ ],
+ "discussion": [
+  "What's the most meaningful gift you have ever given someone?",
+  "Do you work better with a deadline or without one?",
+  "What does 'the love behind a gift' mean to you?"
+ ],
+ "daily_talk": [
+  {
+   "title": "Christmas Morning",
+   "situation_ko": "크리스마스 아침, 아이들과",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Merry Christmas, girls! Did you sleep okay?",
+     "ko": "메리 크리스마스, 얘들아! 잘 잤어?"
+    },
+    {
+     "s": "B",
+     "en": "Merry Christmas! Can we open our presents now?",
+     "ko": "메리 크리스마스! 이제 선물 열어도 돼?"
+    },
+    {
+     "s": "A",
+     "en": "Hold on, let's grab some cocoa first.",
+     "ko": "잠깐, 코코아 먼저 타자."
+    },
+    {
+     "s": "B",
+     "en": "Aww, but we've been waiting forever!",
+     "ko": "아잉, 우리 엄청 오래 기다렸는데!"
+    },
+    {
+     "s": "A",
+     "en": "Ha, okay, okay. One present each before breakfast.",
+     "ko": "하, 알았어, 알았어. 아침 먹기 전에 한 개씩."
+    },
+    {
+     "s": "B",
+     "en": "Yay! You're the best, Dad!",
+     "ko": "야호! 아빠 최고!"
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "Hold on.",
+     "meaning": "잠깐만"
+    },
+    {
+     "phrase": "forever",
+     "meaning": "(과장) 엄청 오래"
+    },
+    {
+     "phrase": "You're the best!",
+     "meaning": "최고야!"
+    }
+   ]
+  },
+  {
+   "title": "Video Call with Grandma",
+   "situation_ko": "외국 사는 친척과 영상 통화할 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hi, Grandma! Can you hear us okay?",
+     "ko": "할머니, 안녕하세요! 잘 들려요?"
+    },
+    {
+     "s": "B",
+     "en": "Yes, but you're frozen. Oh, there you are!",
+     "ko": "응, 근데 화면이 멈췄네. 아, 이제 보인다!"
+    },
+    {
+     "s": "A",
+     "en": "Sorry, the Wi-Fi's a little spotty today.",
+     "ko": "죄송해요, 오늘 와이파이가 좀 불안정해요."
+    },
+    {
+     "s": "B",
+     "en": "No worries. Look at you all! The kids have grown so much!",
+     "ko": "괜찮아. 다들 좀 봐라! 애들 많이 컸네!"
+    },
+    {
+     "s": "A",
+     "en": "I know, right? They want to sing you a carol.",
+     "ko": "그쵸? 애들이 할머니께 캐럴 불러 드리고 싶대요."
+    },
+    {
+     "s": "B",
+     "en": "Oh, how sweet! Go ahead, I'm all ears.",
+     "ko": "어머, 귀여워라! 해 봐, 잘 듣고 있을게."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "You're frozen.",
+     "meaning": "(영상) 화면이 멈췄어"
+    },
+    {
+     "phrase": "spotty",
+     "meaning": "(연결이) 끊겼다 됐다 하는"
+    },
+    {
+     "phrase": "I'm all ears.",
+     "meaning": "귀 기울여 듣고 있어"
+    }
+   ]
+  },
+  {
+   "title": "Dreaming of a Trip",
+   "situation_ko": "친구와 내년 여행 계획을 이야기할 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "So, any travel plans for next year?",
+     "ko": "그래서 내년에 여행 계획 있어?"
+    },
+    {
+     "s": "B",
+     "en": "I've always wanted to visit Southeast Asia. Maybe Myanmar.",
+     "ko": "동남아에 꼭 가 보고 싶었어. 미얀마 같은 데."
+    },
+    {
+     "s": "A",
+     "en": "Oh, wow. What makes you want to go there?",
+     "ko": "오, 와. 왜 거기에 가고 싶어?"
+    },
+    {
+     "s": "B",
+     "en": "The temples, the people... It's been on my bucket list for years.",
+     "ko": "사원들, 사람들... 몇 년째 버킷리스트에 있었거든."
+    },
+    {
+     "s": "A",
+     "en": "That's awesome. Would you take the whole family?",
+     "ko": "멋지다. 가족 다 데리고 갈 거야?"
+    },
+    {
+     "s": "B",
+     "en": "Hopefully! Once the kids are a bit older.",
+     "ko": "그러길 바라! 애들이 좀 더 크면."
+    },
+    {
+     "s": "A",
+     "en": "Well, I hope it happens. Send me pictures!",
+     "ko": "꼭 가길 바랄게. 사진 보내 줘!"
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "What makes you want to ~?",
+     "meaning": "왜 ~하고 싶어?"
+    },
+    {
+     "phrase": "bucket list",
+     "meaning": "죽기 전에 하고 싶은 일 목록"
+    },
+    {
+     "phrase": "Once ~",
+     "meaning": "일단 ~하면, ~하고 나면"
+    }
+   ]
+  }
+ ],
+ "free_talk": [
+  "How does your family usually spend Christmas Day?",
+  "Where is the top place on your travel bucket list? Why?",
+  "If you could give one gift to someone who helps others, what would it be?"
+ ],
+ "output_task": "🗣 Speak: 7~11번 문장 쉐도잉 3회 (델라와 짐 이야기 요약해 말해 보기).\n✍️ Write: A gift with love behind it. (2문장, in the end 사용)"
+}

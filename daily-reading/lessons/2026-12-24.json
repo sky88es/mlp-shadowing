@@ -1,0 +1,405 @@
+{
+ "day": 45,
+ "date": "2026-12-24 (Thu)",
+ "category": "MUSIC · CULTURE",
+ "format": "Column",
+ "level": "Intermediate",
+ "title": "Why We Play the Same Christmas Songs",
+ "title_ko": "우리는 왜 매년 같은 캐럴을 들을까",
+ "source": {
+  "outlet": "NPR",
+  "title": "From Olivia Rodrigo to 'The Gilded Age,' these artists' holiday songs fit every taste",
+  "url": "https://www.npr.org/2026/12/14/nx-s1-6078201/from-olivia-rodrigo-to-the-gilded-age-these-artists-holiday-songs-fit-every-taste"
+ },
+ "background_ko": "크리스마스이브의 글은 '칼럼(의견 글)' 형식입니다. NPR 보도에 따르면 올해도 머라이어 캐리의 캐럴이 차트 1위로 돌아왔고, 올리비아 로드리고의 새 캐럴 'Take Me Home (4 Christmas)'은 올해 가장 눈에 띄는 신곡으로 꼽혔습니다. 이 사실을 바탕으로 '왜 우리는 같은 노래를 매년 들을까'를 생각해 봅니다.",
+ "warmup_q": "크리스마스에 꼭 듣는 노래가 있나요? 그 노래를 들으면 무엇이 떠오르나요?",
+ "lines": [
+  {
+   "en": "Every December, / the same songs / **come back** / like old friends.",
+   "ko": "매년 12월, 같은 노래들이 오랜 친구처럼 돌아온다."
+  },
+  {
+   "en": "This year, / Mariah Carey's Christmas hit / is back at No. 1 / on the charts.",
+   "ko": "올해도 머라이어 캐리의 크리스마스 히트곡이 차트 1위로 돌아왔다."
+  },
+  {
+   "en": "The song / is more than 30 years old.",
+   "ko": "그 노래는 30년도 더 됐다."
+  },
+  {
+   "en": "New holiday songs / come out every year, / too.",
+   "ko": "새 캐럴도 매년 나온다."
+  },
+  {
+   "en": "Olivia Rodrigo / released a sweet song / about meeting her boyfriend's family.",
+   "ko": "올리비아 로드리고는 남자친구 가족을 만나러 가는 내용의 달콤한 노래를 발표했다."
+  },
+  {
+   "en": "NPR called it / the season's most **prominent** new pop holiday song.",
+   "ko": "NPR은 그것을 이번 시즌 가장 눈에 띄는 새 팝 캐럴이라고 불렀다."
+  },
+  {
+   "en": "Still, / the old songs / usually **win**.",
+   "ko": "그래도 보통은 옛 노래가 이긴다."
+  },
+  {
+   "en": "Why? / I think / it's because music / holds our **memories**.",
+   "ko": "왜일까? 나는 음악이 우리의 추억을 담고 있기 때문이라고 생각한다."
+  },
+  {
+   "en": "One song / can **take you back** / to your childhood living room.",
+   "ko": "노래 한 곡이 당신을 어린 시절 거실로 데려갈 수 있다."
+  },
+  {
+   "en": "You can almost smell / the cookies / and see the tree lights.",
+   "ko": "쿠키 냄새가 나고 트리 불빛이 보이는 것만 같다."
+  },
+  {
+   "en": "In a busy, **changing** world, / these songs feel safe.",
+   "ko": "바쁘고 변하는 세상에서, 이런 노래들은 안전하게 느껴진다."
+  },
+  {
+   "en": "They tell us: / some things / stay the same.",
+   "ko": "노래들은 말한다. 어떤 것들은 그대로라고."
+  },
+  {
+   "en": "Maybe / that's why we sing them / with our kids.",
+   "ko": "아마 그래서 우리는 아이들과 함께 그 노래를 부르는 것일 테다."
+  },
+  {
+   "en": "We're **passing on** / more than a song. / We're passing on a feeling.",
+   "ko": "우리는 노래 이상의 것을 물려준다. 하나의 감정을 물려주는 것이다."
+  },
+  {
+   "en": "So tonight, / play your favorite carol / and **sing along** / — loudly.",
+   "ko": "그러니 오늘 밤, 좋아하는 캐럴을 틀고 따라 부르자. 크게."
+  }
+ ],
+ "words": [
+  {
+   "word": "hit",
+   "ipa": "/hɪt/",
+   "pos": "n.",
+   "meaning": "인기곡, 히트작",
+   "synonym": "success",
+   "example": "That song was a huge **hit**."
+  },
+  {
+   "word": "release",
+   "ipa": "/rɪˈliːs/",
+   "pos": "v.",
+   "meaning": "발표하다, 출시하다",
+   "synonym": "put out",
+   "example": "The band **released** a new album."
+  },
+  {
+   "word": "prominent",
+   "ipa": "/ˈprɑːmɪnənt/",
+   "pos": "adj.",
+   "meaning": "눈에 띄는, 두드러진",
+   "synonym": "notable",
+   "example": "She is a **prominent** writer."
+  },
+  {
+   "word": "win",
+   "ipa": "/wɪn/",
+   "pos": "v.",
+   "meaning": "이기다",
+   "synonym": "beat",
+   "example": "Our team **won** the game."
+  },
+  {
+   "word": "memory",
+   "ipa": "/ˈmeməri/",
+   "pos": "n.",
+   "meaning": "기억, 추억",
+   "synonym": "recollection",
+   "example": "I have happy **memories** of that trip."
+  },
+  {
+   "word": "childhood",
+   "ipa": "/ˈtʃaɪldhʊd/",
+   "pos": "n.",
+   "meaning": "어린 시절",
+   "synonym": "youth",
+   "example": "I spent my **childhood** in Busan."
+  },
+  {
+   "word": "changing",
+   "ipa": "/ˈtʃeɪndʒɪŋ/",
+   "pos": "adj.",
+   "meaning": "변하는",
+   "synonym": "shifting",
+   "example": "We live in a fast-**changing** world."
+  },
+  {
+   "word": "loudly",
+   "ipa": "/ˈlaʊdli/",
+   "pos": "adv.",
+   "meaning": "크게, 큰 소리로",
+   "synonym": "noisily",
+   "example": "The kids laughed **loudly**."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "come back",
+   "meaning": "돌아오다",
+   "example": "Winter always **comes back**."
+  },
+  {
+   "phrase": "take ~ back (to)",
+   "meaning": "~을 (과거로) 떠올리게 하다",
+   "example": "This smell **takes me back** to my school days."
+  },
+  {
+   "phrase": "stay the same",
+   "meaning": "그대로이다",
+   "example": "Some things never **stay the same**."
+  },
+  {
+   "phrase": "pass on",
+   "meaning": "물려주다, 전하다",
+   "example": "Grandma **passed on** her recipe to me."
+  },
+  {
+   "phrase": "sing along",
+   "meaning": "따라 부르다",
+   "example": "Everyone **sang along** to the song."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "The song is **more than 30 years old**.",
+   "note": "more than + 숫자: '~이상, ~넘게'. 나이·기간을 말할 때 숫자 + years old."
+  },
+  {
+   "en": "One song **can take you back to** your childhood living room.",
+   "note": "take A back to B: 'A를 B(과거의 장소·시절)로 데려가다' = 생각나게 하다."
+  },
+  {
+   "en": "We're passing on **more than** a song.",
+   "note": "more than + 명사: '~ 이상의 것'. 뒤 문장에서 a feeling으로 대비해 강조한다."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the main idea of the column?",
+   "options": [
+    "New songs are better than old songs",
+    "Old Christmas songs stay popular because they hold our memories",
+    "Mariah Carey is retiring",
+    "Kids don't like carols"
+   ],
+   "answer": "ⓑ 옛 캐럴은 추억을 담고 있어서 계속 사랑받는다"
+  },
+  {
+   "q": "What is Olivia Rodrigo's new song about?",
+   "options": [
+    "Snow",
+    "Meeting her boyfriend's family",
+    "Santa's reindeer",
+    "A lost dog"
+   ],
+   "answer": "ⓑ 남자친구 가족을 만나는 것 (5번 문장)"
+  },
+  {
+   "q": "According to the writer, why do old songs feel safe?",
+   "answer": "바쁘고 변하는 세상에서 어떤 것은 그대로라고 말해 주기 때문 (11~12번 문장)"
+  },
+  {
+   "q": "T / F : Mariah Carey's song came out this year.",
+   "answer": "F — 30년도 더 된 노래 (3번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "This photo takes me ________ to my wedding day.",
+   "answer": "back"
+  },
+  {
+   "sentence": "Everyone, sing ________ with me!",
+   "answer": "along"
+  },
+  {
+   "sentence": "My dad passed ________ his old guitar to me.",
+   "answer": "on"
+  },
+  {
+   "sentence": "The singer will ________ a new album next month.",
+   "answer": "release"
+  },
+  {
+   "sentence": "I have many happy ________ of my hometown.",
+   "answer": "memories"
+  }
+ ],
+ "discussion": [
+  "Which Christmas song takes you back to your childhood?",
+  "What song would you like to pass on to your children?",
+  "Do you prefer old songs or new songs? Why?"
+ ],
+ "daily_talk": [
+  {
+   "title": "Christmas Eve Service",
+   "situation_ko": "교회에서 이웃을 성탄 전야 예배에 초대할 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hey, are you doing anything for Christmas Eve?",
+     "ko": "저기, 크리스마스이브에 뭐 하세요?"
+    },
+    {
+     "s": "B",
+     "en": "Nothing big. Probably just dinner at home. Why?",
+     "ko": "별거 없어요. 아마 집에서 저녁 먹을 거예요. 왜요?"
+    },
+    {
+     "s": "A",
+     "en": "Our church has a candlelight service at 7. You should come!",
+     "ko": "우리 교회에서 7시에 촛불 예배가 있어요. 오세요!"
+    },
+    {
+     "s": "B",
+     "en": "That sounds beautiful. Is it okay to bring the kids?",
+     "ko": "멋지네요. 애들 데려가도 괜찮아요?"
+    },
+    {
+     "s": "A",
+     "en": "Totally. There's even hot chocolate afterward.",
+     "ko": "당연하죠. 끝나고 핫초코도 있어요."
+    },
+    {
+     "s": "B",
+     "en": "Okay, we're in. Thanks for inviting us!",
+     "ko": "좋아요, 갈게요. 초대해 줘서 고마워요!"
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "Are you doing anything for ~?",
+     "meaning": "~에 뭐 하세요?"
+    },
+    {
+     "phrase": "We're in.",
+     "meaning": "우리도 갈게요/할게요"
+    },
+    {
+     "phrase": "Thanks for inviting us!",
+     "meaning": "초대해 줘서 고마워요!"
+    }
+   ]
+  },
+  {
+   "title": "Piano Recital Nerves",
+   "situation_ko": "아이 피아노 발표회 직전, 아빠와 딸",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Daddy, I'm so nervous. What if I mess up?",
+     "ko": "아빠, 너무 떨려. 틀리면 어떡해?"
+    },
+    {
+     "s": "B",
+     "en": "It's okay to be nervous. Everyone gets butterflies.",
+     "ko": "떨리는 건 괜찮아. 누구나 긴장해."
+    },
+    {
+     "s": "A",
+     "en": "Even you?",
+     "ko": "아빠도?"
+    },
+    {
+     "s": "B",
+     "en": "Even me! I still get nervous when I play guitar for people.",
+     "ko": "아빠도! 사람들 앞에서 기타 칠 때 아직도 떨려."
+    },
+    {
+     "s": "A",
+     "en": "Really? What do you do?",
+     "ko": "정말? 그럼 어떻게 해?"
+    },
+    {
+     "s": "B",
+     "en": "I take a deep breath and just enjoy the music. You've got this!",
+     "ko": "숨을 크게 쉬고 그냥 음악을 즐겨. 넌 할 수 있어!"
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "mess up",
+     "meaning": "망치다, 실수하다"
+    },
+    {
+     "phrase": "get butterflies",
+     "meaning": "(긴장해서) 가슴이 두근거리다"
+    },
+    {
+     "phrase": "You've got this!",
+     "meaning": "넌 할 수 있어!"
+    }
+   ]
+  },
+  {
+   "title": "Checking In at a Hotel",
+   "situation_ko": "호텔 프런트에서 체크인할 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Good evening! Checking in?",
+     "ko": "안녕하세요! 체크인하세요?"
+    },
+    {
+     "s": "B",
+     "en": "Yes, the reservation's under Kim.",
+     "ko": "네, 김으로 예약했어요."
+    },
+    {
+     "s": "A",
+     "en": "Got it. Two nights, a family room, right?",
+     "ko": "확인됐습니다. 2박, 패밀리룸 맞으시죠?"
+    },
+    {
+     "s": "B",
+     "en": "That's right. Is breakfast included?",
+     "ko": "맞아요. 조식 포함인가요?"
+    },
+    {
+     "s": "A",
+     "en": "Yes, it's served from 7 to 10 on the second floor.",
+     "ko": "네, 2층에서 7시부터 10시까지예요."
+    },
+    {
+     "s": "B",
+     "en": "Great. And could we get a late checkout on Sunday?",
+     "ko": "좋네요. 일요일에 늦은 체크아웃 가능할까요?"
+    },
+    {
+     "s": "A",
+     "en": "Let me see... Yes, until 1 p.m. is fine.",
+     "ko": "확인해 볼게요... 네, 오후 1시까지 괜찮습니다."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "The reservation's under ~",
+     "meaning": "~ 이름으로 예약했어요"
+    },
+    {
+     "phrase": "Is ~ included?",
+     "meaning": "~ 포함인가요?"
+    },
+    {
+     "phrase": "late checkout",
+     "meaning": "늦은 체크아웃"
+    }
+   ]
+  }
+ ],
+ "free_talk": [
+  "What are your plans for Christmas Eve this year?",
+  "Have you ever played music in front of people? How did you feel?",
+  "If you ran a hotel someday, what would make it special for guests?"
+ ],
+ "output_task": "🗣 Speak: 8~15번 문장 쉐도잉 3회.\n✍️ Write: A song that takes you back. (2문장, take ~ back to 사용)"
+}

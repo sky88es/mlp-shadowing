@@ -1,0 +1,405 @@
+{
+ "day": 43,
+ "date": "2026-12-22 (Tue)",
+ "category": "SPORTS · FITNESS",
+ "format": "News",
+ "level": "Intermediate",
+ "title": "Racing Side by Side",
+ "title_ko": "나란히 달리는 레이스",
+ "source": {
+  "outlet": "The Korea Herald",
+  "title": "In Korea's Hyrox boom, the finish line means more when shared",
+  "url": "https://www.koreaherald.com/article/10949832"
+ },
+ "background_ko": "하이록스(Hyrox)는 1km 달리기 8번과 운동 스테이션 8곳을 번갈아 하는 피트니스 레이스입니다. 11월 경기도 고양에서 열린 '하이록스 서울'에는 약 1만 9천 명이 참가했고, 그중 약 70%가 2인 1조 '더블스'로 뛰었다고 코리아헤럴드가 전했습니다.",
+ "warmup_q": "누군가와 함께 운동해 본 적이 있나요? 혼자 할 때와 뭐가 달랐나요?",
+ "lines": [
+  {
+   "en": "Hyrox is a fitness race / that **mixes** running and workouts.",
+   "ko": "하이록스는 달리기와 운동을 섞은 피트니스 레이스다."
+  },
+  {
+   "en": "Racers run one kilometer / eight times, / with a workout station / after each run.",
+   "ko": "선수들은 1km를 8번 달리고, 매번 달린 뒤에 운동 스테이션을 거친다."
+  },
+  {
+   "en": "In Korea, / the race started / in February 2024 / with about 2,000 people.",
+   "ko": "한국에서 이 레이스는 2024년 2월 약 2천 명으로 시작했다."
+  },
+  {
+   "en": "This November, / about 19,000 people / **joined** the event in Goyang.",
+   "ko": "올해 11월에는 약 1만 9천 명이 고양에서 열린 대회에 참가했다."
+  },
+  {
+   "en": "But the most interesting part / is how they raced.",
+   "ko": "하지만 가장 흥미로운 점은 그들이 어떻게 달렸느냐다."
+  },
+  {
+   "en": "Almost 70 percent / ran in the \"doubles\" **category**, / as teams of two.",
+   "ko": "거의 70%가 2인 1조 '더블스' 부문으로 뛰었다."
+  },
+  {
+   "en": "In doubles, / partners must run / all eight kilometers / together.",
+   "ko": "더블스에서는 파트너가 8km를 모두 함께 달려야 한다."
+  },
+  {
+   "en": "But they can **split** / the hard workouts / between them.",
+   "ko": "하지만 힘든 운동은 둘이 나눠서 할 수 있다."
+  },
+  {
+   "en": "One woman raced / with her 68-year-old father.",
+   "ko": "한 여성은 68세 아버지와 함께 달렸다."
+  },
+  {
+   "en": "When she was little, / he **guided** her. / Now / they moved forward together.",
+   "ko": "어릴 때는 아버지가 그녀를 이끌었다. 이제 그들은 함께 앞으로 나아갔다."
+  },
+  {
+   "en": "They finished / in 1 hour, 34 minutes and 16 seconds.",
+   "ko": "그들은 1시간 34분 16초에 완주했다."
+  },
+  {
+   "en": "Other teams were / fathers and sons, / mothers and sons, / and couples.",
+   "ko": "다른 팀들은 아버지와 아들, 어머니와 아들, 그리고 커플들이었다."
+  },
+  {
+   "en": "Some couples / even used the race / as a **milestone** / before their wedding.",
+   "ko": "어떤 커플은 결혼 전 이정표로 이 레이스를 활용하기도 했다."
+  },
+  {
+   "en": "For many, / the time on the clock / was not the main goal.",
+   "ko": "많은 이들에게 시계의 기록은 주된 목표가 아니었다."
+  },
+  {
+   "en": "Crossing the finish line / with someone you love / felt like the real **prize**.",
+   "ko": "사랑하는 사람과 결승선을 넘는 것이 진짜 상처럼 느껴졌다."
+  }
+ ],
+ "words": [
+  {
+   "word": "mix",
+   "ipa": "/mɪks/",
+   "pos": "v.",
+   "meaning": "섞다",
+   "synonym": "combine",
+   "example": "**Mix** the flour and milk."
+  },
+  {
+   "word": "join",
+   "ipa": "/dʒɔɪn/",
+   "pos": "v.",
+   "meaning": "참가하다, 함께하다",
+   "synonym": "take part in",
+   "example": "Can I **join** your team?"
+  },
+  {
+   "word": "category",
+   "ipa": "/ˈkætəɡɔːri/",
+   "pos": "n.",
+   "meaning": "부문, 범주",
+   "synonym": "group",
+   "example": "She won in the kids' **category**."
+  },
+  {
+   "word": "split",
+   "ipa": "/splɪt/",
+   "pos": "v.",
+   "meaning": "나누다",
+   "synonym": "divide",
+   "example": "Let's **split** the bill."
+  },
+  {
+   "word": "guide",
+   "ipa": "/ɡaɪd/",
+   "pos": "v.",
+   "meaning": "이끌다, 안내하다",
+   "synonym": "lead",
+   "example": "The teacher **guided** the kids across the street."
+  },
+  {
+   "word": "milestone",
+   "ipa": "/ˈmaɪlstoʊn/",
+   "pos": "n.",
+   "meaning": "중요한 단계, 이정표",
+   "synonym": "landmark",
+   "example": "Turning 40 is a big **milestone**."
+  },
+  {
+   "word": "goal",
+   "ipa": "/ɡoʊl/",
+   "pos": "n.",
+   "meaning": "목표",
+   "synonym": "aim",
+   "example": "My **goal** is to run 5K."
+  },
+  {
+   "word": "prize",
+   "ipa": "/praɪz/",
+   "pos": "n.",
+   "meaning": "상, 상품",
+   "synonym": "reward",
+   "example": "He won first **prize**."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "side by side",
+   "meaning": "나란히",
+   "example": "We walked **side by side**."
+  },
+  {
+   "phrase": "move forward",
+   "meaning": "앞으로 나아가다",
+   "example": "Let's **move forward** with the plan."
+  },
+  {
+   "phrase": "cross the finish line",
+   "meaning": "결승선을 통과하다",
+   "example": "She **crossed the finish line** first."
+  },
+  {
+   "phrase": "as a team of two",
+   "meaning": "2인 1조로",
+   "example": "We worked **as a team of two**."
+  },
+  {
+   "phrase": "feel like",
+   "meaning": "~처럼 느껴지다",
+   "example": "It **felt like** a dream."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "The most interesting part is **how they raced**.",
+   "note": "간접의문문 how + 주어 + 동사: '그들이 어떻게 달렸는지'. 의문사 뒤 어순이 평서문이다."
+  },
+  {
+   "en": "Partners **must run** all eight kilometers together.",
+   "note": "must + 동사원형: '~해야 한다'(규칙·의무)."
+  },
+  {
+   "en": "**Crossing the finish line** with someone you love felt like the real prize.",
+   "note": "동명사구 주어(Crossing ~)는 단수 취급. someone (that) you love처럼 목적격 관계대명사 생략."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the passage mainly about?",
+   "options": [
+    "A new marathon route in Seoul",
+    "Many people racing Hyrox in teams of two",
+    "How to win a fitness race",
+    "A famous athlete's training"
+   ],
+   "answer": "ⓑ 2인 1조로 하이록스를 뛰는 사람들"
+  },
+  {
+   "q": "About how many people joined the Goyang event?",
+   "options": [
+    "2,000",
+    "12,000",
+    "19,000",
+    "68,000"
+   ],
+   "answer": "ⓒ 약 1만 9천 명 (4번 문장)"
+  },
+  {
+   "q": "What can doubles partners split?",
+   "answer": "힘든 운동(워크아웃 스테이션) (8번 문장)"
+  },
+  {
+   "q": "T / F : For many racers, the finishing time was the main goal.",
+   "answer": "F — 함께 완주하는 것이 진짜 상 (14~15번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "The two kids sat side ________ side on the bus.",
+   "answer": "by"
+  },
+  {
+   "sentence": "Let's ________ the pizza into eight pieces.",
+   "answer": "split"
+  },
+  {
+   "sentence": "My first paycheck was a big ________.",
+   "answer": "milestone"
+  },
+  {
+   "sentence": "It feels ________ spring today.",
+   "answer": "like"
+  },
+  {
+   "sentence": "Would you like to ________ our running club?",
+   "answer": "join"
+  }
+ ],
+ "discussion": [
+  "Who would you choose as your partner for a doubles race? Why?",
+  "Is it easier to exercise alone or with someone?",
+  "What 'finish line' would you like to cross with your family someday?"
+ ],
+ "daily_talk": [
+  {
+   "title": "Wanna Go for a Run?",
+   "situation_ko": "점심시간 회사 동료가 운동을 권할 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hey, a few of us are going for a run after work. Wanna join?",
+     "ko": "저기, 우리 몇 명 퇴근하고 달리기 하는데. 같이 갈래요?"
+    },
+    {
+     "s": "B",
+     "en": "Oh, I'd love to, but I'm totally out of shape.",
+     "ko": "오, 그러고 싶은데 저 체력이 완전 바닥이에요."
+    },
+    {
+     "s": "A",
+     "en": "Don't worry, we go really slow. It's more like jogging and chatting.",
+     "ko": "걱정 마요, 진짜 천천히 뛰어요. 거의 조깅하면서 수다 떠는 거예요."
+    },
+    {
+     "s": "B",
+     "en": "Ha, that I can do. How far do you usually go?",
+     "ko": "하, 그건 할 수 있겠네요. 보통 얼마나 뛰어요?"
+    },
+    {
+     "s": "A",
+     "en": "About five K. We grab a drink afterward.",
+     "ko": "5킬로쯤이요. 끝나고 한잔해요."
+    },
+    {
+     "s": "B",
+     "en": "Okay, count me in! I'll bring my running shoes tomorrow.",
+     "ko": "좋아요, 저도 끼워 줘요! 내일 운동화 가져올게요."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "out of shape",
+     "meaning": "몸이 안 좋은, 체력이 떨어진"
+    },
+    {
+     "phrase": "five K",
+     "meaning": "5킬로미터(5K)"
+    },
+    {
+     "phrase": "Count me in!",
+     "meaning": "나도 끼워 줘!"
+    }
+   ]
+  },
+  {
+   "title": "Saturday Pancakes",
+   "situation_ko": "토요일 아침, 부부의 대화",
+   "lines": [
+    {
+     "s": "A",
+     "en": "The girls are up already. Should we do pancakes?",
+     "ko": "애들 벌써 일어났어. 팬케이크 할까?"
+    },
+    {
+     "s": "B",
+     "en": "Yes, please! I'll make the batter if you handle the flipping.",
+     "ko": "응, 좋아! 내가 반죽할 테니 당신이 뒤집어 줘."
+    },
+    {
+     "s": "A",
+     "en": "Deal. Do we have any blueberries left?",
+     "ko": "좋아. 블루베리 남은 거 있어?"
+    },
+    {
+     "s": "B",
+     "en": "I think so. Check the back of the fridge.",
+     "ko": "있을 거야. 냉장고 안쪽 봐 봐."
+    },
+    {
+     "s": "A",
+     "en": "Found 'em! Okay, chef, let's get cooking.",
+     "ko": "찾았다! 자, 셰프님, 요리 시작하자."
+    },
+    {
+     "s": "B",
+     "en": "And after breakfast, let's take them to the park.",
+     "ko": "아침 먹고 애들 공원 데려가자."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "handle",
+     "meaning": "맡아서 하다"
+    },
+    {
+     "phrase": "Deal.",
+     "meaning": "좋아, 그렇게 하자"
+    },
+    {
+     "phrase": "Let's get cooking.",
+     "meaning": "요리 시작하자"
+    }
+   ]
+  },
+  {
+   "title": "Ordering at a Café",
+   "situation_ko": "동네 카페에서 주문할 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hi there! What can I get for you?",
+     "ko": "안녕하세요! 뭐 드릴까요?"
+    },
+    {
+     "s": "B",
+     "en": "Can I get a medium latte with oat milk, please?",
+     "ko": "오트밀크로 미디엄 라떼 하나 주시겠어요?"
+    },
+    {
+     "s": "A",
+     "en": "Sure. Hot or iced?",
+     "ko": "네. 따뜻한 걸로요, 아이스로요?"
+    },
+    {
+     "s": "B",
+     "en": "Hot, definitely. It's way too cold for iced.",
+     "ko": "당연히 따뜻한 걸로요. 아이스는 너무 추워요."
+    },
+    {
+     "s": "A",
+     "en": "Fair enough! Anything else?",
+     "ko": "그렇죠! 다른 건요?"
+    },
+    {
+     "s": "B",
+     "en": "That's it, thanks. Oh, and can I get a little cup of water for my kid?",
+     "ko": "그거면 돼요. 아, 그리고 아이 줄 물 한 컵 주실 수 있어요?"
+    },
+    {
+     "s": "A",
+     "en": "Of course. Coming right up!",
+     "ko": "물론이죠. 바로 나갑니다!"
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "Can I get ~?",
+     "meaning": "~ 주시겠어요?(주문할 때)"
+    },
+    {
+     "phrase": "Fair enough.",
+     "meaning": "그럴 만하네요, 맞아요"
+    },
+    {
+     "phrase": "Coming right up!",
+     "meaning": "바로 나갑니다!"
+    }
+   ]
+  }
+ ],
+ "free_talk": [
+  "What kind of exercise do you do these days?",
+  "What does a perfect Saturday morning look like for your family?",
+  "Do you have a favorite café? What do you usually order?"
+ ],
+ "output_task": "🗣 Speak: 6~11번 문장 쉐도잉 3회.\n✍️ Write: Someone you'd like to do something with, side by side. (2문장, feel like 사용)"
+}

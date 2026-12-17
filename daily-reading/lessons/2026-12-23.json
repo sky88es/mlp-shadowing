@@ -1,0 +1,405 @@
+{
+ "day": 44,
+ "date": "2026-12-23 (Wed)",
+ "category": "MONEY · SHOPPING",
+ "format": "Dialogue",
+ "level": "Intermediate",
+ "title": "A Trip or a Box?",
+ "title_ko": "여행이냐, 선물 상자냐?",
+ "source": {
+  "outlet": "CNBC",
+  "title": "Consumers are spending on physical gifts even as travel tops wish lists, Visa survey finds",
+  "url": "https://www.cnbc.com/2026/11/05/visa-holiday-shopping-physical-gifts-travel.html"
+ },
+ "background_ko": "비자(Visa)가 미국 성인 약 4,660명을 조사했더니, 절반 넘는 사람이 받고 싶은 선물 1순위로 여행·공연 같은 '경험'을 꼽았습니다. 하지만 실제로 경험 선물에 돈을 쓰겠다는 사람은 15%뿐이고, 물건 선물을 우선하겠다는 사람이 27%였어요. CNBC 보도 내용을 바탕으로 재구성한 부부의 대화입니다.",
+ "warmup_q": "올해 받고 싶은 선물은 '물건'인가요, '경험'인가요?",
+ "lines": [
+  {
+   "en": "A: Honey, / I just read a **survey** / about holiday gifts.",
+   "ko": "A: 여보, 방금 연말 선물에 관한 설문 조사를 읽었어."
+  },
+  {
+   "en": "B: Oh yeah? / What did people **wish for** most?",
+   "ko": "B: 그래? 사람들이 제일 바란 게 뭐였어?"
+  },
+  {
+   "en": "A: More than half / said travel and live events / were at the top of their lists.",
+   "ko": "A: 절반 넘게 여행이랑 공연 같은 게 목록 맨 위에 있다고 했대."
+  },
+  {
+   "en": "B: Makes sense. / Memories last longer / than stuff.",
+   "ko": "B: 그럴 만하네. 추억이 물건보다 오래가잖아."
+  },
+  {
+   "en": "A: Right, / but here's the funny part.",
+   "ko": "A: 맞아, 근데 재밌는 게 있어."
+  },
+  {
+   "en": "A: Only 15 percent / plan to spend / on experiences / for others.",
+   "ko": "A: 남에게 경험 선물에 돈을 쓰겠다는 사람은 15%뿐이래."
+  },
+  {
+   "en": "B: So / what are they buying **instead**?",
+   "ko": "B: 그럼 대신 뭘 사는데?"
+  },
+  {
+   "en": "A: Physical gifts. / About 27 percent / will **focus on** those.",
+   "ko": "A: 물건 선물. 약 27%가 그쪽에 집중한대."
+  },
+  {
+   "en": "B: Why? / Is it because / trips are so **expensive** now?",
+   "ko": "B: 왜? 요즘 여행이 너무 비싸서 그런가?"
+  },
+  {
+   "en": "A: Exactly. / A Visa economist said / higher travel costs / are a big reason.",
+   "ko": "A: 바로 그거야. 비자 이코노미스트가 여행 비용 상승이 큰 이유래."
+  },
+  {
+   "en": "A: People are also / looking for **value** / and staying closer to home.",
+   "ko": "A: 사람들이 가성비를 찾고, 집 가까이에서 보내려 한대."
+  },
+  {
+   "en": "B: That sounds like us. / We're having Christmas / at home this year.",
+   "ko": "B: 딱 우리 얘기네. 우리도 올해 크리스마스는 집에서 보내잖아."
+  },
+  {
+   "en": "A: True. / But maybe / we could give the kids / an experience anyway.",
+   "ko": "A: 맞아. 그래도 애들한테 경험 선물을 해 줄 수도 있잖아."
+  },
+  {
+   "en": "B: Like what? / A day trip / to the snow park?",
+   "ko": "B: 예를 들면? 눈썰매장 당일치기?"
+  },
+  {
+   "en": "A: Perfect. / It's **affordable**, / and they'll remember it / for years.",
+   "ko": "A: 완벽해. 비싸지 않고, 애들이 몇 년은 기억할 거야."
+  }
+ ],
+ "words": [
+  {
+   "word": "survey",
+   "ipa": "/ˈsɜːrveɪ/",
+   "pos": "n.",
+   "meaning": "설문 조사",
+   "synonym": "poll",
+   "example": "The **survey** asked 1,000 people."
+  },
+  {
+   "word": "stuff",
+   "ipa": "/stʌf/",
+   "pos": "n.",
+   "meaning": "물건, 것들(구어)",
+   "synonym": "things",
+   "example": "I have too much **stuff** at home."
+  },
+  {
+   "word": "experience",
+   "ipa": "/ɪkˈspɪriəns/",
+   "pos": "n.",
+   "meaning": "경험",
+   "synonym": "event",
+   "example": "The concert was a great **experience**."
+  },
+  {
+   "word": "instead",
+   "ipa": "/ɪnˈsted/",
+   "pos": "adv.",
+   "meaning": "대신에",
+   "synonym": "rather",
+   "example": "Let's walk **instead**."
+  },
+  {
+   "word": "physical",
+   "ipa": "/ˈfɪzɪkl/",
+   "pos": "adj.",
+   "meaning": "물리적인, 실물의",
+   "synonym": "real",
+   "example": "I prefer **physical** books to e-books."
+  },
+  {
+   "word": "expensive",
+   "ipa": "/ɪkˈspensɪv/",
+   "pos": "adj.",
+   "meaning": "비싼",
+   "synonym": "pricey",
+   "example": "Flights are **expensive** in December."
+  },
+  {
+   "word": "value",
+   "ipa": "/ˈvæljuː/",
+   "pos": "n.",
+   "meaning": "가치, 가성비",
+   "synonym": "worth",
+   "example": "This set is good **value**."
+  },
+  {
+   "word": "affordable",
+   "ipa": "/əˈfɔːrdəbl/",
+   "pos": "adj.",
+   "meaning": "(가격이) 적당한",
+   "synonym": "cheap",
+   "example": "We found an **affordable** hotel."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "wish for",
+   "meaning": "~을 바라다",
+   "example": "What did you **wish for**?"
+  },
+  {
+   "phrase": "at the top of the list",
+   "meaning": "목록 맨 위에, 1순위로",
+   "example": "Sleep is **at the top of my list**."
+  },
+  {
+   "phrase": "Makes sense.",
+   "meaning": "말이 되네, 그럴 만하네",
+   "example": "\"It's raining, so I took the bus.\" \"**Makes sense.**\""
+  },
+  {
+   "phrase": "focus on",
+   "meaning": "~에 집중하다",
+   "example": "**Focus on** one thing at a time."
+  },
+  {
+   "phrase": "closer to home",
+   "meaning": "집 가까이에서",
+   "example": "We're vacationing **closer to home** this year."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "Memories last **longer than** stuff.",
+   "note": "비교급 + than: '~보다 더 …하다'. last는 동사로 '지속되다'."
+  },
+  {
+   "en": "Only 15 percent **plan to spend** on experiences for others.",
+   "note": "plan to + 동사원형: '~할 계획이다'. spend on + 대상: ~에 돈을 쓰다."
+  },
+  {
+   "en": "**Is it because** trips are so expensive now?",
+   "note": "Is it because ~?: '~ 때문인가?' 이유를 추측하며 묻는 자연스러운 구어 표현."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the conversation mainly about?",
+   "options": [
+    "Planning a trip abroad",
+    "A survey on what people want vs. what they buy for gifts",
+    "How to save money on groceries",
+    "A new credit card"
+   ],
+   "answer": "ⓑ 받고 싶은 선물과 실제 사는 선물에 관한 설문"
+  },
+  {
+   "q": "What did more than half of people put at the top of their wish lists?",
+   "options": [
+    "Phones",
+    "Clothes",
+    "Travel and live events",
+    "Toys"
+   ],
+   "answer": "ⓒ 여행과 공연 (3번 문장)"
+  },
+  {
+   "q": "According to the economist, what is a big reason people buy physical gifts?",
+   "answer": "여행 비용 상승 (9~10번 문장)"
+  },
+  {
+   "q": "T / F : The couple decides to take an expensive trip abroad.",
+   "answer": "F — 저렴한 눈썰매장 당일치기 (14~15번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "\"I'm tired, so I'll go to bed early.\" \"Makes ________.\"",
+   "answer": "sense"
+  },
+  {
+   "sentence": "I don't drink coffee. I'll have tea ________.",
+   "answer": "instead"
+  },
+  {
+   "sentence": "Let's ________ on the most important task first.",
+   "answer": "focus"
+  },
+  {
+   "sentence": "This restaurant is good and ________.",
+   "answer": "affordable"
+  },
+  {
+   "sentence": "The ________ showed most people sleep less than 7 hours.",
+   "answer": "survey"
+  }
+ ],
+ "discussion": [
+  "Which do you prefer to give: a physical gift or an experience? Why?",
+  "What's the best gift you ever received?",
+  "What experience would you like to give your family next year?"
+ ],
+ "daily_talk": [
+  {
+   "title": "Can We Push the Meeting?",
+   "situation_ko": "업무 메신저/전화로 회의 시간을 옮길 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hey, quick question. Can we push our 3 o'clock meeting?",
+     "ko": "저기, 짧게 물어볼게요. 3시 회의 좀 미룰 수 있을까요?"
+    },
+    {
+     "s": "B",
+     "en": "Sure. Something come up?",
+     "ko": "그럼요. 무슨 일 생겼어요?"
+    },
+    {
+     "s": "A",
+     "en": "Yeah, a client call ran over. I'm still wrapping it up.",
+     "ko": "네, 고객 통화가 길어져서요. 아직 마무리 중이에요."
+    },
+    {
+     "s": "B",
+     "en": "No problem. Does 4:30 work for you?",
+     "ko": "괜찮아요. 4시 반 괜찮아요?"
+    },
+    {
+     "s": "A",
+     "en": "4:30 works. I'll update the invite.",
+     "ko": "4시 반 좋아요. 초대 일정 수정할게요."
+    },
+    {
+     "s": "B",
+     "en": "Sounds good. Talk to you then.",
+     "ko": "좋아요. 그때 얘기해요."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "push (a meeting)",
+     "meaning": "(회의를) 미루다"
+    },
+    {
+     "phrase": "Something come up?",
+     "meaning": "무슨 일 생겼어요?"
+    },
+    {
+     "phrase": "Does ~ work for you?",
+     "meaning": "~ 괜찮으세요?"
+    }
+   ]
+  },
+  {
+   "title": "Looking for a Gift",
+   "situation_ko": "선물 가게에서 점원과",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hi, can I help you find something?",
+     "ko": "안녕하세요, 찾으시는 거 도와드릴까요?"
+    },
+    {
+     "s": "B",
+     "en": "Yes, I'm looking for a gift for my wife.",
+     "ko": "네, 아내 선물을 찾고 있어요."
+    },
+    {
+     "s": "A",
+     "en": "Lovely. Do you have anything in mind?",
+     "ko": "좋네요. 생각해 두신 게 있나요?"
+    },
+    {
+     "s": "B",
+     "en": "Not really. Something cozy, maybe? She's always cold.",
+     "ko": "딱히요. 포근한 거면 좋겠어요. 아내가 항상 추워해서요."
+    },
+    {
+     "s": "A",
+     "en": "How about this scarf? It's super soft.",
+     "ko": "이 목도리 어떠세요? 엄청 부드러워요."
+    },
+    {
+     "s": "B",
+     "en": "Oh, that's nice. Could you gift-wrap it for me?",
+     "ko": "오, 좋네요. 선물 포장해 주실 수 있어요?"
+    },
+    {
+     "s": "A",
+     "en": "Absolutely. It'll just take a minute.",
+     "ko": "물론이죠. 금방 해 드릴게요."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "Do you have anything in mind?",
+     "meaning": "생각해 둔 거 있으세요?"
+    },
+    {
+     "phrase": "cozy",
+     "meaning": "포근한, 아늑한"
+    },
+    {
+     "phrase": "gift-wrap",
+     "meaning": "선물 포장하다"
+    }
+   ]
+  },
+  {
+   "title": "Returning a Toy",
+   "situation_ko": "마트 고객센터에서 장난감을 교환할 때",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hi, I'd like to return this. It's the wrong size.",
+     "ko": "안녕하세요, 이거 반품하고 싶어요. 사이즈가 안 맞아요."
+    },
+    {
+     "s": "B",
+     "en": "Sure. Do you have the receipt?",
+     "ko": "네. 영수증 있으세요?"
+    },
+    {
+     "s": "A",
+     "en": "Yep, right here. Can I exchange it for a bigger one?",
+     "ko": "네, 여기요. 더 큰 걸로 교환할 수 있나요?"
+    },
+    {
+     "s": "B",
+     "en": "Let me check if we have it in stock.",
+     "ko": "재고 있는지 확인해 볼게요."
+    },
+    {
+     "s": "A",
+     "en": "Thanks. My daughter really wants this one.",
+     "ko": "감사해요. 딸이 이걸 정말 갖고 싶어 해서요."
+    },
+    {
+     "s": "B",
+     "en": "Good news, we've got one left. I'll grab it for you.",
+     "ko": "다행히 하나 남았네요. 가져다 드릴게요."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "return",
+     "meaning": "반품하다"
+    },
+    {
+     "phrase": "exchange A for B",
+     "meaning": "A를 B로 교환하다"
+    },
+    {
+     "phrase": "in stock",
+     "meaning": "재고가 있는"
+    }
+   ]
+  }
+ ],
+ "free_talk": [
+  "What gift are you planning to give your family this Christmas?",
+  "Do you usually shop online or in stores? Why?",
+  "Have you ever had to return something? What happened?"
+ ],
+ "output_task": "🗣 Speak: A/B 역할을 나눠 대화 전체를 2회.\n✍️ Write: A gift you want to give someone this year. (2문장, instead 또는 focus on 사용)"
+}

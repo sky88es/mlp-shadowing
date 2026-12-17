@@ -1,0 +1,405 @@
+{
+ "day": 42,
+ "date": "2026-12-21 (Mon)",
+ "category": "SPACE · SKY",
+ "format": "Explainer",
+ "level": "Intermediate",
+ "title": "Look Up! The Sky's Holiday Show",
+ "title_ko": "하늘을 보세요! 연말 밤하늘 쇼",
+ "source": {
+  "outlet": "CNN",
+  "title": "Celestial events: How to see meteor showers, supermoons and eclipses in 2026",
+  "url": "https://www.cnn.com/2025/12/31/science/celestial-events-moon-2026-calendar"
+ },
+ "background_ko": "이번 주 밤하늘에는 두 가지 볼거리가 있습니다. 12월 21~22일에 절정인 '작은곰자리 유성우(Ursids)'와 12월 23일에 뜨는 올해 마지막 보름달 '콜드 문(Cold Moon)'이지요. CNN의 2026년 천문 일정 기사를 바탕으로 '어떻게 보나요?'에 답하는 설명문입니다.",
+ "warmup_q": "마지막으로 밤하늘의 별이나 달을 일부러 올려다본 게 언제였나요?",
+ "lines": [
+  {
+   "en": "This week, / the night sky / has **two special shows**.",
+   "ko": "이번 주 밤하늘에는 특별한 쇼가 두 개 있다."
+  },
+  {
+   "en": "The first one / is the Ursid meteor shower.",
+   "ko": "첫 번째는 작은곰자리 유성우다."
+  },
+  {
+   "en": "It **peaks** / on the nights of December 21 and 22.",
+   "ko": "그것은 12월 21일과 22일 밤에 절정을 이룬다."
+  },
+  {
+   "en": "A meteor shower happens / when Earth passes through / bits of dust / from a comet.",
+   "ko": "유성우는 지구가 혜성이 남긴 먼지 조각들 사이를 지나갈 때 생긴다."
+  },
+  {
+   "en": "The dust **burns up** / in our air / and makes bright streaks.",
+   "ko": "그 먼지가 대기 중에서 타 버리면서 밝은 줄무늬를 만든다."
+  },
+  {
+   "en": "The Ursids are not huge, / but they are a nice **winter** gift.",
+   "ko": "작은곰자리 유성우는 크진 않지만, 멋진 겨울 선물이다."
+  },
+  {
+   "en": "The second show / comes on December 23: / the Cold Moon.",
+   "ko": "두 번째 쇼는 12월 23일, 바로 콜드 문이다."
+  },
+  {
+   "en": "It is / the last full moon / of 2026.",
+   "ko": "그것은 2026년의 마지막 보름달이다."
+  },
+  {
+   "en": "According to The Old Farmer's Almanac, / it will be / the year's biggest and brightest supermoon.",
+   "ko": "올드 파머스 알마낙에 따르면, 그것은 올해 가장 크고 밝은 슈퍼문이 될 것이다."
+  },
+  {
+   "en": "A supermoon **appears** larger / because the moon is closer to Earth.",
+   "ko": "슈퍼문은 달이 지구에 더 가까워서 더 크게 보인다."
+  },
+  {
+   "en": "So, / how can you **enjoy** these shows?",
+   "ko": "그럼 이 쇼들을 어떻게 즐길 수 있을까?"
+  },
+  {
+   "en": "First, / find a dark place / away from city lights.",
+   "ko": "먼저, 도시 불빛에서 떨어진 어두운 곳을 찾아라."
+  },
+  {
+   "en": "Next, / **give your eyes time** / to get used to the dark.",
+   "ko": "다음으로, 눈이 어둠에 익숙해질 시간을 줘라."
+  },
+  {
+   "en": "You don't need a telescope / — just warm clothes / and a little **patience**.",
+   "ko": "망원경은 필요 없다. 따뜻한 옷과 약간의 인내심이면 된다."
+  },
+  {
+   "en": "Sometimes / the best things in life / are free / and right above us.",
+   "ko": "때로 인생 최고의 것들은 공짜이고, 바로 우리 머리 위에 있다."
+  }
+ ],
+ "words": [
+  {
+   "word": "peak",
+   "ipa": "/piːk/",
+   "pos": "v.",
+   "meaning": "절정에 이르다",
+   "synonym": "top out",
+   "example": "Traffic **peaks** at 6 p.m."
+  },
+  {
+   "word": "meteor",
+   "ipa": "/ˈmiːtiər/",
+   "pos": "n.",
+   "meaning": "유성, 별똥별",
+   "synonym": "shooting star",
+   "example": "I saw a **meteor** last night."
+  },
+  {
+   "word": "comet",
+   "ipa": "/ˈkɑːmɪt/",
+   "pos": "n.",
+   "meaning": "혜성",
+   "synonym": "—",
+   "example": "The **comet** has a long tail."
+  },
+  {
+   "word": "streak",
+   "ipa": "/striːk/",
+   "pos": "n.",
+   "meaning": "줄무늬, 줄기",
+   "synonym": "line",
+   "example": "A **streak** of light crossed the sky."
+  },
+  {
+   "word": "appear",
+   "ipa": "/əˈpɪr/",
+   "pos": "v.",
+   "meaning": "~처럼 보이다, 나타나다",
+   "synonym": "seem",
+   "example": "He **appears** tired today."
+  },
+  {
+   "word": "enjoy",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "pos": "v.",
+   "meaning": "즐기다",
+   "synonym": "love",
+   "example": "**Enjoy** your weekend!"
+  },
+  {
+   "word": "telescope",
+   "ipa": "/ˈtelɪskoʊp/",
+   "pos": "n.",
+   "meaning": "망원경",
+   "synonym": "—",
+   "example": "We looked at Saturn through a **telescope**."
+  },
+  {
+   "word": "patience",
+   "ipa": "/ˈpeɪʃns/",
+   "pos": "n.",
+   "meaning": "인내심",
+   "synonym": "calmness",
+   "example": "Kids need a lot of **patience**."
+  }
+ ],
+ "idioms": [
+  {
+   "phrase": "burn up",
+   "meaning": "다 타 버리다",
+   "example": "The paper **burned up** quickly."
+  },
+  {
+   "phrase": "away from",
+   "meaning": "~에서 떨어진",
+   "example": "Keep it **away from** children."
+  },
+  {
+   "phrase": "get used to",
+   "meaning": "~에 익숙해지다",
+   "example": "I **got used to** the cold weather."
+  },
+  {
+   "phrase": "according to",
+   "meaning": "~에 따르면",
+   "example": "**According to** the news, it will snow."
+  },
+  {
+   "phrase": "right above",
+   "meaning": "바로 위에",
+   "example": "The light is **right above** the table."
+  }
+ ],
+ "key_sentences": [
+  {
+   "en": "A meteor shower happens **when** Earth passes through bits of dust.",
+   "note": "when + 주어 + 동사: '~할 때'. 과학적 사실·현상을 설명할 때 현재시제를 쓴다."
+  },
+  {
+   "en": "A supermoon appears larger **because** the moon is closer to Earth.",
+   "note": "because + 문장: 이유. appear + 형용사(비교급) = '더 ~하게 보이다'."
+  },
+  {
+   "en": "**Give your eyes time to** get used to the dark.",
+   "note": "명령문 + give A time to + 동사원형: 'A에게 ~할 시간을 주다'. get used to + 명사 = ~에 익숙해지다."
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the passage mainly about?",
+   "options": [
+    "How to buy a telescope",
+    "Two sky events this week and how to watch them",
+    "Why comets are dangerous",
+    "A new space mission"
+   ],
+   "answer": "ⓑ 이번 주 하늘의 두 가지 볼거리와 보는 법"
+  },
+  {
+   "q": "When does the Cold Moon appear?",
+   "options": [
+    "December 21",
+    "December 22",
+    "December 23",
+    "December 31"
+   ],
+   "answer": "ⓒ 12월 23일 (7번 문장)"
+  },
+  {
+   "q": "Why does a supermoon look bigger?",
+   "answer": "달이 지구에 더 가까워서 (10번 문장)"
+  },
+  {
+   "q": "T / F : You need a telescope to see the meteor shower.",
+   "answer": "F — 따뜻한 옷과 인내심이면 된다 (14번 문장)"
+  }
+ ],
+ "blanks": [
+  {
+   "sentence": "It took me a month to get ________ to my new job.",
+   "answer": "used"
+  },
+  {
+   "sentence": "Please keep the dog away ________ the kitchen.",
+   "answer": "from"
+  },
+  {
+   "sentence": "________ to the weather app, it will rain tomorrow.",
+   "answer": "According"
+  },
+  {
+   "sentence": "Waiting in line takes a lot of ________.",
+   "answer": "patience"
+  },
+  {
+   "sentence": "Online shopping ________ in December every year.",
+   "answer": "peaks"
+  }
+ ],
+ "discussion": [
+  "When did you last look at the night sky? What did you see?",
+  "Would you take your family to watch a meteor shower? Where would you go?",
+  "Why do you think people love watching the moon and stars?"
+ ],
+ "daily_talk": [
+  {
+   "title": "Cold Morning in the Elevator",
+   "situation_ko": "출근길 엘리베이터에서 동료와",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Morning! It's freezing out there, huh?",
+     "ko": "좋은 아침! 밖에 엄청 춥죠?"
+    },
+    {
+     "s": "B",
+     "en": "Tell me about it. I could barely feel my fingers.",
+     "ko": "말도 마요. 손가락 감각이 거의 없었어요."
+    },
+    {
+     "s": "A",
+     "en": "Did you see the forecast? More snow this week.",
+     "ko": "일기예보 봤어요? 이번 주에 눈 더 온대요."
+    },
+    {
+     "s": "B",
+     "en": "Ugh, seriously? My commute's gonna be a nightmare.",
+     "ko": "아, 진짜요? 출근길 완전 악몽이겠네요."
+    },
+    {
+     "s": "A",
+     "en": "Same. I might just work from home on Wednesday.",
+     "ko": "저도요. 수요일엔 그냥 재택할까 봐요."
+    },
+    {
+     "s": "B",
+     "en": "Smart move. Well, this is my floor. Stay warm!",
+     "ko": "잘 생각했어요. 저 여기서 내려요. 따뜻하게 지내요!"
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "Tell me about it.",
+     "meaning": "내 말이 그 말이에요(완전 공감)"
+    },
+    {
+     "phrase": "Smart move.",
+     "meaning": "잘 생각했어요"
+    },
+    {
+     "phrase": "Stay warm!",
+     "meaning": "따뜻하게 지내요!"
+    }
+   ]
+  },
+  {
+   "title": "How Was School Today?",
+   "situation_ko": "저녁 식탁에서 아빠와 초등학생 딸",
+   "lines": [
+    {
+     "s": "A",
+     "en": "So, how was school today, sweetie?",
+     "ko": "그래서, 오늘 학교 어땠어, 우리 딸?"
+    },
+    {
+     "s": "B",
+     "en": "Good! We made snowflakes out of paper.",
+     "ko": "좋았어! 종이로 눈송이 만들었어."
+    },
+    {
+     "s": "A",
+     "en": "Oh, cool! Can I see yours after dinner?",
+     "ko": "오, 멋지다! 저녁 먹고 네 거 보여 줄래?"
+    },
+    {
+     "s": "B",
+     "en": "Sure! Mine has a heart in the middle.",
+     "ko": "응! 내 거는 가운데에 하트가 있어."
+    },
+    {
+     "s": "A",
+     "en": "I love it already. Did anything funny happen?",
+     "ko": "벌써 마음에 든다. 웃긴 일은 없었어?"
+    },
+    {
+     "s": "B",
+     "en": "My friend sneezed and her glue stick flew away!",
+     "ko": "친구가 재채기했는데 풀이 날아갔어!"
+    },
+    {
+     "s": "A",
+     "en": "No way! That's hilarious.",
+     "ko": "말도 안 돼! 진짜 웃기다."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "sweetie",
+     "meaning": "(아이·연인에게) 얘야, 자기야"
+    },
+    {
+     "phrase": "I love it already.",
+     "meaning": "벌써 마음에 든다"
+    },
+    {
+     "phrase": "That's hilarious.",
+     "meaning": "완전 웃기다"
+    }
+   ]
+  },
+  {
+   "title": "First Guitar Lesson",
+   "situation_ko": "기타 학원 첫 수업, 선생님과",
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hi, I'm here for my first lesson.",
+     "ko": "안녕하세요, 첫 수업 받으러 왔어요."
+    },
+    {
+     "s": "B",
+     "en": "Welcome! How long have you been playing?",
+     "ko": "환영해요! 기타 친 지 얼마나 됐어요?"
+    },
+    {
+     "s": "A",
+     "en": "On and off for a few years, but I'm pretty rusty.",
+     "ko": "몇 년 하다 말다 했는데, 실력이 많이 녹슬었어요."
+    },
+    {
+     "s": "B",
+     "en": "No worries. What do you want to work on?",
+     "ko": "걱정 마세요. 뭘 연습하고 싶으세요?"
+    },
+    {
+     "s": "A",
+     "en": "Mainly chord changes. I'm still kind of slow.",
+     "ko": "주로 코드 바꾸는 거요. 아직 좀 느려요."
+    },
+    {
+     "s": "B",
+     "en": "Got it. We'll start slow and build up speed.",
+     "ko": "알겠어요. 천천히 시작해서 속도를 올려 봐요."
+    }
+   ],
+   "expressions": [
+    {
+     "phrase": "on and off",
+     "meaning": "하다 말다, 간헐적으로"
+    },
+    {
+     "phrase": "rusty",
+     "meaning": "(실력이) 녹슨, 무뎌진"
+    },
+    {
+     "phrase": "build up",
+     "meaning": "점점 늘리다"
+    }
+   ]
+  }
+ ],
+ "free_talk": [
+  "How do you usually spend cold winter evenings at home?",
+  "What song are you practicing on guitar these days? Why that song?",
+  "What do your kids usually tell you about their day?"
+ ],
+ "output_task": "🗣 Speak: 11~15번 문장 쉐도잉 3회.\n✍️ Write: Something you enjoy that is free. (2문장, get used to 또는 according to 사용)"
+}
