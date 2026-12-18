@@ -25,10 +25,10 @@ EN["2026-12-22"] = {
  "genre": "Fiction", "level": "Bricks 100", "theme": "Christmas & Food", "title": "Who Ate the Gingerbread House?", "title_ko": "누가 과자 집을 먹었을까?",
  "lets_start": {"q": "Have you ever made a gingerbread house?", "q_ko": "과자로 집을 만들어 본 적이 있나요?", "options": ["Yes, it was yummy!", "Not yet."]},
  "new_words": [{"word": "roof", "meaning": "지붕", "emoji": "🏠"}, {"word": "icing", "meaning": "(과자에 바르는) 하얀 설탕 크림", "emoji": "🧁"}, {"word": "gasp", "meaning": "(놀라서) 헉 하다", "emoji": "😮"}, {"word": "hole", "meaning": "구멍", "emoji": "🕳️"}, {"word": "crumbs", "meaning": "(과자) 부스러기", "emoji": "🍪"}, {"word": "wink", "meaning": "한쪽 눈을 찡긋하다", "emoji": "😉"}],
- "hero": {"photo": P("photos/2026-12-22-en.jpg", "A gingerbread house with candy and white icing", "사탕과 하얀 아이싱으로 꾸민 진저브레드 하우스"), "scene": {"bg": "kitchen", "items": [["🏠", 50, 60, 30]]}},
+ "hero": {"photo": P("photos/2026-12-22-en.jpg", "A gingerbread house with a candy roof and gingerbread people", "사탕 지붕을 올린 과자 집과 진저브레드 쿠키 사람들"), "scene": {"bg": "kitchen", "items": [["🏠", 50, 60, 30]]}},
  "passage": [
   {"text": "Hana and Grandpa make a gingerbread house. They put candy on the **roof**. They put white **icing** on the walls. \"It looks yummy!\" says Hana.", "ko": "하나와 할아버지가 진저브레드 과자 집을 만들어요. 지붕에 사탕을 올려요. 벽에는 하얀 아이싱을 발라요. \"정말 맛있어 보여요!\" 하나가 말해요."},
-  {"text": "The next morning, Hana **gasps**. The roof has a big **hole**! \"Who ate our house?\" she asks.", "ko": "다음 날 아침, 하나가 \"헉!\" 하고 놀라요. 지붕에 커다란 구멍이 났어요! \"누가 우리 집을 먹었지?\" 하나가 물어요.", "photo": P("photos/2026-12-22-en2.jpg", "Gingerbread cookies and a gingerbread house", "진저브레드 쿠키와 과자 집")},
+  {"text": "The next morning, Hana **gasps**. The roof has a big **hole**! \"Who ate our house?\" she asks.", "ko": "다음 날 아침, 하나가 \"헉!\" 하고 놀라요. 지붕에 커다란 구멍이 났어요! \"누가 우리 집을 먹었지?\" 하나가 물어요.", "photo": P("photos/2026-12-22-en2.jpg", "A gingerbread house with white icing", "하얀 아이싱을 바른 과자 집")},
   {"text": "Then she looks at Grandpa. He has **crumbs** on his chin! Grandpa **winks**. \"Just one bite!\" They both laugh.", "ko": "그때 하나가 할아버지를 봐요. 할아버지 턱에 과자 부스러기가 묻어 있어요! 할아버지가 눈을 찡긋해요. \"딱 한 입만!\" 둘이 함께 웃어요."}
  ],
  "pop_quiz": {"q": "Grandpa has ___ on his chin.", "answer": "crumbs"},
@@ -85,11 +85,11 @@ EN["2026-12-25"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Christmas", "title": "Happy Birthday, Jesus!", "title_ko": "예수님, 생일 축하해요!",
  "lets_start": {"q": "Do you know why we have Christmas?", "q_ko": "크리스마스가 왜 있는지 알고 있나요?", "options": ["Yes, I know!", "Tell me!"]},
  "new_words": [{"word": "birthday", "meaning": "생일", "emoji": "🎂"}, {"word": "born", "meaning": "태어난", "emoji": "👶"}, {"word": "manger", "meaning": "구유 (가축 먹이를 담는 통)", "emoji": "🐄"}, {"word": "angel", "meaning": "천사", "emoji": "👼"}, {"word": "shepherd", "meaning": "목자 (양을 치는 사람)", "emoji": "🐑"}, {"word": "star", "meaning": "별", "emoji": "⭐"}],
- "hero": {"photo": P("photos/2026-12-25-en.jpg", "A Christmas nativity scene", "아기 예수님이 태어난 장면을 꾸민 성탄 장식"), "scene": {"bg": "night", "items": [["⭐", 50, 30, 30]]}},
+ "hero": {"photo": P("photos/2026-12-25-en.jpg", "A nativity scene in a church in Germany: the stable, Mary, Joseph, and baby Jesus", "독일 성당의 성탄 구유: 마구간과 마리아, 요셉, 아기 예수님"), "scene": {"bg": "night", "items": [["⭐", 50, 30, 30]]}},
  "passage": [
   {"text": "Christmas is a **birthday** party for Jesus! Long ago, baby Jesus was **born** in a small town called Bethlehem.", "ko": "크리스마스는 예수님의 생일 잔치예요! 오래전, 아기 예수님은 베들레헴이라는 작은 마을에서 태어나셨어요."},
   {"text": "There was no room in the inn. So Mary put baby Jesus in a **manger**. A manger is a box for animal food!", "ko": "여관에는 빈방이 없었어요. 그래서 마리아는 아기 예수님을 구유에 눕혔어요. 구유는 동물 먹이를 담는 통이에요!"},
-  {"text": "That night, an **angel** told **shepherds** the good news. Later, a bright **star** led wise men to Jesus.", "ko": "그날 밤, 천사가 목자들에게 기쁜 소식을 전했어요. 나중에는 밝은 별이 동방박사들을 예수님께 안내했어요.", "photo": P("photos/2026-12-25-en2.jpg", "A star on top of a Christmas tree", "크리스마스 트리 꼭대기의 별")}
+  {"text": "That night, an **angel** told **shepherds** the good news. Later, a bright **star** led wise men to Jesus.", "ko": "그날 밤, 천사가 목자들에게 기쁜 소식을 전했어요. 나중에는 밝은 별이 동방박사들을 예수님께 안내했어요.", "photo": P("photos/2026-12-25-en2.jpg", "A nativity scene with a bright star above it, in France", "밝은 별이 걸린 성탄 구유 장식 (프랑스)")}
  ],
  "pop_quiz": {"q": "Mary put baby Jesus in a ___.", "answer": "manger"},
  "you_know": {"emoji": "⛪", "text": "The word \"Christmas\" comes from \"Christ's Mass.\" It means a church service for Jesus.", "text_ko": "'크리스마스(Christmas)'라는 말은 '그리스도의 미사(Christ's Mass)'에서 왔어요. 예수님을 위한 예배라는 뜻이에요."},
