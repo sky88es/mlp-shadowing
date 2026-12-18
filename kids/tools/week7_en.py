@@ -4,7 +4,7 @@ EN = {}
 EN["2026-12-21"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Games", "title": "Why Does Mario Have a Mustache?", "title_ko": "마리오는 왜 콧수염이 있을까?",
  "lets_start": {"q": "Do you know Mario?", "q_ko": "마리오를 알고 있나요?", "options": ["Yes, let's-a go!", "Not yet."]},
- "new_words": [{"word": "jump", "meaning": "뛰어오르다", "emoji": "🦘"}, {"word": "pixel", "meaning": "화면을 이루는 아주 작은 네모 점", "emoji": "🟥"}, {"word": "draw", "meaning": "그리다", "emoji": "✏️"}, {"word": "cap", "meaning": "(챙 달린) 모자", "emoji": "🧢"}, {"word": "mustache", "meaning": "콧수염", "emoji": "👨"}, {"word": "plumber", "meaning": "배관공 (물 나오는 관을 고치는 사람)", "emoji": "🔧"}],
+ "new_words": [{"word": "jump", "meaning": "뛰어오르다", "emoji": "🦘"}, {"word": "pixel", "meaning": "화면 속 작은 네모 점", "emoji": "🟥"}, {"word": "draw", "meaning": "그리다", "emoji": "✏️"}, {"word": "cap", "meaning": "(챙 달린) 모자", "emoji": "🧢"}, {"word": "mustache", "meaning": "콧수염", "emoji": "👨"}, {"word": "plumber", "meaning": "배관공 (수도관 고치는 사람)", "emoji": "🔧"}],
  "hero": {"photo": P("photos/2026-12-21-en.jpg", "Mario and Luigi say hello at Super Nintendo World", "슈퍼 닌텐도 월드에서 인사하는 마리오와 루이지"), "scene": {"bg": "day", "items": [["🍄", 50, 60, 30]]}},
  "passage": [
   {"text": "Mario is a famous video game hero. He wears a red cap and blue overalls. He can **jump** very high! In his first game, his name was Jumpman.", "ko": "마리오는 유명한 비디오 게임 영웅이에요. 빨간 모자를 쓰고 파란 멜빵바지를 입어요. 아주 높이 뛰어오를 수 있지요! 첫 게임에서 마리오의 이름은 '점프맨'이었어요."},
@@ -12,7 +12,7 @@ EN["2026-12-21"] = {
   {"text": "Mario is a **plumber**, so he goes into green pipes. His brother Luigi wears green.", "ko": "마리오는 배관공이라서 초록색 관 속으로 쏙 들어가요. 동생 루이지는 초록 옷을 입어요."}
  ],
  "pop_quiz": {"q": "Mario got a cap because hair was hard to ___.", "answer": "draw"},
- "you_know": {"emoji": "🎢", "text": "You can visit Mario's world! Super Nintendo World is a real theme park in Japan and the U.S.", "text_ko": "마리오의 세상에 직접 가 볼 수 있어요! 슈퍼 닌텐도 월드는 일본과 미국에 있는 진짜 놀이공원이에요."},
+ "you_know": {"emoji": "🎢", "text": "You can visit Mario's world! Super Nintendo World is a real theme park in Japan and the U.S.", "text_ko": "마리오 세상에 가 볼 수 있어요! 슈퍼 닌텐도 월드는 일본과 미국에 있는 놀이공원이에요."},
  "main_idea": {"q": "This passage is about ___.", "options": ["why Mario looks the way he does", "how to grow mushrooms"], "answer": 0},
  "check": [{"q": "What color is Mario's cap?", "options": [["🔴", "red"], ["🟢", "green"]], "answer": 0}, {"q": "What is Mario's job?", "options": [["🔧", "a plumber"], ["👨‍🍳", "a chef"]], "answer": 0}],
  "choose": [{"q": "In his first game, Mario's name was ___.", "choices": ["Luigi", "Jumpman", "Pikachu"], "answer": 1}, {"q": "Old game pictures were made of tiny ___.", "choices": ["circles", "stars", "squares"], "answer": 2}, {"q": "Mario goes into green ___.", "choices": ["pipes", "cars", "boxes"], "answer": 0}],
@@ -24,7 +24,7 @@ EN["2026-12-21"] = {
 EN["2026-12-22"] = {
  "genre": "Fiction", "level": "Bricks 100", "theme": "Christmas & Food", "title": "Who Ate the Gingerbread House?", "title_ko": "누가 과자 집을 먹었을까?",
  "lets_start": {"q": "Have you ever made a gingerbread house?", "q_ko": "과자로 집을 만들어 본 적이 있나요?", "options": ["Yes, it was yummy!", "Not yet."]},
- "new_words": [{"word": "roof", "meaning": "지붕", "emoji": "🏠"}, {"word": "icing", "meaning": "(과자에 바르는) 하얀 설탕 크림", "emoji": "🧁"}, {"word": "gasp", "meaning": "(놀라서) 헉 하다", "emoji": "😮"}, {"word": "hole", "meaning": "구멍", "emoji": "🕳️"}, {"word": "crumbs", "meaning": "(과자) 부스러기", "emoji": "🍪"}, {"word": "wink", "meaning": "한쪽 눈을 찡긋하다", "emoji": "😉"}],
+ "new_words": [{"word": "roof", "meaning": "지붕", "emoji": "🏠"}, {"word": "icing", "meaning": "설탕 크림 장식", "emoji": "🧁"}, {"word": "gasp", "meaning": "(놀라서) 헉 하다", "emoji": "😮"}, {"word": "hole", "meaning": "구멍", "emoji": "🕳️"}, {"word": "crumbs", "meaning": "(과자) 부스러기", "emoji": "🍪"}, {"word": "wink", "meaning": "한쪽 눈을 찡긋하다", "emoji": "😉"}],
  "hero": {"photo": P("photos/2026-12-22-en.jpg", "A gingerbread house with a candy roof and gingerbread people", "사탕 지붕을 올린 과자 집과 진저브레드 쿠키 사람들"), "scene": {"bg": "kitchen", "items": [["🏠", 50, 60, 30]]}},
  "passage": [
   {"text": "Hana and Grandpa make a gingerbread house. They put candy on the **roof**. They put white **icing** on the walls. \"It looks yummy!\" says Hana.", "ko": "하나와 할아버지가 진저브레드 과자 집을 만들어요. 지붕에 사탕을 올려요. 벽에는 하얀 아이싱을 발라요. \"정말 맛있어 보여요!\" 하나가 말해요."},
@@ -32,7 +32,7 @@ EN["2026-12-22"] = {
   {"text": "Then she looks at Grandpa. He has **crumbs** on his chin! Grandpa **winks**. \"Just one bite!\" They both laugh.", "ko": "그때 하나가 할아버지를 봐요. 할아버지 턱에 과자 부스러기가 묻어 있어요! 할아버지가 눈을 찡긋해요. \"딱 한 입만!\" 둘이 함께 웃어요."}
  ],
  "pop_quiz": {"q": "Grandpa has ___ on his chin.", "answer": "crumbs"},
- "you_know": {"emoji": "🇩🇪", "text": "Gingerbread houses became popular in Germany long ago. People liked the fairy tale \"Hansel and Gretel,\" with its house made of sweets.", "text_ko": "과자 집은 오래전 독일에서 인기를 얻었어요. 사람들이 과자로 만든 집이 나오는 동화 '헨젤과 그레텔'을 좋아했거든요."},
+ "you_know": {"emoji": "🇩🇪", "text": "Gingerbread houses became popular in Germany, thanks to the fairy tale \"Hansel and Gretel.\"", "text_ko": "과자 집은 동화 '헨젤과 그레텔' 덕분에 독일에서 인기를 얻었어요."},
  "main_idea": {"q": "This story is about ___.", "options": ["a missing piece of a gingerbread house", "a lost puppy in the snow"], "answer": 0},
  "check": [{"q": "What is on the roof?", "options": [["🍬", "candy"], ["🧦", "socks"]], "answer": 0}, {"q": "Who ate the roof?", "options": [["🐭", "a mouse"], ["👴", "Grandpa"]], "answer": 1}],
  "choose": [{"q": "Hana and Grandpa make a gingerbread ___.", "choices": ["car", "house", "boat"], "answer": 1}, {"q": "They put white ___ on the walls.", "choices": ["icing", "paint", "snow"], "answer": 0}, {"q": "In the morning, the roof has a big ___.", "choices": ["bird", "flag", "hole"], "answer": 2}],
@@ -45,10 +45,10 @@ EN["2026-12-23"] = {
  "genre": "Nonfiction", "level": "Bricks 120", "theme": "Movies", "title": "Meet Elsa and Anna of Frozen", "title_ko": "겨울왕국의 엘사와 안나",
  "lets_start": {"q": "Have you seen the movie Frozen?", "q_ko": "영화 「겨울왕국」을 본 적이 있나요?", "options": ["Yes, I love it!", "Not yet."]},
  "new_words": [{"word": "queen", "meaning": "여왕", "emoji": "👑"}, {"word": "magic", "meaning": "마법", "emoji": "✨"}, {"word": "sister", "meaning": "여자 형제 (언니, 동생)", "emoji": "👭"}, {"word": "brave", "meaning": "용감한", "emoji": "🦁"}, {"word": "hug", "meaning": "꼭 안아 주기", "emoji": "🤗"}, {"word": "fairy tale", "meaning": "동화, 옛이야기", "emoji": "📖"}],
- "hero": {"photo": {**P("photos/2026-12-23-en.jpg", "An ice sculpture of Elsa at a Frozen ice festival in the Netherlands", "네덜란드 얼음 조각 축제의 엘사 얼음 조각"), "fit": "contain", "bg": "#0b1730"}, "scene": {"bg": "snow", "items": [["❄️", 50, 60, 30]]}},
+ "hero": {"photo": P("photos/2026-12-23-en.jpg", "Elsa, Anna, and Olaf say hello at Walt Disney World in Florida", "미국 플로리다 디즈니월드에서 인사하는 엘사, 안나, 올라프"), "scene": {"bg": "snow", "items": [["❄️", 50, 60, 30]]}},
  "passage": [
   {"text": "In the movie Frozen, Elsa is a **queen** with ice **magic**. She can make snow with her hands! Her **sister** Anna is **brave** and funny.", "ko": "영화 「겨울왕국」에서 엘사는 얼음 마법을 가진 여왕이에요. 손으로 눈을 만들 수 있지요! 엘사의 동생 안나는 용감하고 재미있어요."},
-  {"text": "Elsa makes a snowman named Olaf. Olaf loves warm **hugs**, but he is made of snow!", "ko": "엘사는 올라프라는 눈사람을 만들어요. 올라프는 따뜻하게 안아 주는 걸 좋아해요. 그런데 올라프는 눈으로 만들어졌는걸요!", "photo": P("photos/2026-12-23-en2.jpg", "Elsa made of ice, with snowflakes behind her", "눈송이 앞에 선 얼음 엘사")},
+  {"text": "Elsa makes a snowman named Olaf. Olaf loves warm **hugs**, but he is made of snow!", "ko": "엘사는 올라프라는 눈사람을 만들어요. 올라프는 따뜻하게 안아 주는 걸 좋아해요. 그런데 올라프는 눈으로 만들어졌는걸요!", "photo": P("photos/2026-12-23-en2.jpg", "Elsa made of ice at an ice festival in the Netherlands", "네덜란드 얼음 축제에서 얼음으로 만든 엘사")},
   {"text": "Frozen comes from an old **fairy tale**, \"The Snow Queen.\" A writer from Denmark wrote it about 180 years ago.", "ko": "「겨울왕국」은 '눈의 여왕'이라는 옛 동화에서 나왔어요. 덴마크의 작가가 약 180년 전에 쓴 이야기예요."}
  ],
  "pop_quiz": {"q": "Elsa is a queen with ice ___.", "answer": "magic"},
@@ -69,10 +69,10 @@ EN["2026-12-24"] = {
  "passage": [
   {"text": "It is Christmas Eve. Sam wants to see Santa. He ties bells to a **string** by the tree. \"This is my Santa **trap**!\"", "ko": "크리스마스 이브예요. 샘은 산타 할아버지를 보고 싶어요. 트리 옆에 끈을 매고 방울을 달아요. \"이건 내 산타 덫이야!\""},
   {"text": "At midnight, the bells **ring**! Sam runs down the stairs. Something is **tangled** in the string.", "ko": "한밤중에 방울이 울려요! 샘이 계단을 뛰어 내려가요. 무언가가 끈에 엉켜 있어요."},
-  {"text": "It is Coco the dog in a Santa hat! Sam laughs. In the morning, there are **presents** and a **note**: \"Nice trap! —Santa\"", "ko": "산타 모자를 쓴 강아지 코코예요! 샘이 깔깔 웃어요. 아침이 되자 선물과 쪽지가 있어요. \"덫 멋지더라! —산타가\"", "photo": P("photos/2026-12-24-en2.jpg", "A dog in a Santa hat", "산타 모자를 쓴 강아지")}
+  {"text": "It is Coco the dog in a Santa hat! Sam laughs. In the morning, there are **presents** and a **note**: \"Nice trap! —Santa\"", "ko": "산타 모자를 쓴 강아지 코코예요! 샘이 깔깔 웃어요. 아침이 되자 선물과 쪽지가 있어요. \"덫 멋지더라! —산타가\"", "photo": {**P("photos/2026-12-24-en2.jpg", "A dog in a Santa hat (and sunglasses!)", "산타 모자에 선글라스까지 쓴 강아지"), "fit": "contain"}}
  ],
  "pop_quiz": {"q": "Sam ties bells to a ___.", "answer": "string"},
- "you_know": {"emoji": "📡", "text": "In 1955, a newspaper printed a wrong phone number for Santa. Kids called an army office! The soldiers told them where Santa was. They still track Santa every Christmas Eve.", "text_ko": "1955년, 신문에 산타 전화번호가 잘못 실렸어요. 아이들 전화가 군대 사무실로 갔지요! 군인들은 산타가 어디 있는지 알려 주었어요. 지금도 크리스마스 이브마다 산타를 추적해요."},
+ "you_know": {"emoji": "📡", "text": "Since 1955, soldiers have tracked Santa on Christmas Eve. It began with a wrong number!", "text_ko": "1955년부터 군인들이 산타를 추적해요. 잘못 실린 전화번호에서 시작됐대요!"},
  "main_idea": {"q": "This story is about ___.", "options": ["Sam's trap to see Santa", "Sam's trip to the beach"], "answer": 0},
  "check": [{"q": "What does Sam tie to the string?", "options": [["🔔", "bells"], ["🍌", "bananas"]], "answer": 0}, {"q": "Who is in the trap?", "options": [["🎅", "Santa"], ["🐶", "Coco the dog"]], "answer": 1}],
  "choose": [{"q": "It is Christmas ___.", "choices": ["Eve", "lunch", "Monday"], "answer": 0}, {"q": "At midnight, the bells ___.", "choices": ["sleep", "ring", "melt"], "answer": 1}, {"q": "In the morning, there is a ___ from Santa.", "choices": ["cake", "car", "note"], "answer": 2}],

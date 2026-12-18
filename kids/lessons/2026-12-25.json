@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2026-12-25",
+ "day": 37,
+ "weekday": "금",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Christmas",
+  "title": "Happy Birthday, Jesus!",
+  "title_ko": "예수님, 생일 축하해요!",
+  "lets_start": {
+   "q": "Do you know why we have Christmas?",
+   "q_ko": "크리스마스가 왜 있는지 알고 있나요?",
+   "options": [
+    "Yes, I know!",
+    "Tell me!"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "birthday",
+    "meaning": "생일",
+    "emoji": "🎂"
+   },
+   {
+    "word": "born",
+    "meaning": "태어난",
+    "emoji": "👶"
+   },
+   {
+    "word": "manger",
+    "meaning": "구유 (가축 먹이를 담는 통)",
+    "emoji": "🐄"
+   },
+   {
+    "word": "angel",
+    "meaning": "천사",
+    "emoji": "👼"
+   },
+   {
+    "word": "shepherd",
+    "meaning": "목자 (양을 치는 사람)",
+    "emoji": "🐑"
+   },
+   {
+    "word": "star",
+    "meaning": "별",
+    "emoji": "⭐"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-25-en.jpg",
+    "caption": "A nativity scene in a church in Germany: the stable, Mary, Joseph, and baby Jesus",
+    "caption_ko": "독일 성당의 성탄 구유: 마구간과 마리아, 요셉, 아기 예수님"
+   },
+   "scene": {
+    "bg": "night",
+    "items": [
+     [
+      "⭐",
+      50,
+      30,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Christmas is a **birthday** party for Jesus! Long ago, baby Jesus was **born** in a small town called Bethlehem.",
+    "ko": "크리스마스는 예수님의 생일 잔치예요! 오래전, 아기 예수님은 베들레헴이라는 작은 마을에서 태어나셨어요."
+   },
+   {
+    "text": "There was no room in the inn. So Mary put baby Jesus in a **manger**. A manger is a box for animal food!",
+    "ko": "여관에는 빈방이 없었어요. 그래서 마리아는 아기 예수님을 구유에 눕혔어요. 구유는 동물 먹이를 담는 통이에요!"
+   },
+   {
+    "text": "That night, an **angel** told **shepherds** the good news. Later, a bright **star** led wise men to Jesus.",
+    "ko": "그날 밤, 천사가 목자들에게 기쁜 소식을 전했어요. 나중에는 밝은 별이 동방박사들을 예수님께 안내했어요.",
+    "photo": {
+     "src": "photos/2026-12-25-en2.jpg",
+     "caption": "A nativity scene with a bright star above it, in France",
+     "caption_ko": "밝은 별이 걸린 성탄 구유 장식 (프랑스)"
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "Mary put baby Jesus in a ___.",
+   "answer": "manger"
+  },
+  "you_know": {
+   "emoji": "⛪",
+   "text": "The word \"Christmas\" comes from \"Christ's Mass.\" It means a church service for Jesus.",
+   "text_ko": "'크리스마스(Christmas)'라는 말은 '그리스도의 미사(Christ's Mass)'에서 왔어요. 예수님을 위한 예배라는 뜻이에요."
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "the first Christmas",
+    "how to make a snowman"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "Where was Jesus born?",
+    "options": [
+     [
+      "🏘️",
+      "in Bethlehem"
+     ],
+     [
+      "🗼",
+      "in Paris"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What led the wise men?",
+    "options": [
+     [
+      "🌙",
+      "the moon"
+     ],
+     [
+      "⭐",
+      "a bright star"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "Christmas is a ___ party for Jesus.",
+    "choices": [
+     "pool",
+     "birthday",
+     "pajama"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "A manger is a box for ___.",
+    "choices": [
+     "animal food",
+     "toys",
+     "shoes"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "An angel told ___ the good news.",
+    "choices": [
+     "kings",
+     "shepherds",
+     "fish"
+    ],
+    "answer": 1
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🎂",
+    "sentence": "Today is my ___!",
+    "options": [
+     "birthday",
+     "manger"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🐑",
+    "sentence": "The ___ takes care of the sheep.",
+    "options": [
+     "star",
+     "shepherd"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "⭐",
+    "sentence": "I see a ___ in the sky.",
+    "options": [
+     "star",
+     "born"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "The First Christmas",
+   "heads": [
+    "Where",
+    "Bed",
+    "Good news"
+   ],
+   "choices": [
+    "an angel and shepherds",
+    "Bethlehem",
+    "a manger"
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "What would you give baby Jesus for his birthday?",
+   "q_ko": "아기 예수님 생일에 무엇을 선물하고 싶나요?",
+   "frame": "I would give ___."
+  },
+  "sources": "성경 누가복음 2장 1~20절, 마태복음 2장 1~11절의 이야기를 아이 눈높이로 새로 씀 · 'Christmas' 말의 뜻은 Merriam-Webster, Wikipedia(Christmas) 확인"
+ },
+ "ko": {
+  "genre": "동시",
+  "level": "초1~2",
+  "theme": "손가락 동시",
+  "title": "엄지장갑",
+  "lets_start": {
+   "q": "장갑을 끼면 손가락들은 어디에 들어갈까요?",
+   "options": [
+    "다 따로따로",
+    "엄지만 따로"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "엄지장갑",
+    "meaning": "엄지만 따로 끼는 장갑",
+    "emoji": "🧤"
+   },
+   {
+    "word": "보들보들",
+    "meaning": "아주 부드러운 느낌",
+    "emoji": "🧶"
+   },
+   {
+    "word": "꼬물꼬물",
+    "meaning": "느리게 자꾸 움직이는 모양",
+    "emoji": "🐛"
+   },
+   {
+    "word": "수다쟁이",
+    "meaning": "말을 많이 하는 사람",
+    "emoji": "💬"
+   },
+   {
+    "word": "눈뭉치",
+    "meaning": "눈을 뭉쳐 만든 덩어리",
+    "emoji": "⚪"
+   },
+   {
+    "word": "꽁꽁",
+    "meaning": "몹시 차갑게 언 모양",
+    "emoji": "🧊"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-25-ko.jpg",
+    "caption_ko": "털실로 뜬 보들보들 엄지장갑"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🧤",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "할머니가 떠 주신\n**보들보들** **엄지장갑**.\n엄지는 혼자 쓰는 방,\n네 손가락은 한 방."
+   },
+   {
+    "text": "한 방에 모인 손가락들\n**꼬물꼬물** **수다쟁이**.\n\"좁아!\" \"간지러워!\"\n그래도 따뜻해서 좋대요.",
+    "photo": {
+     "src": "photos/2026-12-25-ko2.jpg",
+     "caption_ko": "털실 뭉치와 뜨개바늘로 뜨개질하는 모습"
+    }
+   },
+   {
+    "text": "혼자 방 엄지는\n심심하지 않냐고요?\n**눈뭉치**를 꾹 쥘 때\n엄지가 제일 먼저라서\n손이 **꽁꽁** 얼지 않아요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "엄지장갑에서 네 손가락은 ___ 방을 써요.",
+   "answer": "한"
+  },
+  "you_know": {
+   "emoji": "🙌",
+   "text": "엄지장갑은 네 손가락을 모아 끼어서 '손모아장갑'이라고도 불러요. 손가락끼리 붙어 있어 더 따뜻해요."
+  },
+  "main_idea": {
+   "q": "이 시에서 말하는 것은?",
+   "options": [
+    "엄지장갑 속 손가락들의 재미있는 모습",
+    "여름 바다에서 수영하기"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "엄지장갑은 누가 떠 주셨나요?",
+    "options": [
+     [
+      "👵",
+      "할머니"
+     ],
+     [
+      "👮",
+      "경찰관"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "한 방에 모인 손가락들은 어떤가요?",
+    "options": [
+     [
+      "💬",
+      "꼬물꼬물 수다쟁이"
+     ],
+     [
+      "😴",
+      "쿨쿨 잠꾸러기"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "엄지는 어떤 방을 쓰나요?",
+    "choices": [
+     "혼자 쓰는 방",
+     "넷이 쓰는 방",
+     "부엌"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "손가락들이 한 방에서 하는 말은?",
+    "choices": [
+     "\"배고파!\"",
+     "\"좁아!\"",
+     "\"안녕!\""
+    ],
+    "answer": 1
+   },
+   {
+    "q": "눈뭉치를 쥘 때 제일 먼저인 손가락은?",
+    "choices": [
+     "새끼손가락",
+     "엄지",
+     "검지"
+    ],
+    "answer": 1
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🐰",
+    "sentence": "토끼털이 ___ 부드러워요.",
+    "options": [
+     "보들보들",
+     "꽁꽁"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "❄️",
+    "sentence": "추워서 손이 ___ 얼었어요.",
+    "options": [
+     "꼬물꼬물",
+     "꽁꽁"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🐛",
+    "sentence": "애벌레가 ___ 기어가요.",
+    "options": [
+     "꼬물꼬물",
+     "보들보들"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "시의 장면",
+   "heads": [
+    "첫째 연",
+    "둘째 연",
+    "셋째 연"
+   ],
+   "choices": [
+    "손가락들이 꼬물꼬물 수다를 떨어요.",
+    "엄지가 눈뭉치를 제일 먼저 쥐어요.",
+    "할머니가 엄지장갑을 떠 주셨어요."
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "내 손가락들이 장갑 속에서 무슨 말을 할까요?",
+   "frame": "\"___!\" 하고 말할 것 같아요."
+  },
+  "dictation": [
+   "장갑",
+   "엄지",
+   "보들보들",
+   "눈뭉치",
+   "꽁꽁"
+  ],
+  "copy": "엄지장갑이 보들보들해요.",
+  "parent_tip": "장갑을 끼고 손가락을 꼬물꼬물 움직이며 시를 함께 읽어 보세요. 엄지만 따로 움직이는 놀이도 재미있어요.",
+  "sources": "직접 쓴 동시(소년한국일보 「시를 읽읍시다」 코너의 동시 형식 참고) · '엄지장갑·손모아장갑'이라는 말은 한국경제 「홍성호 기자의 열려라! 우리말」 확인"
+ },
+ "write": {
+  "ref_ko": "마태복음 1장 23절",
+  "ref": "Matthew 1:23",
+  "ko": "하나님이 우리와 함께",
+  "en": "God with us.",
+  "words": [
+   "하나님",
+   "함께"
+  ],
+  "prompt": "성탄절에 함께 있어서 기쁜 사람은 누구인가요?"
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2026-12-22",
+ "day": 34,
+ "weekday": "화",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "Christmas & Food",
+  "title": "Who Ate the Gingerbread House?",
+  "title_ko": "누가 과자 집을 먹었을까?",
+  "lets_start": {
+   "q": "Have you ever made a gingerbread house?",
+   "q_ko": "과자로 집을 만들어 본 적이 있나요?",
+   "options": [
+    "Yes, it was yummy!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "roof",
+    "meaning": "지붕",
+    "emoji": "🏠"
+   },
+   {
+    "word": "icing",
+    "meaning": "설탕 크림 장식",
+    "emoji": "🧁"
+   },
+   {
+    "word": "gasp",
+    "meaning": "(놀라서) 헉 하다",
+    "emoji": "😮"
+   },
+   {
+    "word": "hole",
+    "meaning": "구멍",
+    "emoji": "🕳️"
+   },
+   {
+    "word": "crumbs",
+    "meaning": "(과자) 부스러기",
+    "emoji": "🍪"
+   },
+   {
+    "word": "wink",
+    "meaning": "한쪽 눈을 찡긋하다",
+    "emoji": "😉"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-22-en.jpg",
+    "caption": "A gingerbread house with a candy roof and gingerbread people",
+    "caption_ko": "사탕 지붕을 올린 과자 집과 진저브레드 쿠키 사람들"
+   },
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     [
+      "🏠",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Hana and Grandpa make a gingerbread house. They put candy on the **roof**. They put white **icing** on the walls. \"It looks yummy!\" says Hana.",
+    "ko": "하나와 할아버지가 진저브레드 과자 집을 만들어요. 지붕에 사탕을 올려요. 벽에는 하얀 아이싱을 발라요. \"정말 맛있어 보여요!\" 하나가 말해요."
+   },
+   {
+    "text": "The next morning, Hana **gasps**. The roof has a big **hole**! \"Who ate our house?\" she asks.",
+    "ko": "다음 날 아침, 하나가 \"헉!\" 하고 놀라요. 지붕에 커다란 구멍이 났어요! \"누가 우리 집을 먹었지?\" 하나가 물어요.",
+    "photo": {
+     "src": "photos/2026-12-22-en2.jpg",
+     "caption": "A gingerbread house with white icing",
+     "caption_ko": "하얀 아이싱을 바른 과자 집"
+    }
+   },
+   {
+    "text": "Then she looks at Grandpa. He has **crumbs** on his chin! Grandpa **winks**. \"Just one bite!\" They both laugh.",
+    "ko": "그때 하나가 할아버지를 봐요. 할아버지 턱에 과자 부스러기가 묻어 있어요! 할아버지가 눈을 찡긋해요. \"딱 한 입만!\" 둘이 함께 웃어요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "Grandpa has ___ on his chin.",
+   "answer": "crumbs"
+  },
+  "you_know": {
+   "emoji": "🇩🇪",
+   "text": "Gingerbread houses became popular in Germany, thanks to the fairy tale \"Hansel and Gretel.\"",
+   "text_ko": "과자 집은 동화 '헨젤과 그레텔' 덕분에 독일에서 인기를 얻었어요."
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "a missing piece of a gingerbread house",
+    "a lost puppy in the snow"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What is on the roof?",
+    "options": [
+     [
+      "🍬",
+      "candy"
+     ],
+     [
+      "🧦",
+      "socks"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who ate the roof?",
+    "options": [
+     [
+      "🐭",
+      "a mouse"
+     ],
+     [
+      "👴",
+      "Grandpa"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "Hana and Grandpa make a gingerbread ___.",
+    "choices": [
+     "car",
+     "house",
+     "boat"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "They put white ___ on the walls.",
+    "choices": [
+     "icing",
+     "paint",
+     "snow"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "In the morning, the roof has a big ___.",
+    "choices": [
+     "bird",
+     "flag",
+     "hole"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🏠",
+    "sentence": "Snow is on the ___.",
+    "options": [
+     "roof",
+     "wink"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🍪",
+    "sentence": "There are cookie ___ on the table.",
+    "options": [
+     "icing",
+     "crumbs"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🧦",
+    "sentence": "My sock has a ___ in it.",
+    "options": [
+     "hole",
+     "gasp"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "Grandpa has crumbs on his chin.",
+    "Hana and Grandpa make a gingerbread house.",
+    "The roof has a big hole."
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "What would you put on your gingerbread house?",
+   "q_ko": "내 과자 집에는 무엇을 올리고 싶나요?",
+   "frame": "I would put ___ on it."
+  },
+  "sources": "창작 이야기 · 과자 집과 독일, 그림 형제의 「헨젤과 그레텔」(1812) 이야기는 History.com, Wikipedia(Gingerbread house) 확인"
+ },
+ "ko": {
+  "genre": "정보글",
+  "level": "초1~2",
+  "theme": "절기 이야기",
+  "title": "오늘은 동지! 왜 팥죽을 먹을까?",
+  "lets_start": {
+   "q": "팥죽을 먹어 본 적이 있나요?",
+   "options": [
+    "먹어 봤어요",
+    "아직이요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "동지",
+    "meaning": "일 년 중 밤이 가장 긴 날",
+    "emoji": "🌙"
+   },
+   {
+    "word": "팥",
+    "meaning": "붉은빛이 나는 작은 콩",
+    "emoji": "🫘"
+   },
+   {
+    "word": "팥죽",
+    "meaning": "팥을 삶아 걸러 끓인 죽",
+    "emoji": "🥣"
+   },
+   {
+    "word": "기운",
+    "meaning": "눈에 보이지 않게 느껴지는 힘",
+    "emoji": "💨"
+   },
+   {
+    "word": "새알심",
+    "meaning": "새알처럼 동글게 빚은 찹쌀 경단",
+    "emoji": "⚪"
+   },
+   {
+    "word": "나이",
+    "meaning": "태어나서 지금까지 산 햇수",
+    "emoji": "🎂"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-22-ko.jpg",
+    "caption_ko": "동글동글 새알심이 들어간 팥죽"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🥣",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "오늘 12월 22일은 일 년 중 밤이 가장 긴 **동지**예요. 동지가 지나면 낮이 조금씩 길어져요."
+   },
+   {
+    "text": "동지에는 붉은 **팥**으로 끓인 **팥죽**을 먹어요. 옛날 사람들은 나쁜 귀신이 붉은색을 무서워한다고 믿었어요. 그래서 팥죽을 대문에 뿌려 나쁜 **기운**을 쫓았대요.",
+    "photo": {
+     "src": "photos/2026-12-22-ko2.jpg",
+     "caption_ko": "붉은빛이 도는 팥"
+    }
+   },
+   {
+    "text": "팥죽 속 동글동글한 떡은 **새알심**이에요. 옛날에는 자기 **나이**만큼 새알심을 먹었대요. 여러분은 몇 개를 먹어야 할까요?"
+   }
+  ],
+  "pop_quiz": {
+   "q": "일 년 중 밤이 가장 긴 날은 ___예요.",
+   "answer": "동지"
+  },
+  "you_know": {
+   "emoji": "🎉",
+   "text": "옛날에는 동지를 '작은설'이라고도 불렀어요. 동지 팥죽을 먹어야 한 살 더 먹는다고 했대요."
+  },
+  "main_idea": {
+   "q": "이 글은 무엇을 알려 주나요?",
+   "options": [
+    "동지와 팥죽 이야기",
+    "여름에 먹는 팥빙수 만들기"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "동지에 먹는 음식은?",
+    "options": [
+     [
+      "🥣",
+      "팥죽"
+     ],
+     [
+      "🍉",
+      "수박"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "옛날 사람들은 귀신이 무슨 색을 무서워한다고 믿었나요?",
+    "options": [
+     [
+      "💙",
+      "파란색"
+     ],
+     [
+      "❤️",
+      "붉은색"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "동지가 지나면 무엇이 길어지나요?",
+    "choices": [
+     "밤",
+     "낮",
+     "겨울방학"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "옛날 사람들은 팥죽을 어디에 뿌렸나요?",
+    "choices": [
+     "대문",
+     "지붕",
+     "강"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "새알심은 몇 개를 먹었나요?",
+    "choices": [
+     "한 개",
+     "열 개",
+     "자기 나이만큼"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🫘",
+    "sentence": "붉은 ___을 물에 불려요.",
+    "options": [
+     "팥",
+     "나이"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🎂",
+    "sentence": "내 ___는 일곱 살이에요.",
+    "options": [
+     "동지",
+     "나이"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "☀️",
+    "sentence": "아침 햇살을 받으니 ___이 나요.",
+    "options": [
+     "기운",
+     "새알심"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "동지 알아보기",
+   "heads": [
+    "동지",
+    "팥죽",
+    "새알심"
+   ],
+   "choices": [
+    "나이만큼 먹었어요",
+    "밤이 가장 긴 날",
+    "나쁜 기운을 쫓는다고 믿었어요"
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "새알심을 나이만큼 먹는다면 나는 몇 개를 먹나요?",
+   "frame": "나는 ___개를 먹어요."
+  },
+  "dictation": [
+   "동지",
+   "팥죽",
+   "새알심",
+   "나이",
+   "대문"
+  ],
+  "copy": "동지에 팥죽을 먹어요.",
+  "parent_tip": "올해(2026년) 동지는 12월 22일 오전 5시 50분이에요. 동짓달 중순에 드는 '중동지'라 팥죽을 먹는 해예요.",
+  "sources": "소년한국일보 「19일 '남산골 세시절기-동지' 행사」(2026.12.18) · 2026년 동지 시각은 한국천문연구원 자료(위키트리 정리) · 팥죽 풍습(작은설, 새알심, 붉은 팥)은 서울시 「내 손안에 서울」, 미쉐린 가이드 등 확인해 새로 씀"
+ },
+ "write": {
+  "ref_ko": "로마서 12장 21절",
+  "ref": "Romans 12:21",
+  "ko": "선으로 악을 이기라",
+  "en": "overcome evil with good.",
+  "words": [
+   "선으로",
+   "이기라"
+  ],
+  "prompt": "속상한 말을 들었을 때 좋은 말로 답해 본 적이 있나요?"
+ }
+}
