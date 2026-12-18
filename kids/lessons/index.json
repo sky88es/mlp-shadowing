@@ -1078,5 +1078,110 @@
    ]
   },
   "photo": "photos/2026-12-18-en.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "day": 33,
+  "weekday": "월",
+  "en_title": "Why Does Mario Have a Mustache?",
+  "ko_title": "청계천에 빛 초롱이 반짝반짝!",
+  "en_genre": "Nonfiction",
+  "ko_genre": "기사문",
+  "cover": {
+   "bg": "day",
+   "items": [
+    [
+     "🍄",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-21-en.jpg"
+ },
+ {
+  "date": "2026-12-22",
+  "day": 34,
+  "weekday": "화",
+  "en_title": "Who Ate the Gingerbread House?",
+  "ko_title": "오늘은 동지! 왜 팥죽을 먹을까?",
+  "en_genre": "Fiction",
+  "ko_genre": "정보글",
+  "cover": {
+   "bg": "kitchen",
+   "items": [
+    [
+     "🏠",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-22-en.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "day": 35,
+  "weekday": "수",
+  "en_title": "Meet Elsa and Anna of Frozen",
+  "ko_title": "가는 말이 고와야 오는 말이 곱다",
+  "en_genre": "Nonfiction",
+  "ko_genre": "속담",
+  "cover": {
+   "bg": "snow",
+   "items": [
+    [
+     "❄️",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-23-en.jpg"
+ },
+ {
+  "date": "2026-12-24",
+  "day": 36,
+  "weekday": "목",
+  "en_title": "Sam's Santa Trap",
+  "ko_title": "흥부와 놀부",
+  "en_genre": "Fiction",
+  "ko_genre": "이야기",
+  "cover": {
+   "bg": "night",
+   "items": [
+    [
+     "🎁",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-24-en.jpg"
+ },
+ {
+  "date": "2026-12-25",
+  "day": 37,
+  "weekday": "금",
+  "en_title": "Happy Birthday, Jesus!",
+  "ko_title": "엄지장갑",
+  "en_genre": "Nonfiction",
+  "ko_genre": "동시",
+  "cover": {
+   "bg": "night",
+   "items": [
+    [
+     "⭐",
+     50,
+     30,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-25-en.jpg"
  }
 ]

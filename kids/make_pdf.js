@@ -358,6 +358,15 @@ footer{font-size:6.5pt;color:#aaa5b4;margin-top:auto;padding-top:2mm;line-height
   const spill = await p.evaluate(() => [...document.querySelectorAll('.pg')].map(s => {
     const B = s.getBoundingClientRect().bottom; let m = s.scrollHeight - s.clientHeight;
     for (const e of s.querySelectorAll('*')) { const r = e.getBoundingClientRect(); if (r.height) m = Math.max(m, r.bottom - B); }
+    // a column that runs too long can also print over the credits footer without leaving the page box
+    const F = [...s.querySelectorAll('footer')].pop();
+    if (F) {
+      const T = F.getBoundingClientRect().top;
+      for (const e of s.querySelectorAll('*')) {
+        if (F.contains(e) || e.contains(F) || e.childElementCount) continue;
+        const r = e.getBoundingClientRect(); if (r.height) m = Math.max(m, r.bottom - T);
+      }
+    }
     return Math.round(m);
   }));
   const over = spill.map((x, i) => x > 12 ? i + 1 : 0).filter(Boolean);

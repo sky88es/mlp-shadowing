@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2026-12-23",
+ "day": 35,
+ "weekday": "수",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Movies",
+  "title": "Meet Elsa and Anna of Frozen",
+  "title_ko": "겨울왕국의 엘사와 안나",
+  "lets_start": {
+   "q": "Have you seen the movie Frozen?",
+   "q_ko": "영화 「겨울왕국」을 본 적이 있나요?",
+   "options": [
+    "Yes, I love it!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "queen",
+    "meaning": "여왕",
+    "emoji": "👑"
+   },
+   {
+    "word": "magic",
+    "meaning": "마법",
+    "emoji": "✨"
+   },
+   {
+    "word": "sister",
+    "meaning": "여자 형제 (언니, 동생)",
+    "emoji": "👭"
+   },
+   {
+    "word": "brave",
+    "meaning": "용감한",
+    "emoji": "🦁"
+   },
+   {
+    "word": "hug",
+    "meaning": "꼭 안아 주기",
+    "emoji": "🤗"
+   },
+   {
+    "word": "fairy tale",
+    "meaning": "동화, 옛이야기",
+    "emoji": "📖"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-23-en.jpg",
+    "caption": "Elsa, Anna, and Olaf say hello at Walt Disney World in Florida",
+    "caption_ko": "미국 플로리다 디즈니월드에서 인사하는 엘사, 안나, 올라프"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "❄️",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "In the movie Frozen, Elsa is a **queen** with ice **magic**. She can make snow with her hands! Her **sister** Anna is **brave** and funny.",
+    "ko": "영화 「겨울왕국」에서 엘사는 얼음 마법을 가진 여왕이에요. 손으로 눈을 만들 수 있지요! 엘사의 동생 안나는 용감하고 재미있어요."
+   },
+   {
+    "text": "Elsa makes a snowman named Olaf. Olaf loves warm **hugs**, but he is made of snow!",
+    "ko": "엘사는 올라프라는 눈사람을 만들어요. 올라프는 따뜻하게 안아 주는 걸 좋아해요. 그런데 올라프는 눈으로 만들어졌는걸요!",
+    "photo": {
+     "src": "photos/2026-12-23-en2.jpg",
+     "caption": "Elsa made of ice at an ice festival in the Netherlands",
+     "caption_ko": "네덜란드 얼음 축제에서 얼음으로 만든 엘사"
+    }
+   },
+   {
+    "text": "Frozen comes from an old **fairy tale**, \"The Snow Queen.\" A writer from Denmark wrote it about 180 years ago.",
+    "ko": "「겨울왕국」은 '눈의 여왕'이라는 옛 동화에서 나왔어요. 덴마크의 작가가 약 180년 전에 쓴 이야기예요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "Elsa is a queen with ice ___.",
+   "answer": "magic"
+  },
+  "you_know": {
+   "emoji": "🎬",
+   "text": "Frozen 3 is coming! It will come out in November 2027.",
+   "text_ko": "「겨울왕국 3」이 나와요! 2027년 11월에 개봉할 예정이에요."
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "the characters and story of Frozen",
+    "how to build a real castle"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What can Elsa make with her hands?",
+    "options": [
+     [
+      "🔥",
+      "fire"
+     ],
+     [
+      "❄️",
+      "snow"
+     ]
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Who is Olaf?",
+    "options": [
+     [
+      "⛄",
+      "a snowman"
+     ],
+     [
+      "🦌",
+      "a reindeer"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "Elsa's sister is ___.",
+    "choices": [
+     "Anna",
+     "Mina",
+     "Moana"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Olaf loves warm ___.",
+    "choices": [
+     "soup",
+     "hugs",
+     "baths"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Frozen comes from an old ___.",
+    "choices": [
+     "song",
+     "game",
+     "fairy tale"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "👑",
+    "sentence": "The ___ lives in a castle.",
+    "options": [
+     "queen",
+     "hug"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🦁",
+    "sentence": "The ___ boy helps his friend.",
+    "options": [
+     "magic",
+     "brave"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🤗",
+    "sentence": "Mom gives me a big ___.",
+    "options": [
+     "hug",
+     "sister"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Frozen Facts",
+   "heads": [
+    "Elsa",
+    "Olaf",
+    "The story"
+   ],
+   "choices": [
+    "a snowman who loves hugs",
+    "from \"The Snow Queen\"",
+    "a queen with ice magic"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "If you had magic, what would you make?",
+   "q_ko": "나에게 마법이 있다면 무엇을 만들고 싶나요?",
+   "frame": "I would make ___."
+  },
+  "sources": "Wikipedia(Frozen (2013 film), Elsa, The Snow Queen: 안데르센, 1844), Variety·TheWrap(「Frozen III」 2027.11.24 개봉 발표)를 확인해 새로 씀 · 사진은 네덜란드 즈볼러의 「겨울왕국」 얼음 조각 축제"
+ },
+ "ko": {
+  "genre": "속담",
+  "level": "초1~2",
+  "theme": "말과 마음",
+  "title": "가는 말이 고와야 오는 말이 곱다",
+  "lets_start": {
+   "q": "친구가 고운 말을 해 주면 기분이 어떤가요?",
+   "options": [
+    "기분이 좋아요",
+    "잘 모르겠어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "속담",
+    "meaning": "옛날부터 전해 오는 지혜로운 짧은 말",
+    "emoji": "📜"
+   },
+   {
+    "word": "곱다",
+    "meaning": "말이나 마음이 부드럽고 예쁘다",
+    "emoji": "🌷"
+   },
+   {
+    "word": "짜증",
+    "meaning": "마음에 안 들어 화가 나는 것",
+    "emoji": "😤"
+   },
+   {
+    "word": "퉁명스럽다",
+    "meaning": "말을 불친절하고 딱딱하게 하다",
+    "emoji": "😒"
+   },
+   {
+    "word": "인사",
+    "meaning": "만나거나 헤어질 때 마음을 전하는 말",
+    "emoji": "🙇"
+   },
+   {
+    "word": "메아리",
+    "meaning": "산에서 소리가 부딪쳐 되돌아오는 소리",
+    "emoji": "⛰️"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-23-ko.jpg",
+    "caption_ko": "여기서 '말'은 달리는 말이 아니에요! (제주마 엄마와 망아지)"
+   },
+   "scene": {
+    "bg": "field",
+    "items": [
+     [
+      "🐴",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "'가는 말이 고와야 오는 말이 곱다'는 **속담**이 있어요. 여기서 '말'은 달리는 말이 아니라 우리가 입으로 하는 말이에요."
+   },
+   {
+    "text": "내가 친구에게 **고운** 말을 하면 친구도 나에게 고운 말을 해요. 내가 **짜증**을 내면 친구도 **퉁명스럽게** 대답하지요."
+   },
+   {
+    "text": "오늘 아침, 가족에게 먼저 \"고마워!\" 하고 **인사**해 볼까요? 따뜻한 말이 **메아리**처럼 나에게 돌아올 거예요.",
+    "photo": {
+     "src": "photos/2026-12-23-ko2.jpg",
+     "caption_ko": "산에서 \"야호!\" 하면 메아리가 돌아와요 (설악산 울산바위)"
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "가는 말이 고와야 오는 말이 ___.",
+   "answer": "곱다"
+  },
+  "you_know": {
+   "emoji": "🌍",
+   "text": "영어에도 비슷한 말이 있어요. \"Treat others the way you want to be treated.\" (남에게 대접받고 싶은 대로 남을 대접하라.)"
+  },
+  "main_idea": {
+   "q": "이 속담이 알려 주는 것은?",
+   "options": [
+    "내가 고운 말을 해야 남도 고운 말을 해요",
+    "말을 타면 빨리 갈 수 있어요"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "속담 속 '말'은 무엇인가요?",
+    "options": [
+     [
+      "🐴",
+      "달리는 말"
+     ],
+     [
+      "🗣️",
+      "입으로 하는 말"
+     ]
+    ],
+    "answer": 1
+   },
+   {
+    "q": "내가 짜증을 내면 친구는?",
+    "options": [
+     [
+      "😒",
+      "퉁명스럽게 대답해요"
+     ],
+     [
+      "😊",
+      "고맙다고 해요"
+     ]
+    ],
+    "answer": 0
+   }
+  ],
+  "choose": [
+   {
+    "q": "내가 고운 말을 하면 친구는?",
+    "choices": [
+     "화를 내요",
+     "고운 말을 해요",
+     "도망가요"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "오늘 아침 가족에게 먼저 할 말은?",
+    "choices": [
+     "\"고마워!\"",
+     "\"저리 가!\"",
+     "\"몰라!\""
+    ],
+    "answer": 0
+   },
+   {
+    "q": "따뜻한 말은 무엇처럼 돌아오나요?",
+    "choices": [
+     "눈사람",
+     "메아리",
+     "비행기"
+    ],
+    "answer": 1
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🌷",
+    "sentence": "할머니는 마음씨가 ___.",
+    "options": [
+     "고와요",
+     "짜증"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "⛰️",
+    "sentence": "산에서 소리치니 ___가 들려요.",
+    "options": [
+     "인사",
+     "메아리"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🙇",
+    "sentence": "선생님께 ___를 해요.",
+    "options": [
+     "인사",
+     "속담"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "속담 정리하기",
+   "heads": [
+    "속담의 '말'",
+    "고운 말을 하면",
+    "오늘 해 볼 일"
+   ],
+   "choices": [
+    "친구도 고운 말을 해요",
+    "가족에게 먼저 \"고마워!\" 하기",
+    "입으로 하는 말"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "오늘 듣고 싶은 고운 말과 해 주고 싶은 고운 말을 써 보세요.",
+   "frame": "나는 \"___\"라는 말을 해 주고 싶어요."
+  },
+  "dictation": [
+   "속담",
+   "고운 말",
+   "인사",
+   "메아리",
+   "고마워"
+  ],
+  "copy": "가는 말이 고와야 오는 말이 곱다.",
+  "parent_tip": "오늘 하루 가족끼리 '고운 말 세 번 하기' 놀이를 해 보세요. 저녁에 누가 어떤 고운 말을 들었는지 나눠 보면 좋아요.",
+  "sources": "속담 뜻은 국립국어원 표준국어대사전('가는 말이 고와야 오는 말이 곱다') 확인 · 영어 표현은 마태복음 7:12에서 나온 '황금률(Golden Rule)'을 소개 (소년한국일보 「속담 팩트체크」 코너 형식 참고)"
+ },
+ "write": {
+  "ref_ko": "야고보서 1장 19절",
+  "ref": "James 1:19",
+  "ko": "듣기는 속히 하고",
+  "en": "swift to hear, slow to speak",
+  "words": [
+   "듣기",
+   "속히"
+  ],
+  "prompt": "친구의 말을 끝까지 잘 들어 준 적이 있나요?"
+ }
+}

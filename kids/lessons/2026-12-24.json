@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2026-12-24",
+ "day": 36,
+ "weekday": "목",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "Christmas",
+  "title": "Sam's Santa Trap",
+  "title_ko": "샘의 산타 덫",
+  "lets_start": {
+   "q": "Do you want to see Santa on Christmas Eve?",
+   "q_ko": "크리스마스 이브에 산타 할아버지를 보고 싶나요?",
+   "options": [
+    "Yes, I do!",
+    "I will be asleep."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "string",
+    "meaning": "끈, 실",
+    "emoji": "🧵"
+   },
+   {
+    "word": "trap",
+    "meaning": "덫, 함정",
+    "emoji": "🪤"
+   },
+   {
+    "word": "ring",
+    "meaning": "(종이) 울리다",
+    "emoji": "🔔"
+   },
+   {
+    "word": "tangled",
+    "meaning": "엉킨",
+    "emoji": "🧶"
+   },
+   {
+    "word": "present",
+    "meaning": "선물",
+    "emoji": "🎁"
+   },
+   {
+    "word": "note",
+    "meaning": "쪽지",
+    "emoji": "📝"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-24-en.jpg",
+    "caption": "Presents under a Christmas tree",
+    "caption_ko": "크리스마스 트리 아래 놓인 선물들"
+   },
+   "scene": {
+    "bg": "night",
+    "items": [
+     [
+      "🎁",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "It is Christmas Eve. Sam wants to see Santa. He ties bells to a **string** by the tree. \"This is my Santa **trap**!\"",
+    "ko": "크리스마스 이브예요. 샘은 산타 할아버지를 보고 싶어요. 트리 옆에 끈을 매고 방울을 달아요. \"이건 내 산타 덫이야!\""
+   },
+   {
+    "text": "At midnight, the bells **ring**! Sam runs down the stairs. Something is **tangled** in the string.",
+    "ko": "한밤중에 방울이 울려요! 샘이 계단을 뛰어 내려가요. 무언가가 끈에 엉켜 있어요."
+   },
+   {
+    "text": "It is Coco the dog in a Santa hat! Sam laughs. In the morning, there are **presents** and a **note**: \"Nice trap! —Santa\"",
+    "ko": "산타 모자를 쓴 강아지 코코예요! 샘이 깔깔 웃어요. 아침이 되자 선물과 쪽지가 있어요. \"덫 멋지더라! —산타가\"",
+    "photo": {
+     "src": "photos/2026-12-24-en2.jpg",
+     "caption": "A dog in a Santa hat (and sunglasses!)",
+     "caption_ko": "산타 모자에 선글라스까지 쓴 강아지",
+     "fit": "contain"
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "Sam ties bells to a ___.",
+   "answer": "string"
+  },
+  "you_know": {
+   "emoji": "📡",
+   "text": "Since 1955, soldiers have tracked Santa on Christmas Eve. It began with a wrong number!",
+   "text_ko": "1955년부터 군인들이 산타를 추적해요. 잘못 실린 전화번호에서 시작됐대요!"
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "Sam's trap to see Santa",
+    "Sam's trip to the beach"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What does Sam tie to the string?",
+    "options": [
+     [
+      "🔔",
+      "bells"
+     ],
+     [
+      "🍌",
+      "bananas"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Who is in the trap?",
+    "options": [
+     [
+      "🎅",
+      "Santa"
+     ],
+     [
+      "🐶",
+      "Coco the dog"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "It is Christmas ___.",
+    "choices": [
+     "Eve",
+     "lunch",
+     "Monday"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At midnight, the bells ___.",
+    "choices": [
+     "sleep",
+     "ring",
+     "melt"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In the morning, there is a ___ from Santa.",
+    "choices": [
+     "cake",
+     "car",
+     "note"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🪤",
+    "sentence": "The cat falls into the ___.",
+    "options": [
+     "trap",
+     "note"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🧶",
+    "sentence": "My hair is all ___.",
+    "options": [
+     "ring",
+     "tangled"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🎁",
+    "sentence": "I got a ___ for my birthday.",
+    "options": [
+     "present",
+     "string"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "The bells ring at midnight.",
+    "Presents and a note from Santa",
+    "Sam makes a Santa trap."
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "What would you put in your Santa trap?",
+   "q_ko": "내가 산타 덫을 만든다면 무엇을 넣을까요?",
+   "frame": "I would put ___ in my trap."
+  },
+  "sources": "창작 이야기 · 'NORAD Tracks Santa'의 시작(1955년 잘못 인쇄된 전화번호, 해리 슈프 대령)은 Smithsonian National Air and Space Museum, NPR 확인"
+ },
+ "ko": {
+  "genre": "이야기",
+  "level": "초1~2",
+  "theme": "옛이야기",
+  "title": "흥부와 놀부",
+  "lets_start": {
+   "q": "다친 동물을 도와준 적이 있나요?",
+   "options": [
+    "있어요",
+    "도와주고 싶어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "욕심쟁이",
+    "meaning": "무엇이든 자기만 가지려는 사람",
+    "emoji": "😠"
+   },
+   {
+    "word": "제비",
+    "meaning": "봄에 와서 가을에 남쪽으로 가는 작은 새",
+    "emoji": "🐦"
+   },
+   {
+    "word": "정성껏",
+    "meaning": "온 마음을 다해서",
+    "emoji": "💗"
+   },
+   {
+    "word": "박씨",
+    "meaning": "박(둥근 열매)의 씨앗",
+    "emoji": "🌱"
+   },
+   {
+    "word": "보물",
+    "meaning": "아주 귀하고 값진 물건",
+    "emoji": "💎"
+   },
+   {
+    "word": "혼쭐",
+    "meaning": "몹시 혼나는 것",
+    "emoji": "💥"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-24-ko.jpg",
+    "caption_ko": "덩굴에 동글동글 열린 박 — 흥부네 지붕에도 이런 박이 열렸대요"
+   },
+   "scene": {
+    "bg": "house",
+    "items": [
+     [
+      "🎃",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "옛날에 **욕심쟁이** 형 놀부와 착한 동생 흥부가 살았어요. 어느 봄날, 흥부는 다리를 다친 아기 **제비**를 **정성껏** 고쳐 주었어요.",
+    "photo": {
+     "src": "photos/2026-12-24-ko2.jpg",
+     "caption_ko": "둥지에서 먹이를 기다리는 아기 제비들"
+    }
+   },
+   {
+    "text": "이듬해 봄, 제비가 **박씨** 하나를 물고 돌아왔어요. 가을이 되자 지붕 위에 커다란 박이 주렁주렁 열렸어요. 박을 톱으로 타니 금은 **보물**이 쏟아졌어요!"
+   },
+   {
+    "text": "샘이 난 놀부는 일부러 제비 다리를 다치게 했어요. 그런데 놀부의 박에서는 도깨비가 나와 놀부를 **혼쭐**냈대요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "흥부는 다리를 다친 ___를 고쳐 주었어요.",
+   "answer": "제비"
+  },
+  "you_know": {
+   "emoji": "🐦",
+   "text": "제비는 가을이면 따뜻한 남쪽 나라로 날아갔다가 봄에 다시 돌아와요. 그래서 '강남 갔던 제비가 돌아온다'는 말이 생겼어요."
+  },
+  "main_idea": {
+   "q": "이 이야기가 알려 주는 것은?",
+   "options": [
+    "착한 마음은 복을 받고 욕심은 벌을 받아요",
+    "박은 겨울에만 열려요"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "착한 동생은 누구인가요?",
+    "options": [
+     [
+      "😊",
+      "흥부"
+     ],
+     [
+      "😠",
+      "놀부"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "흥부의 박에서 나온 것은?",
+    "options": [
+     [
+      "👹",
+      "도깨비"
+     ],
+     [
+      "💎",
+      "금은보물"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "제비는 흥부에게 무엇을 물고 왔나요?",
+    "choices": [
+     "사과",
+     "박씨",
+     "편지"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "놀부는 제비에게 어떻게 했나요?",
+    "choices": [
+     "일부러 다리를 다치게 했어요",
+     "집을 지어 주었어요",
+     "노래를 불러 주었어요"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "놀부의 박에서는 무엇이 나왔나요?",
+    "choices": [
+     "보물",
+     "제비",
+     "도깨비"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "💌",
+    "sentence": "엄마께 ___ 카드를 썼어요.",
+    "options": [
+     "정성껏",
+     "욕심쟁이"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🗺️",
+    "sentence": "지도를 따라가 ___ 상자를 찾았어요.",
+    "options": [
+     "혼쭐",
+     "보물"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🌱",
+    "sentence": "화분에 ___를 심었어요.",
+    "options": [
+     "박씨",
+     "제비"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "이야기 지도",
+   "heads": [
+    "처음",
+    "가운데",
+    "끝"
+   ],
+   "choices": [
+    "흥부의 박에서 보물이 쏟아져요",
+    "놀부의 박에서 도깨비가 나와요",
+    "흥부가 다친 제비를 고쳐 줘요"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "내가 흥부라면 보물로 무엇을 하고 싶나요?",
+   "frame": "나는 보물로 ___ 하고 싶어요."
+  },
+  "dictation": [
+   "흥부",
+   "놀부",
+   "제비",
+   "박씨",
+   "보물"
+  ],
+  "copy": "흥부가 제비를 고쳐 주었어요.",
+  "sources": "판소리계 옛이야기 「흥부전」의 줄거리를 초1 눈높이로 짧게 새로 씀 · 제비의 이동은 국립생물자원관(제비) 자료 참고"
+ },
+ "write": {
+  "ref_ko": "누가복음 2장 10절",
+  "ref": "Luke 2:10",
+  "ko": "큰 기쁨의 좋은 소식",
+  "en": "good news of great joy",
+  "words": [
+   "기쁨",
+   "소식"
+  ],
+  "prompt": "크리스마스에 전하고 싶은 좋은 소식은 무엇인가요?"
+ }
+}
