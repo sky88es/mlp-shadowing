@@ -1,6 +1,14 @@
 # Daily English Reading
 
-## ⚠️ 2026-12-15 사용자 요청으로 변경 (최우선 규칙)
+## ⚠️ 2026-12-24 변경 (최우선 규칙, 아래 내용과 다르면 이것을 따른다)
+- **발송: 매주 월·수 아침 1편, 받는 사람은 `sangwon.park@jbam.co.kr` 한 명.** 금요일 주간 묶음과 평일 매일 발송은 끝.
+- **PDF 4쪽 고정**(`make_pdf4.js`): 1쪽 본문 10문장, 2쪽 쉐도잉(끊기 + 어려운 단어 IPA), 3~4쪽 Daily Talk 3세트(집에서 / 회사에서 / 일상에서)와 말하기 연습. 넘치면 `OVERFLOW` 오류가 난다.
+- 메일 본문은 `make_email4.js`(James 말하기 챗용 스크립트 포함).
+- **이 저장소는 공개다.** 맞춤 대화가 든 lesson JSON과 PDF는 커밋하지 않고 스크래치패드에서 만들어 메일로만 보낸다. 저장소에는 `log.json`(제목·매체·분야·일반화한 장면·표현)만 남긴다.
+- 지난 편 표현은 `review`로 다시 넣어 반복 연습이 되게 한다. 장면은 `log.json`과 겹치지 않게.
+- 스키마(새 구성): day, date, category, title, title_ko, source{outlet,title,url}, background_ko, lines[10]{en(` / ` 끊기, `**강조**`), ko, pron[]{word,ipa}}, words[6]{word,meaning}, pron_tips[3], daily_talk[3]{place, title, situation_ko, lines[8~9]{s("Me" 또는 상대), en, ko}, expressions[3]{phrase,meaning}, swap{pattern, options[3]}}, recall[5], review[3]{phrase,meaning}, plan[3], free_talk[3]
+
+## ⚠️ 2026-12-15 변경 (이전 규칙, 기록용)
 - **국문 메일은 더 이상 보내지 않는다.** (아래 국문 섹션은 기록용)
 - **발송은 주 1회: 매주 금요일 아침(KST)** 에 **다음 주 월~금 5편**을 한 번에 보낸다(12-15 사용자: '월-금 할 거 미리 보내줘 뽑게' → 주말분 없음).
   - 5편 lesson JSON(`lessons/<각 날짜>.json`)과 각 PDF를 만든 뒤 `pdfunite`로 합쳐 `pdf/week-<월요일 날짜>.pdf` 1개로 만든다.

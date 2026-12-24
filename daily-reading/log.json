@@ -1,0 +1,212 @@
+[
+ {
+  "day": 33,
+  "date": "2026-12-10 (Thu)",
+  "title": "Welcome Home, Otters",
+  "outlet": "The Korea Herald",
+  "category": "SCIENCE · ANIMALS",
+  "format": "",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 34,
+  "date": "2026-12-11 (Fri)",
+  "title": "Free Lunch and a Good Mentor",
+  "outlet": "CNBC",
+  "category": "CAREER · WORKPLACE",
+  "format": "",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 35,
+  "date": "2026-12-12 (Sat)",
+  "title": "Too Tired? Nap or Work Out?",
+  "outlet": "CNN",
+  "category": "HEALTH · SLEEP",
+  "format": "",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 36,
+  "date": "2026-12-13 (Sun)",
+  "title": "A Secret Message for Santa's Helpers",
+  "outlet": "The Korea Herald",
+  "category": "CULTURE · TREND",
+  "format": "",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 37,
+  "date": "2026-12-14 (Mon)",
+  "title": "Who's at the Door? A Robot Dog!",
+  "outlet": "CNBC",
+  "category": "TECH · ROBOTS",
+  "format": "News",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 38,
+  "date": "2026-12-15 (Tue)",
+  "title": "Hit the Log, Get a Gift!",
+  "outlet": "CNN",
+  "category": "TRAVEL · FOOD",
+  "format": "News",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 39,
+  "date": "2026-12-16 (Wed)",
+  "title": "How Do You Catch Whale Snot?",
+  "outlet": "Smithsonian Magazine",
+  "category": "SCIENCE · ANIMALS",
+  "format": "Explainer",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 40,
+  "date": "2026-12-17 (Thu)",
+  "title": "A Museum 20 Years in the Making",
+  "outlet": "NPR",
+  "category": "ART · ARCHITECTURE",
+  "format": "Story",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 41,
+  "date": "2026-12-18 (Fri)",
+  "title": "The Word of the Year Is... \"Human\"?",
+  "outlet": "CNN",
+  "category": "LANGUAGE · WORDS",
+  "format": "Dialogue",
+  "talks": [],
+  "expressions": []
+ },
+ {
+  "day": 42,
+  "date": "2026-12-21 (Mon)",
+  "title": "Look Up! The Sky's Holiday Show",
+  "outlet": "CNN",
+  "category": "SPACE · SKY",
+  "format": "Explainer",
+  "talks": [
+   "Cold Morning in the Elevator",
+   "How Was School Today?",
+   "First Guitar Lesson"
+  ],
+  "expressions": [
+   "Tell me about it.",
+   "Smart move.",
+   "Stay warm!",
+   "sweetie",
+   "I love it already.",
+   "That's hilarious.",
+   "on and off",
+   "rusty",
+   "build up"
+  ]
+ },
+ {
+  "day": 43,
+  "date": "2026-12-22 (Tue)",
+  "title": "Racing Side by Side",
+  "outlet": "The Korea Herald",
+  "category": "SPORTS · FITNESS",
+  "format": "News",
+  "talks": [
+   "Wanna Go for a Run?",
+   "Saturday Pancakes",
+   "Ordering at a Café"
+  ],
+  "expressions": [
+   "out of shape",
+   "five K",
+   "Count me in!",
+   "handle",
+   "Deal.",
+   "Let's get cooking.",
+   "Can I get ~?",
+   "Fair enough.",
+   "Coming right up!"
+  ]
+ },
+ {
+  "day": 44,
+  "date": "2026-12-23 (Wed)",
+  "title": "A Trip or a Box?",
+  "outlet": "CNBC",
+  "category": "MONEY · SHOPPING",
+  "format": "Dialogue",
+  "talks": [
+   "Can We Push the Meeting?",
+   "Looking for a Gift",
+   "Returning a Toy"
+  ],
+  "expressions": [
+   "push (a meeting)",
+   "Something come up?",
+   "Does ~ work for you?",
+   "Do you have anything in mind?",
+   "cozy",
+   "gift-wrap",
+   "return",
+   "exchange A for B",
+   "in stock"
+  ]
+ },
+ {
+  "day": 45,
+  "date": "2026-12-24 (Thu)",
+  "title": "Why We Play the Same Christmas Songs",
+  "outlet": "NPR",
+  "category": "MUSIC · CULTURE",
+  "format": "Column",
+  "talks": [
+   "Lego play",
+   "Leading a meeting",
+   "Kids cafe small talk"
+  ],
+  "expressions": [
+   "Give me two minutes.",
+   "I'm all yours.",
+   "You got me.",
+   "on track",
+   "walk someone through",
+   "I'm on board.",
+   "can't wait",
+   "I know the feeling.",
+   "get some fresh air"
+  ]
+ },
+ {
+  "day": 46,
+  "date": "2026-12-25 (Fri)",
+  "title": "A Christmas Story Written in a Rush",
+  "outlet": "Smithsonian Magazine",
+  "category": "HISTORY · BOOKS",
+  "format": "Story",
+  "talks": [
+   "Christmas Morning",
+   "Video Call with Grandma",
+   "Dreaming of a Trip"
+  ],
+  "expressions": [
+   "Hold on.",
+   "forever",
+   "You're the best!",
+   "You're frozen.",
+   "spotty",
+   "I'm all ears.",
+   "What makes you want to ~?",
+   "bucket list",
+   "Once ~"
+  ]
+ }
+]
