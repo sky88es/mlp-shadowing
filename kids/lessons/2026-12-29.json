@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2026-12-29",
+ "day": 39,
+ "weekday": "화",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "New Year",
+  "title": "The Tteokguk Race",
+  "title_ko": "떡국 먹기 대작전",
+  "lets_start": {
+   "q": "Do you eat tteokguk for the New Year?",
+   "q_ko": "새해에 떡국을 먹나요?",
+   "options": [
+    "Yes, yummy!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "older",
+    "meaning": "나이가 더 많은",
+    "emoji": "👵"
+   },
+   {
+    "word": "bowl",
+    "meaning": "그릇, 사발",
+    "emoji": "🥣"
+   },
+   {
+    "word": "slurp",
+    "meaning": "후루룩 먹다",
+    "emoji": "😋"
+   },
+   {
+    "word": "belly",
+    "meaning": "배",
+    "emoji": "🎈"
+   },
+   {
+    "word": "giggle",
+    "meaning": "킥킥 웃다",
+    "emoji": "🤭"
+   },
+   {
+    "word": "full",
+    "meaning": "배부른",
+    "emoji": "😮‍💨"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-29-en.jpg",
+    "caption": "A bowl of tteokguk, Korean rice cake soup",
+    "caption_ko": "새해에 먹는 떡국 한 그릇"
+   },
+   "scene": {
+    "bg": "kitchen",
+    "items": [
+     [
+      "🥣",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Jun is six. His sister Sora is eight. \"Eat tteokguk, and you get one year **older**,\" says Grandma. Jun has an idea.",
+    "ko": "준이는 여섯 살이에요. 누나 소라는 여덟 살이고요. \"떡국을 먹으면 한 살 더 먹는단다.\" 할머니가 말해요. 준이에게 좋은 생각이 떠올라요."
+   },
+   {
+    "text": "Jun eats one **bowl**. He **slurps** a second bowl. He eats a third bowl! Now his **belly** is round like a ball.",
+    "ko": "준이는 한 그릇을 먹어요. 두 번째 그릇도 후루룩 먹어요. 세 번째 그릇까지 먹어요! 이제 준이 배가 공처럼 동그래요.",
+    "photo": {
+     "src": "photos/2026-12-29-en2.jpg",
+     "caption": "Tteokguk with dumplings: tteok-mandu-guk",
+     "caption_ko": "만두를 넣은 떡만둣국"
+    }
+   },
+   {
+    "text": "\"Am I older than Sora now?\" Jun asks. Sora **giggles**. \"No, you are just **full**!\" Jun pats his belly. \"Then I am the fullest!\"",
+    "ko": "\"이제 내가 누나보다 나이가 많아?\" 준이가 물어요. 소라가 킥킥 웃어요. \"아니, 그냥 배만 부른 거야!\" 준이가 배를 통통 두드려요. \"그럼 내가 제일 배불러!\""
+   }
+  ],
+  "pop_quiz": {
+   "q": "Jun eats ___ bowls of tteokguk.",
+   "answer": "three"
+  },
+  "you_know": {
+   "emoji": "🎂",
+   "text": "Since 2023, Korea adds a year on your birthday. So tteokguk can't make you older!",
+   "text_ko": "2023년부터 우리나라는 생일이 지나야 한 살을 더해요(만 나이). 그래서 떡국을 먹어도 나이는 그대로예요!"
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "Jun's plan to get older with tteokguk",
+    "Jun's trip to a snowy mountain"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "How old is Sora?",
+    "options": [
+     [
+      "8️⃣",
+      "eight"
+     ],
+     [
+      "6️⃣",
+      "six"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What does Jun eat?",
+    "options": [
+     [
+      "🍕",
+      "pizza"
+     ],
+     [
+      "🥣",
+      "tteokguk"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "Grandma says tteokguk makes you ___.",
+    "choices": [
+     "older",
+     "taller",
+     "faster"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Jun's belly is round like a ___.",
+    "choices": [
+     "box",
+     "ball",
+     "pencil"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Sora says Jun is just ___.",
+    "choices": [
+     "sleepy",
+     "sad",
+     "full"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🍚",
+    "sentence": "I eat a ___ of rice.",
+    "options": [
+     "bowl",
+     "giggle"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🍜",
+    "sentence": "I ___ my noodles.",
+    "options": [
+     "older",
+     "slurp"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "😮‍💨",
+    "sentence": "I ate too much. I am ___.",
+    "options": [
+     "full",
+     "bowl"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "Sora says, \"You are just full!\"",
+    "Grandma says tteokguk makes you older.",
+    "Jun eats three bowls."
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "How many bowls of tteokguk can you eat?",
+   "q_ko": "나는 떡국을 몇 그릇 먹을 수 있을까요?",
+   "frame": "I can eat ___ bowl(s)."
+  },
+  "sources": "창작 이야기 · '떡국을 먹으면 한 살 더 먹는다'는 풍습(『동국세시기』 등 기록), '만 나이 통일법'(2023.6.28 시행)은 법제처·대한민국 정책브리핑 확인"
+ },
+ "ko": {
+  "genre": "이야기",
+  "level": "초1~2",
+  "theme": "옛이야기",
+  "title": "토끼의 간 (별주부전)",
+  "lets_start": {
+   "q": "꾀를 내서 어려운 일을 벗어난 적이 있나요?",
+   "options": [
+    "있어요",
+    "아직 없어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "용궁",
+    "meaning": "바닷속 용왕이 사는 궁궐",
+    "emoji": "🏯"
+   },
+   {
+    "word": "용왕",
+    "meaning": "바닷속 나라의 임금",
+    "emoji": "👑"
+   },
+   {
+    "word": "간",
+    "meaning": "몸속에 있는 중요한 기관",
+    "emoji": "🩺"
+   },
+   {
+    "word": "자라",
+    "meaning": "등딱지가 말랑한 거북 무리",
+    "emoji": "🐢"
+   },
+   {
+    "word": "꾀",
+    "meaning": "일을 잘 풀어 가는 생각",
+    "emoji": "💡"
+   },
+   {
+    "word": "육지",
+    "meaning": "바다가 아닌 땅",
+    "emoji": "🏞️"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-29-ko.jpg",
+    "caption_ko": "물과 땅을 오가며 사는 자라"
+   },
+   "scene": {
+    "bg": "sea",
+    "items": [
+     [
+      "🐢",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "옛날, 바닷속 **용궁**의 **용왕**님이 큰 병에 걸렸어요. 토끼의 **간**을 먹어야 낫는다는 말에 **자라**가 땅 위로 토끼를 찾아갔어요."
+   },
+   {
+    "text": "자라는 \"용궁에 가면 높은 자리를 줄게.\" 하고 토끼를 등에 태워 데려왔어요. 그런데 용왕님이 토끼에게 간을 내놓으라지 뭐예요!"
+   },
+   {
+    "text": "깜짝 놀란 토끼는 **꾀**를 냈어요. \"아이고, 간을 **육지**에 두고 왔어요.\" 다시 자라 등을 타고 육지에 온 토끼는 깡충깡충 숲으로 도망갔답니다.",
+    "photo": {
+     "src": "photos/2026-12-29-ko2.jpg",
+     "caption_ko": "깡충깡충 들판을 달려가는 멧토끼들"
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "토끼는 간을 ___에 두고 왔다고 말했어요.",
+   "answer": "육지"
+  },
+  "you_know": {
+   "emoji": "🐢",
+   "text": "자라는 등딱지가 가죽처럼 말랑해요. 뾰족한 코끝만 물 밖으로 쏙 내밀어 숨을 쉬어요."
+  },
+  "main_idea": {
+   "q": "이 이야기는 무엇에 관한 이야기인가요?",
+   "options": [
+    "꾀를 내어 위기를 벗어난 토끼",
+    "바다에서 수영을 배운 토끼"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "병에 걸린 이는 누구인가요?",
+    "options": [
+     [
+      "👑",
+      "용왕님"
+     ],
+     [
+      "🐰",
+      "토끼"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "토끼는 누구의 등을 타고 갔나요?",
+    "options": [
+     [
+      "🐬",
+      "돌고래"
+     ],
+     [
+      "🐢",
+      "자라"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "용왕님의 병을 고치려면 무엇이 필요했나요?",
+    "choices": [
+     "토끼의 간",
+     "호랑이 발톱",
+     "거북 등딱지"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "자라는 토끼에게 무엇을 준다고 했나요?",
+    "choices": [
+     "당근",
+     "높은 자리",
+     "예쁜 옷"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "토끼는 마지막에 어디로 도망갔나요?",
+    "choices": [
+     "용궁",
+     "바닷속",
+     "숲"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "💡",
+    "sentence": "동생이 좋은 ___를 냈어요.",
+    "options": [
+     "꾀",
+     "간"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🚢",
+    "sentence": "배에서 내려 ___에 올랐어요.",
+    "options": [
+     "용왕",
+     "육지"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🏯",
+    "sentence": "바닷속 ___에는 용왕님이 살아요.",
+    "options": [
+     "용궁",
+     "자라"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "이야기 순서",
+   "heads": [
+    "처음",
+    "가운데",
+    "끝"
+   ],
+   "choices": [
+    "토끼가 꾀를 내어 도망갔어요.",
+    "용왕님이 병에 걸렸어요.",
+    "자라가 토끼를 용궁에 데려왔어요."
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "내가 토끼라면 어떤 꾀를 냈을까요?",
+   "frame": "나라면 \"___\"라고 말했을 거예요."
+  },
+  "dictation": [
+   "용궁",
+   "용왕",
+   "자라",
+   "육지",
+   "꾀"
+  ],
+  "copy": "토끼가 꾀를 냈어요.",
+  "parent_tip": "'별주부'는 자라를 높여 부르던 벼슬 이름이에요. 같은 이야기가 판소리 「수궁가」로도 전해져요.",
+  "sources": "고전 소설 「별주부전(토끼전)」과 판소리 「수궁가」(한국민족문화대백과사전, 위키문헌) 줄거리를 아이 눈높이로 새로 씀"
+ },
+ "write": {
+  "ref_ko": "누가복음 2장 52절",
+  "ref": "Luke 2:52",
+  "ko": "그 키가 자라가며",
+  "en": "increased in wisdom and stature",
+  "words": [
+   "키가",
+   "자라가며"
+  ],
+  "prompt": "올해 내가 쑥쑥 자란 점을 써 보세요."
+ }
+}

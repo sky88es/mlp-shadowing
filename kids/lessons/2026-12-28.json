@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2026-12-28",
+ "day": 38,
+ "weekday": "월",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Movies & Animals",
+  "title": "Zootopia's Real Animals",
+  "title_ko": "주토피아 동물들은 진짜로 어떨까?",
+  "lets_start": {
+   "q": "Have you seen the movie Zootopia?",
+   "q_ko": "영화 「주토피아」를 본 적이 있나요?",
+   "options": [
+    "Yes, I love Judy and Nick!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "rabbit",
+    "meaning": "토끼",
+    "emoji": "🐰"
+   },
+   {
+    "word": "fox",
+    "meaning": "여우",
+    "emoji": "🦊"
+   },
+   {
+    "word": "sloth",
+    "meaning": "나무늘보",
+    "emoji": "🦥"
+   },
+   {
+    "word": "slow",
+    "meaning": "느린",
+    "emoji": "🐢"
+   },
+   {
+    "word": "poop",
+    "meaning": "똥, 똥을 누다",
+    "emoji": "💩"
+   },
+   {
+    "word": "fur",
+    "meaning": "(동물의) 털",
+    "emoji": "🧶"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-28-en.jpg",
+    "caption": "Big Judy (rabbit) and Nick (fox) statues at a mall in Thailand",
+    "caption_ko": "태국의 한 쇼핑몰에 세워진 주디(토끼)와 닉(여우) 조형물"
+   },
+   "scene": {
+    "bg": "day",
+    "items": [
+     [
+      "🦊",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "In the movie Zootopia, animals live in a big city. Judy is a **rabbit**. She is a brave police officer. Her partner Nick is a red **fox**.",
+    "ko": "영화 「주토피아」에서는 동물들이 큰 도시에 살아요. 주디는 토끼예요. 용감한 경찰관이지요. 주디의 짝꿍 닉은 붉은여우예요."
+   },
+   {
+    "text": "Flash is a **sloth**. He is very, very **slow**! Real sloths are slow, too. They come down from their tree only about once a week. Why? To **poop**!",
+    "ko": "플래시는 나무늘보예요. 아주아주 느려요! 진짜 나무늘보도 느려요. 나무에서 일주일에 한 번쯤만 내려와요. 왜냐고요? 똥을 누려고요!",
+    "photo": {
+     "src": "photos/2026-12-28-en2.jpg",
+     "caption": "A real three-toed sloth hanging in a tree",
+     "caption_ko": "나무에 매달린 진짜 세발가락나무늘보"
+    }
+   },
+   {
+    "text": "Tiny green plants called algae can grow on a sloth's **fur**. They may help the sloth hide in the trees.",
+    "ko": "나무늘보의 털에는 '조류'라는 아주 작은 초록 식물이 자랄 수 있어요. 덕분에 나무 사이에 숨기 좋을지도 몰라요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "Real sloths come down about once a ___.",
+   "answer": "week"
+  },
+  "you_know": {
+   "emoji": "🎬",
+   "text": "Zootopia 2 came out in 2025. Millions of kids in Korea watched it!",
+   "text_ko": "「주토피아 2」는 2025년에 나왔어요. 우리나라에서도 수많은 어린이가 봤어요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "Zootopia animals and real animals",
+    "how to bake a carrot cake"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What animal is Judy?",
+    "options": [
+     [
+      "🐰",
+      "a rabbit"
+     ],
+     [
+      "🐻",
+      "a bear"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Why do sloths come down from trees?",
+    "options": [
+     [
+      "🏊",
+      "to swim"
+     ],
+     [
+      "💩",
+      "to poop"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "Nick is a red ___.",
+    "choices": [
+     "fox",
+     "fish",
+     "frog"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Flash is very, very ___.",
+    "choices": [
+     "fast",
+     "slow",
+     "loud"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Tiny green plants can grow on a sloth's ___.",
+    "choices": [
+     "tail",
+     "hat",
+     "fur"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🥕",
+    "sentence": "The ___ eats a carrot.",
+    "options": [
+     "rabbit",
+     "poop"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🐢",
+    "sentence": "The turtle is ___.",
+    "options": [
+     "fur",
+     "slow"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🐱",
+    "sentence": "My cat has soft ___.",
+    "options": [
+     "fur",
+     "fox"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Animal Facts",
+   "heads": [
+    "Judy",
+    "Nick",
+    "Flash"
+   ],
+   "choices": [
+    "a slow sloth",
+    "a brave rabbit",
+    "a red fox"
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "If you lived in Zootopia, what animal would you be?",
+   "q_ko": "주토피아에 산다면 나는 어떤 동물이 되고 싶나요?",
+   "frame": "I would be a ___."
+  },
+  "sources": "Wikipedia(Zootopia, Zootopia 2: 국내 2025.11.26 개봉), Smithsonian Magazine·Scientific American(세발가락나무늘보는 약 일주일에 한 번 나무에서 내려와 똥을 누고, 털에 조류가 자람 — Pauli 외 2014 연구) 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "기사문",
+  "level": "초1~2",
+  "theme": "겨울 소식",
+  "title": "얼음 나라 화천에 얼음조각광장이 열렸어요!",
+  "lets_start": {
+   "q": "얼음으로 만든 조각을 본 적이 있나요?",
+   "options": [
+    "본 적 있어요",
+    "보고 싶어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "얼음조각",
+    "meaning": "얼음을 깎아 만든 작품",
+    "emoji": "🧊"
+   },
+   {
+    "word": "산천어",
+    "meaning": "맑고 찬 물에 사는 물고기",
+    "emoji": "🐟"
+   },
+   {
+    "word": "광장",
+    "meaning": "여러 사람이 모이는 넓은 곳",
+    "emoji": "🏟️"
+   },
+   {
+    "word": "개장",
+    "meaning": "처음 문을 열고 손님을 맞음",
+    "emoji": "🚪"
+   },
+   {
+    "word": "블록",
+    "meaning": "네모나게 만든 덩어리",
+    "emoji": "🧱"
+   },
+   {
+    "word": "축제",
+    "meaning": "여럿이 함께 즐기는 큰 잔치",
+    "emoji": "🎉"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-28-ko.jpg",
+    "caption_ko": "꽁꽁 언 강 위에서 얼음낚시를 즐기는 사람들 (2023 화천산천어축제)"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🐟",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "강원도 화천에 **얼음조각** 세상이 열렸어요. '화천**산천어**축제'를 앞두고 실내얼음조각**광장**이 12월 26일에 **개장**했어요."
+   },
+   {
+    "text": "광장을 만드는 데 커다란 얼음 **블록**이 8600개나 쓰였어요. 블록 하나의 무게는 약 130킬로그램이래요. 산천어를 타고 있는 귀여운 캐릭터도 얼음으로 만들었어요.",
+    "photo": {
+     "src": "photos/2026-12-28-ko2.jpg",
+     "caption_ko": "꽁꽁 언 강에서 커다란 얼음 블록을 잘라 내는 모습 (캐나다의 얼음낚시 마을)"
+    }
+   },
+   {
+    "text": "진짜 **축제**는 새해 1월 9일부터 31일까지 열려요. 꽁꽁 언 강 위에서 얼음낚시도 할 수 있어요. 겨울방학에 얼음 나라로 놀러 가 볼까요?"
+   }
+  ],
+  "pop_quiz": {
+   "q": "화천에서는 ___축제가 열려요.",
+   "answer": "산천어"
+  },
+  "you_know": {
+   "emoji": "⚖️",
+   "text": "얼음 블록 하나(약 130킬로그램)는 일곱 살 어린이 다섯 명을 합친 것만큼 무거워요!"
+  },
+  "main_idea": {
+   "q": "이 기사는 무엇을 알려 주나요?",
+   "options": [
+    "화천 얼음조각광장과 산천어축제 소식",
+    "바닷가 모래 축제 소식"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "얼음조각광장은 언제 문을 열었나요?",
+    "options": [
+     [
+      "📅",
+      "12월 26일"
+     ],
+     [
+      "🌸",
+      "4월 5일"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "얼음 캐릭터는 무엇을 타고 있나요?",
+    "options": [
+     [
+      "🐴",
+      "말"
+     ],
+     [
+      "🐟",
+      "산천어"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "축제가 열리는 곳은 어디인가요?",
+    "choices": [
+     "강원도 화천",
+     "제주도",
+     "부산"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "얼음 블록 하나의 무게는 약 몇 킬로그램인가요?",
+    "choices": [
+     "13킬로그램",
+     "130킬로그램",
+     "1300킬로그램"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "꽁꽁 언 강 위에서 무엇을 할 수 있나요?",
+    "choices": [
+     "수영",
+     "모래성 쌓기",
+     "얼음낚시"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🎉",
+    "sentence": "우리 마을에서 김치 ___가 열렸어요.",
+    "options": [
+     "축제",
+     "블록"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🏊",
+    "sentence": "여름이 되자 수영장이 ___했어요.",
+    "options": [
+     "광장",
+     "개장"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🧱",
+    "sentence": "장난감 ___으로 집을 지어요.",
+    "options": [
+     "블록",
+     "산천어"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "기사 정리하기",
+   "heads": [
+    "어디서",
+    "무엇을",
+    "언제"
+   ],
+   "choices": [
+    "얼음조각광장과 산천어축제",
+    "축제는 1월 9일부터 31일까지",
+    "강원도 화천"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "내가 얼음으로 조각을 만든다면 무엇을 만들고 싶나요?",
+   "frame": "나는 얼음으로 ___을/를 만들고 싶어요."
+  },
+  "dictation": [
+   "얼음",
+   "산천어",
+   "광장",
+   "축제",
+   "낚시"
+  ],
+  "copy": "화천에 얼음 나라가 열렸어요.",
+  "parent_tip": "2027 화천산천어축제는 1월 9일~31일 예정이에요. 얼음 상태에 따라 일정이 바뀔 수 있으니 떠나기 전에 꼭 확인하세요.",
+  "sources": "소년한국일보 「'화천산천어 축제' 캐릭터 얼음조각으로 먼저 만나요」(2026.12.22), 문화체육관광부 지역축제 정보(2027 화천산천어축제 1.9~1.31)를 바탕으로 새로 씀"
+ },
+ "write": {
+  "ref_ko": "예레미야애가 3장 23절",
+  "ref": "Lamentations 3:23",
+  "ko": "아침마다 새로우니",
+  "en": "They are new every morning",
+  "words": [
+   "아침",
+   "새로우니"
+  ],
+  "prompt": "새해에는 아침마다 어떤 일을 새롭게 해 보고 싶나요?"
+ }
+}

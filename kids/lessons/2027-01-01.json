@@ -1,0 +1,444 @@
+{
+ "version": 2,
+ "date": "2027-01-01",
+ "day": 42,
+ "weekday": "금",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Games",
+  "title": "The Creeper Was a Mistake!",
+  "title_ko": "크리퍼는 실수로 태어났다!",
+  "lets_start": {
+   "q": "Do you know the game Minecraft?",
+   "q_ko": "게임 「마인크래프트」를 알고 있나요?",
+   "options": [
+    "Yes, I love it!",
+    "Tell me!"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "block",
+    "meaning": "블록, 네모난 덩어리",
+    "emoji": "🧱"
+   },
+   {
+    "word": "build",
+    "meaning": "짓다, 만들다",
+    "emoji": "🏗️"
+   },
+   {
+    "word": "pig",
+    "meaning": "돼지",
+    "emoji": "🐷"
+   },
+   {
+    "word": "mistake",
+    "meaning": "실수",
+    "emoji": "❌"
+   },
+   {
+    "word": "tall",
+    "meaning": "키가 큰, 높은",
+    "emoji": "🦒"
+   },
+   {
+    "word": "hiss",
+    "meaning": "쉭 소리를 내다",
+    "emoji": "🐍"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-01-en.jpg",
+    "caption": "Kids build together in Minecraft at an after-school club",
+    "caption_ko": "방과 후 교실에서 함께 마인크래프트로 집을 짓는 아이들"
+   },
+   "scene": {
+    "bg": "day",
+    "items": [
+     [
+      "🧱",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Minecraft is a game made of **blocks**. You can **build** houses, castles, and even roller coasters!",
+    "ko": "마인크래프트는 블록으로 이루어진 게임이에요. 집도, 성도, 롤러코스터까지 지을 수 있어요!"
+   },
+   {
+    "text": "Long ago, the game maker wanted to make a **pig**. But he made a **mistake** with the numbers. The pig came out **tall** and thin, not long!",
+    "ko": "오래전, 게임을 만든 사람은 돼지를 만들고 싶었어요. 그런데 숫자를 잘못 넣는 실수를 했어요. 돼지가 길쭉하게 눕지 않고, 키만 크고 홀쭉하게 나왔지 뭐예요!",
+    "photo": {
+     "src": "photos/2027-01-01-en2.jpg",
+     "caption": "A fan dressed as a tall, green Creeper",
+     "caption_ko": "키 크고 초록색인 크리퍼로 변신한 팬",
+     "fit": "contain"
+    }
+   },
+   {
+    "text": "He made it green and called it the Creeper. Now it **hisses** and goes BOOM!",
+    "ko": "그는 그 모습을 초록색으로 칠하고 '크리퍼'라고 불렀어요. 이제 크리퍼는 쉭쉭 소리를 내다가 펑! 하고 터져요!"
+   }
+  ],
+  "pop_quiz": {
+   "q": "The game maker wanted to make a ___.",
+   "answer": "pig"
+  },
+  "you_know": {
+   "emoji": "🏆",
+   "text": "Minecraft is the best-selling video game ever. Over 350 million copies have been sold!",
+   "text_ko": "마인크래프트는 세상에서 가장 많이 팔린 비디오 게임이에요. 3억 5천만 개가 넘게 팔렸어요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "how the Creeper was made",
+    "how to grow carrots"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What is Minecraft made of?",
+    "options": [
+     [
+      "🧱",
+      "blocks"
+     ],
+     [
+      "🎈",
+      "balloons"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What color is the Creeper?",
+    "options": [
+     [
+      "🩷",
+      "pink"
+     ],
+     [
+      "💚",
+      "green"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "In Minecraft, you can build ___.",
+    "choices": [
+     "castles",
+     "clouds",
+     "rivers"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "The pig came out tall and ___.",
+    "choices": [
+     "round",
+     "thin",
+     "pink"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "The Creeper ___ and goes BOOM!",
+    "choices": [
+     "sings",
+     "sleeps",
+     "hisses"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🦒",
+    "sentence": "A giraffe is very ___.",
+    "options": [
+     "tall",
+     "block"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🏰",
+    "sentence": "Let's ___ a sandcastle.",
+    "options": [
+     "hiss",
+     "build"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "✏️",
+    "sentence": "Oops! I made a ___.",
+    "options": [
+     "mistake",
+     "pig"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Creeper Facts",
+   "heads": [
+    "The plan",
+    "The mistake",
+    "Now"
+   ],
+   "choices": [
+    "It came out tall and thin.",
+    "It hisses and goes BOOM!",
+    "to make a pig"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "What would you build in Minecraft?",
+   "q_ko": "마인크래프트에서 무엇을 짓고 싶나요?",
+   "frame": "I would build ___."
+  },
+  "sources": "Minecraft.net(「Meet the Creeper」), Wikipedia(Creeper (Minecraft): 2009년 돼지 모델의 길이·높이를 바꿔 넣은 실수), Guinness World Records(가장 많이 팔린 비디오 게임, 2025년 4월 기준 3억 5천만 장) 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "서평",
+  "level": "초1~2",
+  "theme": "그림책 서평",
+  "title": "『알사탕』을 읽고",
+  "lets_start": {
+   "q": "마음속 목소리가 들리는 사탕이 있다면 먹고 싶나요?",
+   "options": [
+    "먹고 싶어요",
+    "조금 무서워요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "알사탕",
+    "meaning": "알처럼 둥글고 작은 사탕",
+    "emoji": "🍬"
+   },
+   {
+    "word": "소파",
+    "meaning": "푹신하게 앉는 긴 의자",
+    "emoji": "🛋️"
+   },
+   {
+    "word": "목소리",
+    "meaning": "말할 때 입에서 나오는 소리",
+    "emoji": "🗣️"
+   },
+   {
+    "word": "잔소리",
+    "meaning": "자꾸 되풀이하는 꾸중",
+    "emoji": "🗯️"
+   },
+   {
+    "word": "진심",
+    "meaning": "거짓 없는 참된 마음",
+    "emoji": "💗"
+   },
+   {
+    "word": "용기",
+    "meaning": "씩씩하게 나서는 마음",
+    "emoji": "💪"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-01-ko.jpg",
+    "caption_ko": "알록달록 동그란 알사탕"
+   },
+   "scene": {
+    "bg": "day",
+    "items": [
+     [
+      "🍬",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "백희나 작가의 그림책 『**알사탕**』을 읽었어요. 혼자 놀던 동동이는 문방구에서 신기한 알사탕을 사게 돼요."
+   },
+   {
+    "text": "사탕을 먹을 때마다 **소파**와 강아지 구슬이의 **목소리**가 들려요. 아빠의 **잔소리** 속에 숨은 '사랑해'라는 **진심**도 들려요. 나는 이 장면에서 우리 아빠 얼굴이 떠올랐어요.",
+    "photo": {
+     "src": "photos/2027-01-01-ko2.jpg",
+     "caption_ko": "알사탕을 먹으면 우리 집 소파의 목소리도 들릴까요?"
+    }
+   },
+   {
+    "text": "마지막 투명한 사탕은 아무 소리도 들려주지 않았어요. 그래도 동동이는 **용기**를 내어 친구에게 먼저 같이 놀자고 말해요. 나도 새해에는 먼저 말을 걸어 보고 싶어요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "동동이는 신기한 ___을 사게 돼요.",
+   "answer": "알사탕"
+  },
+  "you_know": {
+   "emoji": "🏆",
+   "text": "백희나 작가는 2020년 '아동 문학의 노벨상'이라 불리는 아스트리드 린드그렌 추모상을 받았어요!"
+  },
+  "main_idea": {
+   "q": "이 글은 무엇을 쓴 글인가요?",
+   "options": [
+    "『알사탕』을 읽고 느낀 점",
+    "사탕 만드는 방법"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "『알사탕』을 쓰고 그린 사람은 누구인가요?",
+    "options": [
+     [
+      "✍️",
+      "백희나 작가"
+     ],
+     [
+      "🎤",
+      "가수"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "마지막 투명한 사탕은 어땠나요?",
+    "options": [
+     [
+      "📢",
+      "큰 소리가 났어요"
+     ],
+     [
+      "🤫",
+      "아무 소리도 나지 않았어요"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "동동이는 처음에 어떻게 놀았나요?",
+    "choices": [
+     "혼자",
+     "친구들과",
+     "아빠와"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "아빠의 잔소리 속에 숨은 말은 무엇인가요?",
+    "choices": [
+     "빨리 자",
+     "사랑해",
+     "밥 먹어"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "글쓴이는 새해에 무엇을 하고 싶나요?",
+    "choices": [
+     "사탕 많이 먹기",
+     "소파에서 자기",
+     "먼저 말 걸어 보기"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🗣️",
+    "sentence": "전화로 할머니의 ___가 들려요.",
+    "options": [
+     "목소리",
+     "알사탕"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "💪",
+    "sentence": "___를 내어 발표했어요.",
+    "options": [
+     "소파",
+     "용기"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🗯️",
+    "sentence": "방을 안 치웠더니 엄마의 ___가 시작됐어요.",
+    "options": [
+     "잔소리",
+     "진심"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "서평 정리하기",
+   "heads": [
+    "책 제목",
+    "인상 깊은 장면",
+    "나의 다짐"
+   ],
+   "choices": [
+    "아빠의 잔소리 속에 숨은 '사랑해'",
+    "새해에는 먼저 말 걸어 보기",
+    "『알사탕』(백희나)"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "알사탕을 먹고 누구의 목소리를 듣고 싶나요?",
+   "frame": "나는 ___의 목소리를 듣고 싶어요."
+  },
+  "dictation": [
+   "알사탕",
+   "소파",
+   "목소리",
+   "진심",
+   "용기"
+  ],
+  "copy": "용기를 내어 먼저 말해요.",
+  "parent_tip": "『알사탕』(2017)을 원작으로 한 애니메이션 「알사탕」은 2025년 아카데미 단편 애니메이션 후보에 올랐어요. 강아지 구슬이가 주인공인 『나는 개다』도 함께 읽어 보세요.",
+  "sources": "백희나 『알사탕』(2017), 아스트리드 린드그렌 추모상(ALMA) 2020 수상, 도에이 애니메이션 「Magic Candies」 아카데미 후보 지명(2025.1.23) 확인 · 서평은 새로 씀"
+ },
+ "write": {
+  "ref_ko": "고린도후서 5장 17절",
+  "ref": "2 Corinthians 5:17",
+  "ko": "새것이 되었도다",
+  "en": "all things have become new.",
+  "words": [
+   "새것",
+   "되었도다"
+  ],
+  "prompt": "새해에 새롭게 시작하고 싶은 일을 써 보세요."
+ }
+}
