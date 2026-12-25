@@ -1,0 +1,444 @@
+{
+ "version": 2,
+ "date": "2026-12-30",
+ "day": 40,
+ "weekday": "수",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Sports & People",
+  "title": "Kim Yuna Gets Back Up!",
+  "title_ko": "넘어져도 다시 일어난 김연아",
+  "lets_start": {
+   "q": "Have you ever been ice skating?",
+   "q_ko": "스케이트를 타 본 적이 있나요?",
+   "options": [
+    "Yes, it was fun!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "skate",
+    "meaning": "스케이트를 타다",
+    "emoji": "⛸️"
+   },
+   {
+    "word": "spin",
+    "meaning": "빙글빙글 돌다",
+    "emoji": "🌀"
+   },
+   {
+    "word": "fall",
+    "meaning": "넘어지다 (과거: fell)",
+    "emoji": "🤕"
+   },
+   {
+    "word": "practice",
+    "meaning": "연습하다",
+    "emoji": "🏋️"
+   },
+   {
+    "word": "gold medal",
+    "meaning": "금메달",
+    "emoji": "🥇"
+   },
+   {
+    "word": "fire",
+    "meaning": "불",
+    "emoji": "🔥"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-30-en.jpg",
+    "caption": "Kim Yuna spins at the 2011 World Championships",
+    "caption_ko": "2011년 세계선수권대회에서 회전 연기를 하는 김연아 선수",
+    "fit": "contain"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "⛸️",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Kim Yuna is a famous figure skater from Korea. She started to **skate** when she was five. She could jump and **spin** on the ice like a bird.",
+    "ko": "김연아는 우리나라의 유명한 피겨스케이팅 선수예요. 다섯 살 때 스케이트를 타기 시작했어요. 얼음 위에서 새처럼 뛰어오르고 빙글빙글 돌 수 있었지요."
+   },
+   {
+    "text": "Kim Yuna **fell** down many, many times. But she always got up and **practiced** again.",
+    "ko": "김연아 선수는 아주 여러 번 넘어졌어요. 하지만 늘 다시 일어나 또 연습했어요.",
+    "photo": {
+     "src": "photos/2026-12-30-en2.jpg",
+     "caption": "Skates signed by Kim Yuna, at the Gangneung Olympic Museum",
+     "caption_ko": "강릉 올림픽뮤지엄에 전시된 김연아 선수의 사인 스케이트화"
+    }
+   },
+   {
+    "text": "In 2010, she won a **gold medal** at the Olympics! In 2018, she lit the Olympic **fire** in PyeongChang, Korea.",
+    "ko": "2010년, 김연아 선수는 올림픽에서 금메달을 땄어요! 2018년에는 우리나라 평창에서 올림픽 성화에 불을 붙였어요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "Kim Yuna started to skate when she was ___.",
+   "answer": "five"
+  },
+  "you_know": {
+   "emoji": "🇰🇷",
+   "text": "Kim Yuna was the first Korean to win Olympic gold in figure skating!",
+   "text_ko": "김연아 선수는 우리나라 최초로 피겨스케이팅 올림픽 금메달을 딴 선수예요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "the skater Kim Yuna",
+    "how to make ice cubes"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What sport does Kim Yuna do?",
+    "options": [
+     [
+      "⛸️",
+      "figure skating"
+     ],
+     [
+      "⚽",
+      "soccer"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What did she win in 2010?",
+    "options": [
+     [
+      "🏆",
+      "a big cup"
+     ],
+     [
+      "🥇",
+      "a gold medal"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "She could jump and spin like a ___.",
+    "choices": [
+     "bird",
+     "rock",
+     "snail"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "When she fell down, she got ___.",
+    "choices": [
+     "angry",
+     "up",
+     "lost"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "In 2018, she lit the Olympic ___.",
+    "choices": [
+     "candle",
+     "lamp",
+     "fire"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🪀",
+    "sentence": "My top can ___ fast.",
+    "options": [
+     "spin",
+     "fire"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🎹",
+    "sentence": "I ___ the piano every day.",
+    "options": [
+     "skate",
+     "practice"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🍂",
+    "sentence": "Leaves ___ from the tree.",
+    "options": [
+     "fall",
+     "spin"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Kim Yuna's Story",
+   "heads": [
+    "Age 5",
+    "2010",
+    "2018"
+   ],
+   "choices": [
+    "won a gold medal",
+    "lit the Olympic fire",
+    "started to skate"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "What do you practice again and again?",
+   "q_ko": "나는 무엇을 여러 번 연습하나요?",
+   "frame": "I practice ___."
+  },
+  "sources": "Olympics.com(「Yuna Kim and her life-changing Vancouver 2010 gold」: 다섯 살에 시작, 2010 밴쿠버 금메달·한국 첫 피겨 금메달, 2014 소치 은메달), NBC Sports(2018 평창 올림픽 성화 점화) 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "정보글",
+  "level": "초1~2",
+  "theme": "전통 놀이",
+  "title": "윷놀이, 이렇게 해요!",
+  "lets_start": {
+   "q": "윷놀이를 해 본 적이 있나요?",
+   "options": [
+    "해 봤어요",
+    "아직이요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "윷",
+    "meaning": "윷놀이에 쓰는 나무 막대 네 개",
+    "emoji": "🪵"
+   },
+   {
+    "word": "말판",
+    "meaning": "말을 놓고 움직이는 판",
+    "emoji": "🎲"
+   },
+   {
+    "word": "말",
+    "meaning": "말판 위를 움직이는 작은 조각",
+    "emoji": "♟️"
+   },
+   {
+    "word": "던지다",
+    "meaning": "손으로 멀리 보내다",
+    "emoji": "🤾"
+   },
+   {
+    "word": "칸",
+    "meaning": "나누어 놓은 하나하나의 자리",
+    "emoji": "🔲"
+   },
+   {
+    "word": "업다",
+    "meaning": "등에 올려 함께 가다",
+    "emoji": "🎒"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2026-12-30-ko.jpg",
+    "caption_ko": "윷가락 네 개와 윷판"
+   },
+   "scene": {
+    "bg": "day",
+    "items": [
+     [
+      "🎲",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "윷놀이는 설날에 온 가족이 함께하는 놀이예요. 나무 막대 네 개로 된 **윷**을 **던지고**, **말판** 위에서 **말**을 움직여요."
+   },
+   {
+    "text": "윷가락이 떨어진 모양에 따라 도, 개, 걸, 윷, 모가 나와요. 도는 한 **칸**, 개는 두 칸, 걸은 세 칸, 윷은 네 칸, 모는 다섯 칸을 가요. 윷이나 모가 나오면 한 번 더 던져요.",
+    "photo": {
+     "src": "photos/2026-12-30-ko2.jpg",
+     "caption_ko": "설날에 한복을 입고 윷을 던지며 노는 사람들 (국립민속박물관)"
+    }
+   },
+   {
+    "text": "상대 말을 잡아도 한 번 더 던질 수 있어요. 내 말끼리 만나면 **업고** 함께 가요. 말 네 개가 먼저 판을 돌아 나오면 이겨요!"
+   }
+  ],
+  "pop_quiz": {
+   "q": "모가 나오면 ___ 칸을 가요.",
+   "answer": "다섯"
+  },
+  "you_know": {
+   "emoji": "🐎",
+   "text": "도는 돼지, 개는 개, 걸은 양, 윷은 소, 모는 말을 뜻한다는 이야기가 있어요. 빠른 말(모)은 다섯 칸이나 가요!"
+  },
+  "main_idea": {
+   "q": "이 글은 무엇을 알려 주나요?",
+   "options": [
+    "윷놀이를 하는 방법",
+    "연을 만드는 방법"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "윷은 막대 몇 개로 되어 있나요?",
+    "options": [
+     [
+      "4️⃣",
+      "네 개"
+     ],
+     [
+      "2️⃣",
+      "두 개"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "윷이 나오면 몇 칸을 가나요?",
+    "options": [
+     [
+      "3️⃣",
+      "세 칸"
+     ],
+     [
+      "4️⃣",
+      "네 칸"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "한 번 더 던질 수 있는 것은 무엇인가요?",
+    "choices": [
+     "윷이나 모",
+     "도나 개",
+     "걸"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "내 말끼리 만나면 어떻게 하나요?",
+    "choices": [
+     "잡아요",
+     "업고 가요",
+     "멈춰요"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "어떻게 하면 이기나요?",
+    "choices": [
+     "윷을 멀리 던지면",
+     "말을 많이 잡으면",
+     "말 네 개가 먼저 돌아 나오면"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🏀",
+    "sentence": "공을 높이 ___.",
+    "options": [
+     "던져요",
+     "업어요"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "👶",
+    "sentence": "엄마가 아기를 등에 ___.",
+    "options": [
+     "던져요",
+     "업어요"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🔲",
+    "sentence": "말을 세 ___ 옮겨요.",
+    "options": [
+     "칸",
+     "윷"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "윷 이름과 칸 수",
+   "heads": [
+    "도",
+    "걸",
+    "모"
+   ],
+   "choices": [
+    "다섯 칸",
+    "한 칸",
+    "세 칸"
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "윷놀이를 한다면 누구와 같은 편이 되고 싶나요?",
+   "frame": "나는 ___와/과 같은 편이 되고 싶어요."
+  },
+  "dictation": [
+   "윷놀이",
+   "말판",
+   "던지다",
+   "한 칸",
+   "업다"
+  ],
+  "copy": "모가 나오면 다섯 칸을 가요.",
+  "parent_tip": "윷이 없으면 나무젓가락 네 개의 한쪽 면에만 색칠해서 만들 수 있어요. 새해 첫날 가족 윷놀이 어떠세요?",
+  "sources": "한국민족문화대백과사전(윷놀이), 문화체육관광부 어린이 누리집 「윷놀이」, 서울신문 「주말탐구 윷놀이」(도·개·걸·윷·모와 가축 이야기) 확인해 새로 씀"
+ },
+ "write": {
+  "ref_ko": "잠언 24장 16절",
+  "ref": "Proverbs 24:16",
+  "ko": "다시 일어나려니와",
+  "en": "rises up again",
+  "words": [
+   "다시",
+   "일어나"
+  ],
+  "prompt": "넘어졌지만 다시 일어나 해낸 일을 써 보세요."
+ }
+}

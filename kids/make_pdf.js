@@ -25,7 +25,7 @@ const phStyle = p => `background-image:url(${img(p.src)});${p.fit === 'contain' 
 const credit = p => { const c = credits[p.src]; return c ? `📷 ${esc(c.credit)} · ${esc(c.license)}` : ''; };
 function figure(f, cls) {
   if (!f) return '';
-  if (f.photo) { const u = img(f.photo.src); if (!u) return ''; return `<figure class="${cls}"><div class="ph" style="background-image:url(${u})"><span class="real">📷 REAL</span></div><figcaption>${esc(f.photo.caption || f.photo.caption_ko)}${f.photo.caption && f.photo.caption_ko ? ` · ${esc(f.photo.caption_ko)}` : ''}</figcaption></figure>`; }
+  if (f.photo) { const u = img(f.photo.src); if (!u) return ''; return `<figure class="${cls}"><div class="ph" style="${phStyle(f.photo)}"><span class="real">📷 REAL</span></div><figcaption>${esc(f.photo.caption || f.photo.caption_ko)}${f.photo.caption && f.photo.caption_ko ? ` · ${esc(f.photo.caption_ko)}` : ''}</figcaption></figure>`; }
   if (f.scene) return `<figure class="${cls}">${sceneHTML(f.scene)}</figure>`;
   return '';
 }

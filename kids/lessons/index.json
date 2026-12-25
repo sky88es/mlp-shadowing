@@ -1183,5 +1183,110 @@
    ]
   },
   "photo": "photos/2026-12-25-en.jpg"
+ },
+ {
+  "date": "2026-12-28",
+  "day": 38,
+  "weekday": "월",
+  "en_title": "Zootopia's Real Animals",
+  "ko_title": "얼음 나라 화천에 얼음조각광장이 열렸어요!",
+  "en_genre": "Nonfiction",
+  "ko_genre": "기사문",
+  "cover": {
+   "bg": "day",
+   "items": [
+    [
+     "🦊",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-28-en.jpg"
+ },
+ {
+  "date": "2026-12-29",
+  "day": 39,
+  "weekday": "화",
+  "en_title": "The Tteokguk Race",
+  "ko_title": "토끼의 간 (별주부전)",
+  "en_genre": "Fiction",
+  "ko_genre": "이야기",
+  "cover": {
+   "bg": "kitchen",
+   "items": [
+    [
+     "🥣",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-29-en.jpg"
+ },
+ {
+  "date": "2026-12-30",
+  "day": 40,
+  "weekday": "수",
+  "en_title": "Kim Yuna Gets Back Up!",
+  "ko_title": "윷놀이, 이렇게 해요!",
+  "en_genre": "Nonfiction",
+  "ko_genre": "정보글",
+  "cover": {
+   "bg": "snow",
+   "items": [
+    [
+     "⛸️",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-30-en.jpg"
+ },
+ {
+  "date": "2026-12-31",
+  "day": 41,
+  "weekday": "목",
+  "en_title": "Countdown!",
+  "ko_title": "원숭이도 나무에서 떨어진다",
+  "en_genre": "Fiction",
+  "ko_genre": "속담",
+  "cover": {
+   "bg": "night",
+   "items": [
+    [
+     "🎆",
+     50,
+     40,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2026-12-31-en.jpg"
+ },
+ {
+  "date": "2027-01-01",
+  "day": 42,
+  "weekday": "금",
+  "en_title": "The Creeper Was a Mistake!",
+  "ko_title": "『알사탕』을 읽고",
+  "en_genre": "Nonfiction",
+  "ko_genre": "서평",
+  "cover": {
+   "bg": "day",
+   "items": [
+    [
+     "🧱",
+     50,
+     60,
+     30
+    ]
+   ]
+  },
+  "photo": "photos/2027-01-01-en.jpg"
  }
 ]
