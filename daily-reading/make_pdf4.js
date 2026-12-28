@@ -1,4 +1,5 @@
 // 4-page format (2026-12-24~): p1 reading (10 sentences), p2 shadowing, p3-4 Daily Talk x3 + practice.
+// Optional `photo` adds p5 Photo Talk (colour photo) and p6 its model answer.
 // Usage: node daily-reading/make_pdf4.js <lesson.json> <out.pdf>   (schema: README)
 const fs = require('fs');
 const { chromium } = require('playwright');
@@ -16,13 +17,28 @@ ${t.lines.map(l => `<div class="ln ${l.s === 'Me' ? 'me' : ''}"><span class="sp"
 <div class="xp">${t.expressions.map(x => `<b>${esc(x.phrase)}</b> ${esc(x.meaning)}`).join(' &nbsp;·&nbsp; ')}</div>
 <div class="sw"><b>바꿔 말하기</b> ${esc(t.swap.pattern)} <span class="opt">→ ${t.swap.options.map(esc).join(' / ')}</span></div></div>`;
 
+const ph = d.photo;
+const photo = !ph ? '' : `<section class="pg"><h2>Photo Talk<small>사진 보고 영어로 설명하기 · 준비 45초, 말하기 30초</small></h2>
+<img class="ph" src="data:image/jpeg;base64,${fs.readFileSync(ph.file).toString('base64')}">
+<div class="foot">Photo: “${esc(ph.title)}” by ${esc(ph.author)}, ${esc(ph.license)} (creativecommons.org/licenses/by/2.0) · ${esc(ph.url)}</div>
+<div class="bg"><b>Describe the picture in as much detail as you can.</b><br>① 장소 → ② 가장 눈에 띄는 사람 → ③ 주변 사람과 사물 → ④ 내 느낌, 이 순서로 말하면 됩니다. 모범답안은 뒷장에 있습니다.</div>
+<h2>Hints<small>막힐 때만 보기</small></h2>
+<table>${[0, 1, 2, 3].map(r => `<tr>${[0, 1].map(c => { const h = ph.hints[r * 2 + c]; return h ? `<td class="w">${esc(h.phrase)}</td><td>${esc(h.meaning)}</td>` : '<td></td><td></td>'; }).join('')}</tr>`).join('')}</table>
+<div class="ck3">1차 □ &nbsp; 힌트 없이 □ &nbsp; AI와 □</div></section>
+<section class="pg"><h2>Photo Talk 모범답안<small>먼저 말해 본 뒤에 보기</small></h2>
+<ol class="rd">${ph.answer.map(l => `<li><span class="en">${hl(l.en)}</span><span class="ko">${esc(l.ko)}</span></li>`).join('')}</ol>
+<h2 style="margin-top:16px">만능 틀<small>어떤 사진에도 쓰는 문장</small></h2>
+<table>${ph.frames.map(f => `<tr><td class="w">${esc(f.phrase)}</td><td>${esc(f.meaning)}</td></tr>`).join('')}</table>
+<h2 style="margin-top:16px">AI가 이어서 물어볼 질문<small>James 챗에서 대답하기</small></h2>
+<ol class="rc">${ph.questions.map(q => `<li>${esc(q)}<div class="u"></div></li>`).join('')}</ol></section>`;
+
 const html = `<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1d2433;--sub:#5d6678;--acc:#c8102e;--acc2:#0b3d91;--line:#e3e6ee;--soft:#f5f7fb;--mk:#fff1a8}
 *{box-sizing:border-box}
 body{font-family:'Noto Sans KR','WenQuanYi Zen Hei',sans-serif;color:var(--ink);font-size:10pt;line-height:1.5;margin:0}
-mark{background:linear-gradient(transparent 55%,var(--mk) 55%);color:inherit;font-weight:600}
+mark{background:linear-gradient(var(--mk),var(--mk)) 0 100%/100% 45% no-repeat;color:inherit;font-weight:600}
 .pg{height:262mm;overflow:hidden}.pg+.pg{break-before:page}
 .cover{background:var(--acc2);color:#fff;padding:14px 18px;border-radius:10px}
 .cover .m{font-size:8.5pt;opacity:.85}
@@ -52,6 +68,7 @@ td.w{font-family:'Source Serif 4',serif;font-weight:700;font-size:11pt}
 .rc .u{border-bottom:1px solid #aab;height:19px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;font-size:9pt}
 .box{background:var(--soft);border-radius:8px;padding:8px 12px}.box b{color:var(--acc2)}
+.ph{display:block;width:100%;max-height:125mm;object-fit:contain;border-radius:8px}.ck3{text-align:right;color:var(--sub);margin-top:12px}
 .foot{font-size:7pt;color:var(--sub);margin-top:6px;word-break:break-all}
 </style></head><body>
 <section class="pg"><div class="cover"><div class="m">DAY ${esc(d.day)} · ${esc(d.category)} · ${esc(d.date)}</div><h1>${esc(d.title)}</h1><div>${esc(d.title_ko)}</div></div>
@@ -70,6 +87,7 @@ td.w{font-family:'Source Serif 4',serif;font-weight:700;font-size:11pt}
 <div class="two"><div class="box"><b>지난 편 복습</b><br>${d.review.map(x => `${esc(x.phrase)} · ${esc(x.meaning)}`).join('<br>')}</div>
 <div class="box"><b>연습 순서</b><br>${d.plan.map(esc).join('<br>')}</div></div>
 <div class="box" style="margin-top:8px;font-size:9.5pt"><b>Free talk</b><br>${d.free_talk.map((q, i) => `${i + 1}. ${esc(q)}`).join('<br>')}</div></section>
+${photo}
 </body></html>`;
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage();

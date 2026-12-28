@@ -1,5 +1,12 @@
 # Daily English Reading
 
+## ⚠️ 2026-12-28 추가: Photo Talk (토익 스피킹식 사진 설명)
+- 매 편 컬러 사진 1장을 넣어 **PDF 6쪽**: 1~4쪽은 아래 12-24 규칙 그대로, 5쪽 사진 + 힌트, 6쪽 모범답안. 메일에는 PDF와 **사진 JPG를 따로** 첨부한다(AI 챗에 올리는 용도).
+- 사진은 `python3 daily-reading/find_photo.py '<영어 정규식>' <스크래치패드 폴더> 12`로 찾는다(Open Images, CC BY 2.0). `sheet.jpg`를 보고 고른 뒤 원본을 직접 보고 답안을 쓴다. 캡션은 틀릴 수 있다.
+- 고르는 기준: 밝고 선명하며, 사람이 무언가 하고 있고, 배경 사물이 많은 일상 장면. 유명인·이름이 밝혀진 사람, 아이 얼굴 클로즈업, 노출, 술·정치·군대 사진은 쓰지 않는다. 장소는 매번 다르게.
+- 출처(제목·작가·라이선스·링크)를 반드시 표기하고, `log.json`에 `photo`(ID)와 `photo_scene`을 남긴다.
+- 스키마 `photo`: id, file(절대경로), title, author, license, url, hints[8]{phrase,meaning}, answer[6~7]{en,ko}, frames[5]{phrase,meaning}, questions[3]
+
 ## ⚠️ 2026-12-24 변경 (최우선 규칙, 아래 내용과 다르면 이것을 따른다)
 - **발송: 매주 월·수 아침 1편, 받는 사람은 `sangwon.park@jbam.co.kr` 한 명.** 금요일 주간 묶음과 평일 매일 발송은 끝.
 - **PDF 4쪽 고정**(`make_pdf4.js`): 1쪽 본문 10문장, 2쪽 쉐도잉(끊기 + 어려운 단어 IPA), 3~4쪽 Daily Talk 3세트(집에서 / 회사에서 / 일상에서)와 말하기 연습. 넘치면 `OVERFLOW` 오류가 난다.
