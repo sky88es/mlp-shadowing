@@ -234,5 +234,31 @@
   ],
   "photo": "ddd78d7007d17a75",
   "photo_scene": "Meeting room (sample)"
+ },
+ {
+  "day": 48,
+  "date": "2026-12-30 (Wed)",
+  "title": "Twelve Grapes at Midnight",
+  "outlet": "Atlas Obscura",
+  "category": "FOOD · WORLD",
+  "format": "How-to",
+  "talks": [
+   "Staying up late",
+   "Project schedule meeting",
+   "Coffee after church"
+  ],
+  "expressions": [
+   "stay up",
+   "Just this once.",
+   "Go brush your teeth.",
+   "behind schedule",
+   "the worst case",
+   "Keep me posted.",
+   "Long time no see.",
+   "I bet.",
+   "rusty"
+  ],
+  "photo": "c97824a4a57a0966",
+  "photo_scene": "Indoor market"
  }
 ]
