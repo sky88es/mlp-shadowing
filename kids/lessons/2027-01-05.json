@@ -1,0 +1,445 @@
+{
+ "version": 2,
+ "date": "2027-01-05",
+ "day": 44,
+ "weekday": "화",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "My Body",
+  "title": "The Wiggly Tooth",
+  "title_ko": "흔들흔들 내 이",
+  "lets_start": {
+   "q": "Have you ever lost a tooth?",
+   "q_ko": "이가 빠진 적이 있나요?",
+   "options": [
+    "Yes, I have!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "tooth",
+    "meaning": "이, 이빨",
+    "emoji": "🦷"
+   },
+   {
+    "word": "wiggly",
+    "meaning": "흔들흔들하는",
+    "emoji": "〰️"
+   },
+   {
+    "word": "bite",
+    "meaning": "깨물다, 베어 물다",
+    "emoji": "🍎"
+   },
+   {
+    "word": "jump",
+    "meaning": "뛰다, 점프하다",
+    "emoji": "🦘"
+   },
+   {
+    "word": "sneeze",
+    "meaning": "재채기하다",
+    "emoji": "🤧"
+   },
+   {
+    "word": "soup",
+    "meaning": "국, 수프",
+    "emoji": "🍲"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-05-en.jpg",
+    "caption": "A smile with two baby teeth gone",
+    "caption_ko": "앞니 두 개가 쏙 빠진 웃는 입"
+   },
+   "scene": {
+    "bg": "house",
+    "items": [
+     [
+      "🦷",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Jin's front **tooth** is **wiggly**. He pushes it with his tongue. Wiggle, wiggle! It does not come out.",
+    "ko": "진이의 앞니가 흔들흔들해요. 혀로 밀어 봐요. 흔들흔들! 그래도 빠지지 않아요."
+   },
+   {
+    "text": "He **bites** a big apple. No! He **jumps** up and down. No! \"Be patient,\" says Mom.",
+    "ko": "커다란 사과를 깨물어 봐요. 안 빠져요! 폴짝폴짝 뛰어 봐요. 그래도 안 빠져요! \"조금만 기다려 보렴.\" 엄마가 말해요.",
+    "photo": {
+     "src": "photos/2027-01-05-en2.jpg",
+     "caption": "A magpie in Korea",
+     "caption_ko": "우리나라 까치"
+    }
+   },
+   {
+    "text": "At dinner, Jin **sneezes**. \"Ah-choo!\" Pop! His tooth flies into Dad's **soup**! Dad looks into his bowl. \"Hey! My soup has a tooth!\" Everyone laughs.",
+    "ko": "저녁을 먹다가 진이가 재채기를 해요. \"에취!\" 톡! 이가 날아가 아빠 국그릇에 쏙 들어가요! 아빠가 그릇을 들여다봐요. \"어라! 내 국에 이가 들어 있네!\" 모두 웃음이 터져요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "Jin's tooth flies into Dad's ___.",
+   "answer": "soup"
+  },
+  "you_know": {
+   "emoji": "🐦",
+   "text": "Long ago, Korean kids threw a lost tooth on the roof. They asked a magpie for a new one!",
+   "text_ko": "옛날 우리나라 어린이들은 빠진 이를 지붕에 던지며 \"까치야 까치야, 헌 이 줄게 새 이 다오!\" 하고 외쳤어요."
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "Jin's wiggly tooth",
+    "Jin's new bike"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What does Jin bite?",
+    "options": [
+     [
+      "🍎",
+      "an apple"
+     ],
+     [
+      "🍌",
+      "a banana"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Where does the tooth fly?",
+    "options": [
+     [
+      "🛏️",
+      "onto the bed"
+     ],
+     [
+      "🍲",
+      "into Dad's soup"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "Jin's front tooth is ___.",
+    "choices": [
+     "wiggly",
+     "huge",
+     "blue"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "Mom says, \"Be ___.\"",
+    "choices": [
+     "patient",
+     "quiet",
+     "fast"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "At dinner, Jin ___.",
+    "choices": [
+     "sings",
+     "sleeps",
+     "sneezes"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🦷",
+    "sentence": "My ___ is wiggly.",
+    "options": [
+     "tooth",
+     "jump"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🤧",
+    "sentence": "Pepper makes me ___.",
+    "options": [
+     "sneeze",
+     "bite"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🐸",
+    "sentence": "Frogs can ___ high.",
+    "options": [
+     "soup",
+     "jump"
+    ],
+    "answer": 1
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "Jin sneezes, and the tooth pops out.",
+    "Jin's front tooth is wiggly.",
+    "Jin bites an apple and jumps."
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "Where would you keep your lost tooth?",
+   "q_ko": "빠진 이를 어디에 보관하고 싶나요?",
+   "frame": "I would keep it in my ___."
+  },
+  "sources": "창작 이야기 · 빠진 이를 지붕에 던지며 까치에게 새 이를 달라고 빌던 우리 풍습은 USC Digital Folklore Archives(「Magpies and Baby Teeth」, 「Korean Tooth Tradition」) 확인"
+ },
+ "ko": {
+  "genre": "동시",
+  "level": "초1~2",
+  "theme": "겨울 동시",
+  "title": "고드름",
+  "lets_start": {
+   "q": "지붕 끝에 거꾸로 매달린 얼음을 본 적이 있나요?",
+   "options": [
+    "봤어요",
+    "아직 못 봤어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "처마",
+    "meaning": "지붕 끝이 밖으로 나온 부분",
+    "emoji": "🏠"
+   },
+   {
+    "word": "고드름",
+    "meaning": "물이 얼어 막대처럼 매달린 얼음",
+    "emoji": "🧊"
+   },
+   {
+    "word": "거꾸로",
+    "meaning": "위아래가 바뀌게",
+    "emoji": "🙃"
+   },
+   {
+    "word": "뾰족뾰족",
+    "meaning": "끝이 여럿 다 날카로운 모양",
+    "emoji": "🔺"
+   },
+   {
+    "word": "반짝반짝",
+    "meaning": "빛이 잠깐씩 자꾸 빛나는 모양",
+    "emoji": "✨"
+   },
+   {
+    "word": "똑똑",
+    "meaning": "물방울이 떨어지는 소리",
+    "emoji": "💧"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-05-ko.jpg",
+    "caption_ko": "지붕 끝에 길게 매달린 고드름",
+    "fit": "contain"
+   },
+   "scene": {
+    "bg": "snow",
+    "items": [
+     [
+      "🧊",
+      50,
+      50,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "**처마** 끝에 **고드름**이\n줄줄이 매달렸어요.\n**거꾸로** 자라는\n투명한 당근 같아요."
+   },
+   {
+    "text": "**뾰족뾰족** 고드름에\n햇살이 살짝 닿으면\n**반짝반짝** 보석처럼\n무지개가 숨어 있어요."
+   },
+   {
+    "text": "해님이 따뜻하게 웃으면\n고드름은 **똑똑**\n\"봄아, 빨리 와!\"\n물방울 편지를 떨어뜨려요.",
+    "photo": {
+     "src": "photos/2027-01-05-ko2.jpg",
+     "caption_ko": "고드름 끝에 맺힌 물방울",
+     "fit": "contain"
+    }
+   }
+  ],
+  "pop_quiz": {
+   "q": "고드름은 ___로 자라는 투명한 당근 같아요.",
+   "answer": "거꾸로"
+  },
+  "you_know": {
+   "emoji": "🧊",
+   "text": "고드름 겉에 물결 같은 줄무늬가 생기기도 해요. 고드름이 크든 작든 그 줄 사이는 약 1cm래요!"
+  },
+  "main_idea": {
+   "q": "이 시는 무엇을 노래하나요?",
+   "options": [
+    "여름 바다의 파도",
+    "처마 끝에 매달린 고드름"
+   ],
+   "answer": 1
+  },
+  "check": [
+   {
+    "q": "고드름은 어디에 매달렸나요?",
+    "options": [
+     [
+      "🏠",
+      "처마 끝"
+     ],
+     [
+      "🌳",
+      "나무 뿌리"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "시에서 고드름을 무엇에 빗댔나요?",
+    "options": [
+     [
+      "🍌",
+      "바나나"
+     ],
+     [
+      "🥕",
+      "당근"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "햇살이 닿으면 고드름은 어떻게 보이나요?",
+    "choices": [
+     "보석처럼 반짝여요",
+     "까맣게 변해요",
+     "하늘로 날아가요"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "고드름에서 나는 소리는?",
+    "choices": [
+     "멍멍",
+     "똑똑",
+     "꽥꽥"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "고드름이 떨어뜨리는 물방울 편지는 누구에게 보내나요?",
+    "choices": [
+     "눈사람",
+     "봄",
+     "산타"
+    ],
+    "answer": 1
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🌟",
+    "sentence": "밤하늘에 별이 ___ 빛나요.",
+    "options": [
+     "반짝반짝",
+     "거꾸로"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "💧",
+    "sentence": "수도꼭지에서 물이 ___ 떨어져요.",
+    "options": [
+     "똑똑",
+     "뾰족뾰족"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🦔",
+    "sentence": "고슴도치 가시는 ___해요.",
+    "options": [
+     "처마",
+     "뾰족뾰족"
+    ],
+    "answer": 1
+   }
+  ],
+  "wrap_up": {
+   "title": "시의 장면",
+   "heads": [
+    "첫째 연",
+    "둘째 연",
+    "셋째 연"
+   ],
+   "choices": [
+    "햇살이 닿아 고드름이 보석처럼 반짝여요.",
+    "해님이 웃자 고드름이 물방울을 떨어뜨려요.",
+    "처마 끝에 고드름이 줄줄이 매달렸어요."
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "고드름은 또 무엇을 닮았나요?",
+   "frame": "고드름은 ___ 같아요."
+  },
+  "dictation": [
+   "고드름",
+   "처마",
+   "당근",
+   "햇살",
+   "물방울"
+  ],
+  "copy": "처마 끝에 고드름이 매달렸어요.",
+  "parent_tip": "고드름은 보기에는 예쁘지만 갑자기 떨어질 수 있어요. 고드름이 달린 지붕 밑으로는 지나가지 않기로 아이와 약속해 주세요. 고드름을 입에 넣지 않는 것도 함께 알려 주세요.",
+  "sources": "직접 쓴 동시 · 고드름 줄무늬 사이가 크기와 상관없이 약 1cm라는 점은 토론토 대학교 연구 소개 기사(University of Toronto News, AIP Inside Science) 확인"
+ },
+ "write": {
+  "ref_ko": "전도서 3장 4절",
+  "ref": "Ecclesiastes 3:4",
+  "ko": "웃을 때가 있으며",
+  "en": "a time to laugh",
+  "words": [
+   "웃을",
+   "때가"
+  ],
+  "prompt": "요즘 나를 크게 웃게 한 일을 써 보세요."
+ }
+}

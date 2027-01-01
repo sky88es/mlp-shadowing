@@ -1,0 +1,445 @@
+{
+ "version": 2,
+ "date": "2027-01-04",
+ "day": 43,
+ "weekday": "월",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Toys & Animals",
+  "title": "Is a Pony a Baby Horse?",
+  "title_ko": "조랑말은 아기 말일까?",
+  "lets_start": {
+   "q": "Have you ever seen a real pony?",
+   "q_ko": "진짜 조랑말을 본 적이 있나요?",
+   "options": [
+    "Yes, I have!",
+    "Not yet."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "fly",
+    "meaning": "날다",
+    "emoji": "🦋"
+   },
+   {
+    "word": "pony",
+    "meaning": "조랑말 (몸집이 작은 말)",
+    "emoji": "🐴"
+   },
+   {
+    "word": "horse",
+    "meaning": "말",
+    "emoji": "🐎"
+   },
+   {
+    "word": "mane",
+    "meaning": "갈기 (목덜미의 긴 털)",
+    "emoji": "🦁"
+   },
+   {
+    "word": "foal",
+    "meaning": "망아지 (아기 말)",
+    "emoji": "🍼"
+   },
+   {
+    "word": "weight",
+    "meaning": "무게, 몸무게",
+    "emoji": "⚖️"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-04-en.jpg",
+    "caption": "A My Little Pony bus with Applejack, Rainbow Dash, and Twilight Sparkle, at a toy parade in London",
+    "caption_ko": "런던 장난감 퍼레이드에 나온 마이리틀포니 버스 (애플잭·레인보우 대시·트와일라잇 스파클)"
+   },
+   "scene": {
+    "bg": "field",
+    "items": [
+     [
+      "🐴",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Do you know My Little Pony? Twilight Sparkle is purple, and Applejack is orange. Rainbow Dash can even **fly**!",
+    "ko": "「마이리틀포니」를 아나요? 트와일라잇 스파클은 보라색이고, 애플잭은 주황색이에요. 레인보우 대시는 하늘을 날 수도 있어요!"
+   },
+   {
+    "text": "Real **ponies** cannot fly. But they are real animals! A pony is a small kind of **horse**. It has short legs and a thick **mane**.",
+    "ko": "진짜 조랑말은 날 수 없어요. 하지만 진짜로 있는 동물이에요! 조랑말은 몸집이 작은 말이에요. 다리가 짧고 갈기가 풍성하지요.",
+    "photo": {
+     "src": "photos/2027-01-04-en2.jpg",
+     "caption": "Two small ponies pull a cart with two grown-ups",
+     "caption_ko": "어른 두 명이 탄 수레를 끄는 작은 조랑말 두 마리"
+    }
+   },
+   {
+    "text": "Is a pony a baby horse? No! A baby horse is a **foal**. Shetland ponies are small but very strong. They can pull twice their own **weight**!",
+    "ko": "조랑말은 아기 말일까요? 아니에요! 아기 말은 '망아지'라고 해요. 셰틀랜드 포니는 작지만 힘이 아주 세요. 자기 몸무게의 두 배나 되는 짐을 끌 수 있어요!"
+   }
+  ],
+  "pop_quiz": {
+   "q": "A baby horse is called a ___.",
+   "answer": "foal"
+  },
+  "you_know": {
+   "emoji": "🦄",
+   "text": "The first My Little Pony toys came out more than 40 years ago!",
+   "text_ko": "마이리틀포니 장난감은 40년도 더 전에 처음 나왔어요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "how to ride a bike",
+    "My Little Pony and real ponies"
+   ],
+   "answer": 1
+  },
+  "check": [
+   {
+    "q": "Who can fly in the show?",
+    "options": [
+     [
+      "🌈",
+      "Rainbow Dash"
+     ],
+     [
+      "🐴",
+      "a real pony"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What is a baby horse called?",
+    "options": [
+     [
+      "🐮",
+      "a calf"
+     ],
+     [
+      "🍼",
+      "a foal"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "A pony is a small kind of ___.",
+    "choices": [
+     "horse",
+     "bird",
+     "dog"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "A pony has short legs and a thick ___.",
+    "choices": [
+     "shell",
+     "mane",
+     "beak"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Shetland ponies are small but very ___.",
+    "choices": [
+     "sleepy",
+     "slow",
+     "strong"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🐦",
+    "sentence": "Birds can ___.",
+    "options": [
+     "mane",
+     "fly"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "⚖️",
+    "sentence": "I check my ___ on a scale.",
+    "options": [
+     "weight",
+     "foal"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🦁",
+    "sentence": "The lion has a big ___.",
+    "options": [
+     "mane",
+     "fly"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "Pony Facts",
+   "heads": [
+    "In the show",
+    "Real ponies",
+    "Shetland ponies"
+   ],
+   "choices": [
+    "are small but strong",
+    "Rainbow Dash can fly",
+    "cannot fly"
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "What color pony would you like to have?",
+   "q_ko": "어떤 색깔의 조랑말을 갖고 싶나요?",
+   "frame": "I want a ___ pony."
+  },
+  "sources": "Wikipedia(My Little Pony 1982 toyline: 해즈브로가 1980년대 초에 처음 내놓음 · Pony: 망아지(foal)는 어린 말이고 조랑말은 다 자라도 키가 약 147cm 이하인 작은 말), Horse & Hound(셰틀랜드 포니는 자기 몸무게의 두 배를 끌 수 있음) 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "기사문",
+  "level": "초1~2",
+  "theme": "새해 소식",
+  "title": "사자 보이즈가 쓴 '갓', 국가유산이 돼요!",
+  "lets_start": {
+   "q": "「케이팝 데몬 헌터스」에서 사자 보이즈가 쓴 모자를 본 적이 있나요?",
+   "options": [
+    "봤어요",
+    "아직 못 봤어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "갓",
+    "meaning": "옛날 어른 남자가 쓰던 검은 모자",
+    "emoji": "🎩"
+   },
+   {
+    "word": "갓집",
+    "meaning": "갓을 넣어 두던 상자",
+    "emoji": "📦"
+   },
+   {
+    "word": "국가유산",
+    "meaning": "나라가 아끼고 지키는 보물",
+    "emoji": "🏛️"
+   },
+   {
+    "word": "대나무",
+    "meaning": "줄기가 곧고 속이 빈 식물",
+    "emoji": "🎋"
+   },
+   {
+    "word": "옻칠",
+    "meaning": "옻나무 즙을 발라 윤을 내는 일",
+    "emoji": "✨"
+   },
+   {
+    "word": "양태",
+    "meaning": "갓의 둥글고 넓은 챙",
+    "emoji": "⭕"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-04-ko.jpg",
+    "caption_ko": "국립민속박물관의 옛 갓. 위쪽이 모자, 둥글고 넓은 챙이 양태예요.",
+    "fit": "contain"
+   },
+   "scene": {
+    "bg": "house",
+    "items": [
+     [
+      "🎩",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "영화 「케이팝 데몬 헌터스」에서 사자 보이즈가 쓴 검은 모자를 기억하나요? 바로 우리 옛 모자 **갓**이에요. 세계 사람들은 갓을 'K-모자'라고 부르기도 해요."
+   },
+   {
+    "text": "국가유산청이 옛날 갓과 갓을 넣어 두던 상자인 **갓집** 12건을 **국가유산**으로 정하겠다고 알렸어요. 갓은 조선 시대에 어른 남자들이 쓰던 모자예요.",
+    "photo": {
+     "src": "photos/2027-01-04-ko2.jpg",
+     "caption_ko": "갓을 쓰고 한복을 입은 모습(오른쪽)",
+     "fit": "contain"
+    }
+   },
+   {
+    "text": "갓은 아주 가늘게 쪼갠 **대나무**로 만들고, **옻칠**을 해서 마무리해요. 머리를 덮는 '모자'와 둥글고 넓은 챙인 '**양태**'로 되어 있어요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "갓은 아주 가늘게 쪼갠 ___로 만들어요.",
+   "answer": "대나무"
+  },
+  "you_know": {
+   "emoji": "🔑",
+   "text": "케데헌이 큰 인기를 끌자 박물관 기념품 가게의 갓 열쇠고리가 다 팔려 품절되기도 했어요!"
+  },
+  "main_idea": {
+   "q": "이 기사는 무엇을 알려 주나요?",
+   "options": [
+    "옛날 갓이 국가유산이 된다는 소식",
+    "새 놀이공원이 문을 연다는 소식"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "영화에서 갓을 쓴 그룹은?",
+    "options": [
+     [
+      "🎤",
+      "사자 보이즈"
+     ],
+     [
+      "🐼",
+      "판다 가족"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "갓은 무엇으로 만드나요?",
+    "options": [
+     [
+      "🧱",
+      "벽돌"
+     ],
+     [
+      "🎋",
+      "대나무"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "갓은 조선 시대에 누가 쓰던 모자인가요?",
+    "choices": [
+     "아기",
+     "어른 남자",
+     "강아지"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "갓을 넣어 두던 상자를 무엇이라고 하나요?",
+    "choices": [
+     "갓집",
+     "필통",
+     "신발장"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "갓의 둥글고 넓은 챙을 무엇이라고 하나요?",
+    "choices": [
+     "모자",
+     "옻칠",
+     "양태"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🎋",
+    "sentence": "___ 숲에 바람이 솔솔 불어요.",
+    "options": [
+     "대나무",
+     "양태"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🏛️",
+    "sentence": "오래된 탑이 ___이 되었어요.",
+    "options": [
+     "국가유산",
+     "갓집"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "✨",
+    "sentence": "___을 한 그릇이 반짝반짝해요.",
+    "options": [
+     "갓",
+     "옻칠"
+    ],
+    "answer": 1
+   }
+  ],
+  "wrap_up": {
+   "title": "기사 정리하기",
+   "heads": [
+    "누가",
+    "무엇을",
+    "갓은 어떻게"
+   ],
+   "choices": [
+    "갓과 갓집 12건을 국가유산으로 정해요.",
+    "국가유산청이",
+    "가는 대나무로 만들고 옻칠을 해요."
+   ],
+   "answers": [
+    1,
+    0,
+    2
+   ]
+  },
+  "talk": {
+   "q": "내가 갓을 쓴다면 어떤 모습일까요?",
+   "frame": "갓을 쓰면 ___ 같을 거예요."
+  },
+  "dictation": [
+   "갓",
+   "모자",
+   "대나무",
+   "갓집",
+   "국가유산"
+  ],
+  "copy": "갓이 국가유산이 돼요.",
+  "parent_tip": "이번 발표는 '국가민속문화유산 지정 예고'예요. 의견을 듣는 기간이 지나면 정식으로 지정돼요. 갓은 고구려 때 처음 보이고 조선 시대에 가장 멋지게 발전했대요.",
+  "sources": "소년한국일보 「'K-모자' 전통 갓, 국가민속문화유산 된다」(2026.12.31, 국가유산청 제공: 갓과 갓집 12건 지정 예고, 대나무와 옻칠, 모자와 양태), The Korea Times(2025.7, 사자 보이즈의 갓과 박물관 갓 열쇠고리 품절) 확인해 새로 씀"
+ },
+ "write": {
+  "ref_ko": "이사야 43장 1절",
+  "ref": "Isaiah 43:1",
+  "ko": "너는 내 것이라",
+  "en": "You are mine.",
+  "words": [
+   "너는",
+   "것이라"
+  ],
+  "prompt": "나를 아끼고 사랑해 주는 사람들을 써 보세요."
+ }
+}

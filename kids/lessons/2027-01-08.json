@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2027-01-08",
+ "day": 47,
+ "weekday": "금",
+ "en": {
+  "genre": "Nonfiction",
+  "level": "Bricks 120",
+  "theme": "Animals & Korea",
+  "title": "Meet Shu Bao, the Baby Panda!",
+  "title_ko": "아기 판다 슈바오를 만나요!",
+  "lets_start": {
+   "q": "Have you ever seen a panda?",
+   "q_ko": "판다를 본 적이 있나요?",
+   "options": [
+    "Yes, at the zoo!",
+    "Only on TV."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "panda",
+    "meaning": "판다",
+    "emoji": "🐼"
+   },
+   {
+    "word": "born",
+    "meaning": "태어난",
+    "emoji": "👶"
+   },
+   {
+    "word": "heavy",
+    "meaning": "무거운 (heavier: 더 무거운)",
+    "emoji": "🏋️"
+   },
+   {
+    "word": "sister",
+    "meaning": "언니, 누나, 여동생",
+    "emoji": "👧"
+   },
+   {
+    "word": "treasure",
+    "meaning": "보물",
+    "emoji": "💎"
+   },
+   {
+    "word": "bamboo",
+    "meaning": "대나무",
+    "emoji": "🎋"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-08-en.jpg",
+    "caption": "Fu Bao, Shu Bao's big sister, climbing a tree at Everland",
+    "caption_ko": "에버랜드에서 나무에 오른 슈바오의 큰언니 푸바오"
+   },
+   "scene": {
+    "bg": "field",
+    "items": [
+     [
+      "🐼",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Korea has a new baby **panda**! Her name is Shu Bao. She was **born** at Everland last summer.",
+    "ko": "우리나라에 새 아기 판다가 생겼어요! 이름은 슈바오예요. 지난여름 에버랜드에서 태어났어요."
+   },
+   {
+    "text": "At birth, Shu Bao was pink and very small. She weighed about as much as an apple! In 100 days, she became 30 times **heavier**.",
+    "ko": "막 태어난 슈바오는 분홍색이고 아주 작았어요. 몸무게가 사과 한 알쯤이었지요! 100일 만에 30배나 더 무거워졌어요.",
+    "photo": {
+     "src": "photos/2027-01-08-en2.jpg",
+     "caption": "A giant panda munching on bamboo",
+     "caption_ko": "대나무를 냠냠 먹는 판다"
+    }
+   },
+   {
+    "text": "Shu Bao has three big **sisters**: Fu Bao, Rui Bao, and Hui Bao. Her name means \"a **treasure** as bright as dawn.\" Someday, she will eat **bamboo** for half the day!",
+    "ko": "슈바오에게는 언니가 셋 있어요. 푸바오, 루이바오, 후이바오예요. 슈바오라는 이름에는 '새벽빛처럼 밝은 보물'이라는 뜻이 담겼어요. 슈바오도 언젠가 하루의 절반 동안 대나무를 먹게 될 거예요!"
+   }
+  ],
+  "pop_quiz": {
+   "q": "Shu Bao has ___ big sisters.",
+   "answer": "three"
+  },
+  "you_know": {
+   "emoji": "🐼",
+   "text": "Baby pandas are born pink. Their black and white fur grows later!",
+   "text_ko": "아기 판다는 분홍색으로 태어나요. 검은색과 흰색 털은 나중에 자라요!"
+  },
+  "main_idea": {
+   "q": "This passage is about ___.",
+   "options": [
+    "how to grow bamboo",
+    "Korea's new baby panda, Shu Bao"
+   ],
+   "answer": 1
+  },
+  "check": [
+   {
+    "q": "Where was Shu Bao born?",
+    "options": [
+     [
+      "🎢",
+      "at Everland"
+     ],
+     [
+      "🏫",
+      "at a school"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "What will Shu Bao eat?",
+    "options": [
+     [
+      "🍕",
+      "pizza"
+     ],
+     [
+      "🎋",
+      "bamboo"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "At birth, Shu Bao was pink and very ___.",
+    "choices": [
+     "small",
+     "old",
+     "loud"
+    ],
+    "answer": 0
+   },
+   {
+    "q": "She weighed about as much as an ___.",
+    "choices": [
+     "elephant",
+     "airplane",
+     "apple"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Her name means \"a treasure as bright as ___.\"",
+    "choices": [
+     "rain",
+     "night",
+     "dawn"
+    ],
+    "answer": 2
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🎋",
+    "sentence": "Pandas love to eat ___.",
+    "options": [
+     "bamboo",
+     "sister"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "👧",
+    "sentence": "My big ___ is nine.",
+    "options": [
+     "born",
+     "sister"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🏴‍☠️",
+    "sentence": "The pirate finds a ___.",
+    "options": [
+     "panda",
+     "treasure"
+    ],
+    "answer": 1
+   }
+  ],
+  "wrap_up": {
+   "title": "Shu Bao's Story",
+   "heads": [
+    "At birth",
+    "After 100 days",
+    "Someday"
+   ],
+   "choices": [
+    "30 times heavier",
+    "will eat bamboo for half the day",
+    "about as light as an apple"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "What name would you give a baby panda?",
+   "q_ko": "아기 판다에게 어떤 이름을 지어 주고 싶나요?",
+   "frame": "I would name it ___."
+  },
+  "sources": "The Korea Times·삼성물산 뉴스룸(2026.6.3 에버랜드에서 암컷 판다 출생, 171g, 푸바오·루이바오·후이바오의 동생), 한국경제(2026.9.11 이름 '슈바오' 발표, 뜻 '새벽빛처럼 밝은 보물', 100일 만에 5.5kg), National Geographic(아기 판다는 분홍빛으로 태어남), San Diego Zoo(하루 12시간 이상 대나무를 먹음) 확인해 새로 씀"
+ },
+ "ko": {
+  "genre": "속담",
+  "level": "초1~2",
+  "theme": "속담",
+  "title": "낮말은 새가 듣고 밤말은 쥐가 듣는다",
+  "lets_start": {
+   "q": "친구에게 비밀 이야기를 한 적이 있나요?",
+   "options": [
+    "있어요",
+    "없어요"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "새",
+    "meaning": "날개가 있어 하늘을 나는 동물",
+    "emoji": "🐦"
+   },
+   {
+    "word": "쥐",
+    "meaning": "귀가 밝고 작은 동물",
+    "emoji": "🐭"
+   },
+   {
+    "word": "흉",
+    "meaning": "남의 나쁜 점을 들추어 하는 말",
+    "emoji": "🗣️"
+   },
+   {
+    "word": "속닥속닥",
+    "meaning": "작은 소리로 가만가만 말하는 소리",
+    "emoji": "🤫"
+   },
+   {
+    "word": "소문",
+    "meaning": "여러 사람 입에 오르내리는 말",
+    "emoji": "📢"
+   },
+   {
+    "word": "조심",
+    "meaning": "잘못되지 않게 마음을 씀",
+    "emoji": "⚠️"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-08-ko.jpg",
+    "caption_ko": "나뭇가지에 앉은 참새"
+   },
+   "scene": {
+    "bg": "day",
+    "items": [
+     [
+      "🐦",
+      50,
+      50,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "'낮말은 **새**가 듣고 밤말은 **쥐**가 듣는다'는 속담이 있어요. 낮에는 새가, 밤에는 쥐가 몰래 들을 수 있다는 말이에요. 아무도 없는 것 같아도 누군가 듣고 있을 수 있다는 뜻이지요."
+   },
+   {
+    "text": "친구 **흉**을 **속닥속닥** 몰래 보면 어떻게 될까요? 그 말이 **소문**이 되어 결국 친구 귀에 들어갈 수 있어요. 친구 마음도 많이 아프겠지요?",
+    "photo": {
+     "src": "photos/2027-01-08-ko2.jpg",
+     "caption_ko": "귀를 쫑긋 세운 생쥐"
+    }
+   },
+   {
+    "text": "그러니 말은 언제나 **조심**해서 해야 해요. 친구가 들어도 기분 좋은 고운 말을 써 봐요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "낮말은 새가 듣고 밤말은 ___가 듣는다.",
+   "answer": "쥐"
+  },
+  "you_know": {
+   "emoji": "🐭",
+   "text": "쥐는 사람이 못 듣는 아주 높은 소리도 들어요. 쥐들은 그런 소리로 서로 이야기도 나눠요!"
+  },
+  "main_idea": {
+   "q": "이 속담이 알려 주는 것은?",
+   "options": [
+    "언제나 말을 조심해야 해요",
+    "새와 쥐는 사이좋은 친구예요"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "낮말은 누가 듣는다고 했나요?",
+    "options": [
+     [
+      "🐟",
+      "물고기"
+     ],
+     [
+      "🐦",
+      "새"
+     ]
+    ],
+    "answer": 1
+   },
+   {
+    "q": "밤말은 누가 듣는다고 했나요?",
+    "options": [
+     [
+      "🐱",
+      "고양이"
+     ],
+     [
+      "🐭",
+      "쥐"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "이 속담은 어떤 뜻인가요?",
+    "choices": [
+     "새와 쥐는 귀가 커요",
+     "누군가 들을 수 있으니 말조심해요",
+     "밤에는 일찍 자요"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "몰래 본 흉은 무엇이 될 수 있나요?",
+    "choices": [
+     "노래",
+     "선물",
+     "소문"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "어떤 말을 쓰면 좋을까요?",
+    "choices": [
+     "고운 말",
+     "나쁜 말",
+     "큰 소리"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🤫",
+    "sentence": "도서관에서는 ___ 작게 말해요.",
+    "options": [
+     "소문",
+     "속닥속닥"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🚸",
+    "sentence": "길을 건널 때는 ___해요.",
+    "options": [
+     "조심",
+     "흉"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "📢",
+    "sentence": "이상한 ___이 온 반에 퍼졌어요.",
+    "options": [
+     "쥐",
+     "소문"
+    ],
+    "answer": 1
+   }
+  ],
+  "wrap_up": {
+   "title": "속담 정리하기",
+   "heads": [
+    "속담",
+    "뜻",
+    "이럴 때 써요"
+   ],
+   "choices": [
+    "친구 흉을 몰래 보려고 할 때",
+    "낮말은 새가 듣고 밤말은 쥐가 듣는다",
+    "누군가 들을 수 있으니 말을 조심해요"
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "친구에게 해 주고 싶은 고운 말은 무엇인가요?",
+   "frame": "나는 친구에게 \"___\"라고 말해 주고 싶어요."
+  },
+  "dictation": [
+   "낮말",
+   "밤말",
+   "새",
+   "쥐",
+   "조심"
+  ],
+  "copy": "말은 늘 조심해요.",
+  "parent_tip": "비슷한 속담으로 '발 없는 말이 천 리 간다'가 있어요. 아이와 함께 오늘 쓸 고운 말 세 가지를 정해 하루 동안 써 보세요.",
+  "sources": "표준국어대사전(낮말은 새가 듣고 밤말은 쥐가 듣는다: 아무리 비밀히 한 말도 남의 귀에 들어가니 늘 말조심하라는 뜻), 생쥐가 사람이 못 듣는 초음파로 듣고 소리 낸다는 점은 미국 국립보건원(NIH) PMC 논문 확인 · 글은 새로 씀"
+ },
+ "write": {
+  "ref_ko": "마태복음 6장 26절",
+  "ref": "Matthew 6:26",
+  "ko": "공중의 새를 보라",
+  "en": "See the birds of the sky",
+  "words": [
+   "공중의",
+   "새를"
+  ],
+  "prompt": "새가 듣고 있다면 어떤 고운 말을 들려주고 싶나요?"
+ }
+}
