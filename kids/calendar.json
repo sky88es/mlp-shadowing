@@ -203,27 +203,27 @@
   },
   {
    "date": "2027-01-04",
-   "en": "[NF] Why Do We Shiver?",
-   "ko": "[정보글] 한라산은 어떤 산일까?"
+   "en": "[NF] Is a Pony a Baby Horse? (Toy)",
+   "ko": "[기사문] 사자 보이즈가 쓴 '갓', 국가유산이 돼요!"
   },
   {
    "date": "2027-01-05",
-   "en": "[F] Ben's Cold Morning",
-   "ko": "[동시] 겨울 나무"
+   "en": "[F] The Wiggly Tooth",
+   "ko": "[동시] 고드름"
   },
   {
    "date": "2027-01-06",
-   "en": "[NF] What Does a Doctor Do?",
+   "en": "[NF] T. rex Had Tiny Arms! (Dinosaur)",
    "ko": "[이야기] 해와 달이 된 오누이"
   },
   {
    "date": "2027-01-07",
-   "en": "[F] The Hand-Washing Song",
-   "ko": "[정보글] 비빔밥 이야기"
+   "en": "[F] Robo Ate My LEGO! (Toy)",
+   "ko": "[정보글] 김치가 우주에 갔다고?"
   },
   {
    "date": "2027-01-08",
-   "en": "[NF] Where Does an Apple Come From? (Fruit)",
+   "en": "[NF] Meet Shu Bao, the Baby Panda! (Animal)",
    "ko": "[속담] 낮말은 새가 듣고 밤말은 쥐가 듣는다"
   },
   {
@@ -299,7 +299,32 @@
   {
    "date": "2027-01-29",
    "en": "[NF] Why Is a Banana Yellow? (Fruit)",
-   "ko": "[서평] 『강아지똥』을 읽고"
+   "ko": "[서평] 『수박 수영장』을 읽고"
+  },
+  {
+   "date": "2027-02-01",
+   "en": "[NF] Why Do Cats Purr? (Animal)",
+   "ko": "[기사문] 그 주의 어린이 뉴스"
+  },
+  {
+   "date": "2027-02-02",
+   "en": "[F] The Snowball Surprise",
+   "ko": "[동시] 세뱃돈"
+  },
+  {
+   "date": "2027-02-03",
+   "en": "[NF] Son Heung-min: Captain Sonny (Person)",
+   "ko": "[이야기] 방귀쟁이 며느리"
+  },
+  {
+   "date": "2027-02-04",
+   "en": "[F] Mia's Magic Crayon",
+   "ko": "[정보글] 까치설날은 왜 까치설날일까?"
+  },
+  {
+   "date": "2027-02-05",
+   "en": "[NF] The Year of the Sheep! (Lunar New Year)",
+   "ko": "[속담] 티끌 모아 태산"
   }
  ]
 }

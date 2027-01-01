@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "date": "2027-01-07",
+ "day": 46,
+ "weekday": "목",
+ "en": {
+  "genre": "Fiction",
+  "level": "Bricks 100",
+  "theme": "Robots & Toys",
+  "title": "Robo Ate My LEGO!",
+  "title_ko": "로봇청소기가 레고를 먹었어!",
+  "lets_start": {
+   "q": "Do you have a robot vacuum at home?",
+   "q_ko": "우리 집에 로봇청소기가 있나요?",
+   "options": [
+    "Yes, we do!",
+    "No, we don't."
+   ]
+  },
+  "new_words": [
+   {
+    "word": "build",
+    "meaning": "짓다, 만들다",
+    "emoji": "🧱"
+   },
+   {
+    "word": "castle",
+    "meaning": "성",
+    "emoji": "🏰"
+   },
+   {
+    "word": "robot",
+    "meaning": "로봇",
+    "emoji": "🤖"
+   },
+   {
+    "word": "brick",
+    "meaning": "벽돌, (레고) 블록",
+    "emoji": "🟥"
+   },
+   {
+    "word": "sock",
+    "meaning": "양말 한 짝",
+    "emoji": "🧦"
+   },
+   {
+    "word": "ring",
+    "meaning": "반지",
+    "emoji": "💍"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-07-en.jpg",
+    "caption": "A robot vacuum on a wooden floor",
+    "caption_ko": "나무 바닥 위의 로봇청소기"
+   },
+   "scene": {
+    "bg": "house",
+    "items": [
+     [
+      "🤖",
+      50,
+      60,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "Ella **builds** a tall LEGO **castle** on the floor. Then she goes to get a snack.",
+    "ko": "엘라가 바닥에 높다란 레고 성을 지어요. 그러고는 간식을 가지러 가요."
+   },
+   {
+    "text": "Bzzz! Robo, the **robot** vacuum, rolls into the room. Whoosh! A red LEGO **brick** is gone! \"Stop, Robo!\" Ella shouts.",
+    "ko": "윙윙! 로봇청소기 로보가 방으로 굴러 들어와요. 슈웅! 빨간 레고 블록 하나가 사라졌어요! \"멈춰, 로보!\" 엘라가 소리쳐요.",
+    "photo": {
+     "src": "photos/2027-01-07-en2.jpg",
+     "caption": "Blue, red, orange, and yellow LEGO bricks",
+     "caption_ko": "파랑·빨강·주황·노랑 레고 블록"
+    }
+   },
+   {
+    "text": "Dad opens Robo. Inside, there are three LEGO bricks, one **sock**, and Mom's lost **ring**! \"My ring!\" Mom claps. Ella giggles. \"Robo is a treasure hunter!\"",
+    "ko": "아빠가 로보를 열어요. 안에는 레고 블록 세 개, 양말 한 짝, 그리고 엄마가 잃어버렸던 반지가 있어요! \"내 반지다!\" 엄마가 손뼉을 쳐요. 엘라가 킥킥 웃어요. \"로보는 보물 사냥꾼이네!\""
+   }
+  ],
+  "pop_quiz": {
+   "q": "Inside Robo, they find Mom's lost ___.",
+   "answer": "ring"
+  },
+  "you_know": {
+   "emoji": "🤖",
+   "text": "Robot vacuums have sensors that look down. They stop before they fall down the stairs!",
+   "text_ko": "로봇청소기 바닥에는 아래를 살피는 센서가 있어요. 그래서 계단 끝에서 멈추고 떨어지지 않아요!"
+  },
+  "main_idea": {
+   "q": "This story is about ___.",
+   "options": [
+    "Robo the robot vacuum finds a ring",
+    "Ella's trip to the beach"
+   ],
+   "answer": 0
+  },
+  "check": [
+   {
+    "q": "What does Ella build?",
+    "options": [
+     [
+      "⛄",
+      "a snowman"
+     ],
+     [
+      "🏰",
+      "a LEGO castle"
+     ]
+    ],
+    "answer": 1
+   },
+   {
+    "q": "What color brick is gone?",
+    "options": [
+     [
+      "🟦",
+      "blue"
+     ],
+     [
+      "🟥",
+      "red"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "Robo is a robot ___.",
+    "choices": [
+     "car",
+     "dog",
+     "vacuum"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "Ella shouts, \"Stop, ___!\"",
+    "choices": [
+     "Dad",
+     "Robo",
+     "Mom"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "Ella says Robo is a treasure ___.",
+    "choices": [
+     "hunter",
+     "map",
+     "box"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🧦",
+    "sentence": "I lost one blue ___.",
+    "options": [
+     "build",
+     "sock"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🏰",
+    "sentence": "The king lives in a ___.",
+    "options": [
+     "ring",
+     "castle"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🧱",
+    "sentence": "Let's ___ a tall tower.",
+    "options": [
+     "sock",
+     "build"
+    ],
+    "answer": 1
+   }
+  ],
+  "wrap_up": {
+   "title": "Story Map",
+   "heads": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "choices": [
+    "Dad finds Mom's ring inside Robo.",
+    "Ella builds a LEGO castle.",
+    "Robo eats a red brick."
+   ],
+   "answers": [
+    1,
+    2,
+    0
+   ]
+  },
+  "talk": {
+   "q": "What would you want a robot to do for you?",
+   "q_ko": "로봇이 나를 위해 무엇을 해 주면 좋겠나요?",
+   "frame": "I want a robot to ___."
+  },
+  "sources": "창작 이야기 · 로봇청소기에 레고처럼 작은 물건이 빨려 들어갈 수 있다는 점, 바닥의 적외선 '낙하 방지 센서'로 계단 끝을 알아챈다는 점은 제조사(eufy·Ecovacs) 안내 확인"
+ },
+ "ko": {
+  "genre": "정보글",
+  "level": "초1~2",
+  "theme": "과학과 음식",
+  "title": "김치가 우주에 갔다고?",
+  "lets_start": {
+   "q": "우주에 간다면 무엇을 먹고 싶나요?",
+   "options": [
+    "김치",
+    "라면"
+   ]
+  },
+  "new_words": [
+   {
+    "word": "우주인",
+    "meaning": "우주에 나가는 사람",
+    "emoji": "🧑‍🚀"
+   },
+   {
+    "word": "우주정거장",
+    "meaning": "지구 둘레를 돌며 사람이 머무는 우주 기지",
+    "emoji": "🛰️"
+   },
+   {
+    "word": "유산균",
+    "meaning": "김치를 맛있게 익히는 작은 균",
+    "emoji": "🦠"
+   },
+   {
+    "word": "방사선",
+    "meaning": "눈에 안 보이는 아주 센 에너지",
+    "emoji": "☢️"
+   },
+   {
+    "word": "수정과",
+    "meaning": "계피와 생강으로 만든 달콤한 음료",
+    "emoji": "🥤"
+   },
+   {
+    "word": "우주식품",
+    "meaning": "우주에서 먹으려고 만든 음식",
+    "emoji": "🍱"
+   }
+  ],
+  "hero": {
+   "photo": {
+    "src": "photos/2027-01-07-ko.jpg",
+    "caption_ko": "2008년 4월 국제우주정거장 안의 이소연 박사(왼쪽)와 우주인들"
+   },
+   "scene": {
+    "bg": "night",
+    "items": [
+     [
+      "🚀",
+      50,
+      50,
+      30
+     ]
+    ]
+   }
+  },
+  "passage": [
+   {
+    "text": "2008년 4월, 우리나라 첫 **우주인** 이소연 박사가 국제**우주정거장**에 갔어요. 이때 김치도 함께 우주로 갔답니다."
+   },
+   {
+    "text": "김치 속에는 김치를 맛있게 익히는 아주 작은 **유산균**이 살아요. 과학자들은 우주에서도 오래 두고 먹을 수 있게 **방사선**으로 균을 없앤 '우주 김치'를 만들었어요.",
+    "photo": {
+     "src": "photos/2027-01-07-ko2.jpg",
+     "caption_ko": "우리 밥상에 자주 오르는 배추김치"
+    }
+   },
+   {
+    "text": "이소연 박사는 우주에서 김치와 라면, **수정과**를 먹었어요. 다른 나라 우주인들도 맛있다고 했대요. 이렇게 우주에서 먹는 음식을 **우주식품**이라고 해요."
+   }
+  ],
+  "pop_quiz": {
+   "q": "이소연 박사는 우주에서 김치, 라면, ___를 먹었어요.",
+   "answer": "수정과"
+  },
+  "you_know": {
+   "emoji": "🛰️",
+   "text": "우주정거장은 하루에 지구를 약 16바퀴나 돌아요. 그래서 하루에 해돋이를 16번이나 볼 수 있대요!"
+  },
+  "main_idea": {
+   "q": "이 글은 무엇에 관한 글인가요?",
+   "options": [
+    "김장하는 방법",
+    "우주에 간 김치 이야기"
+   ],
+   "answer": 1
+  },
+  "check": [
+   {
+    "q": "우리나라 첫 우주인은 누구인가요?",
+    "options": [
+     [
+      "🧑‍🚀",
+      "이소연 박사"
+     ],
+     [
+      "👑",
+      "세종대왕"
+     ]
+    ],
+    "answer": 0
+   },
+   {
+    "q": "김치를 맛있게 익히는 작은 균은?",
+    "options": [
+     [
+      "🍬",
+      "설탕"
+     ],
+     [
+      "🦠",
+      "유산균"
+     ]
+    ],
+    "answer": 1
+   }
+  ],
+  "choose": [
+   {
+    "q": "이소연 박사는 어디에 갔나요?",
+    "choices": [
+     "남극",
+     "우주정거장",
+     "바닷속"
+    ],
+    "answer": 1
+   },
+   {
+    "q": "과학자들은 무엇으로 균을 없앴나요?",
+    "choices": [
+     "불",
+     "얼음",
+     "방사선"
+    ],
+    "answer": 2
+   },
+   {
+    "q": "우주에서 먹는 음식을 무엇이라고 하나요?",
+    "choices": [
+     "우주식품",
+     "길거리 음식",
+     "급식"
+    ],
+    "answer": 0
+   }
+  ],
+  "word_zone": [
+   {
+    "emoji": "🧑‍🚀",
+    "sentence": "나는 커서 ___이 되고 싶어요.",
+    "options": [
+     "수정과",
+     "우주인"
+    ],
+    "answer": 1
+   },
+   {
+    "emoji": "🥤",
+    "sentence": "설날에 달콤한 ___를 마셨어요.",
+    "options": [
+     "수정과",
+     "유산균"
+    ],
+    "answer": 0
+   },
+   {
+    "emoji": "🥛",
+    "sentence": "요구르트에는 ___이 많아요.",
+    "options": [
+     "유산균",
+     "우주인"
+    ],
+    "answer": 0
+   }
+  ],
+  "wrap_up": {
+   "title": "내용 정리",
+   "heads": [
+    "언제",
+    "누가",
+    "무엇을"
+   ],
+   "choices": [
+    "이소연 박사가",
+    "우주 김치를 먹었어요.",
+    "2008년 4월에"
+   ],
+   "answers": [
+    2,
+    0,
+    1
+   ]
+  },
+  "talk": {
+   "q": "내가 우주에 간다면 어떤 음식을 가져가고 싶나요?",
+   "frame": "나는 우주에 ___을/를 가져가고 싶어요."
+  },
+  "dictation": [
+   "김치",
+   "우주",
+   "우주인",
+   "라면",
+   "수정과"
+  ],
+  "copy": "김치가 우주에 갔어요.",
+  "parent_tip": "우주 김치·라면·수정과는 한국원자력연구원이, 볶음김치·고추장·밥 같은 우주식품은 한국식품연구원이 만들었어요. 우주식품은 러시아의 검사를 통과해야 우주에 갈 수 있었대요.",
+  "sources": "대한민국 정책브리핑(2008.4.8 한국 첫 우주인 소유즈 탑승, 국제우주정거장 체류), 한국원자력연구원 연구 논문(KoreaScience: 방사선으로 살균한 김치·라면·생식바·수정과, 해외 우주인도 높게 평가), NASA(우주정거장은 하루에 지구를 약 16바퀴 돎) 확인해 새로 씀"
+ },
+ "write": {
+  "ref_ko": "누가복음 15장 6절",
+  "ref": "Luke 15:6",
+  "ko": "잃은 양을 찾았노라",
+  "en": "I have found my sheep",
+  "words": [
+   "잃은",
+   "찾았노라"
+  ],
+  "prompt": "잃어버렸다가 다시 찾은 물건이 있나요? 써 보세요."
+ }
+}
